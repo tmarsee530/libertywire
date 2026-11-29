@@ -1,48 +1,52 @@
 {
   "cycle": {
-    "started_at": "2026-11-29T09:33:52.063107Z",
-    "completed_at": "2026-11-29T09:34:42.250199Z",
-    "duration_seconds": 50.19,
-    "previous_completed_at": "2026-11-29T09:29:32.721124Z"
+    "started_at": "2026-11-29T09:39:01.904684Z",
+    "completed_at": "2026-11-29T09:39:53.199764Z",
+    "duration_seconds": 51.3,
+    "previous_completed_at": "2026-11-29T09:34:42.250199Z"
   },
   "ingestion": {
-    "last_successful_run": "2026-11-29T09:33:58.156368Z",
-    "age_minutes": 0.7,
+    "last_successful_run": "2026-11-29T09:39:05.961964Z",
+    "age_minutes": 0.8,
     "configured_sources": 80,
-    "successful_sources": 79,
-    "failed_sources": 1,
-    "source_failure_pct": 1.2,
+    "successful_sources": 78,
+    "failed_sources": 2,
+    "source_failure_pct": 2.5,
     "failed_source_details": [
+      {
+        "source": "WND",
+        "error": "Exceeded 30 redirects."
+      },
       {
         "source": "Entertainment Weekly",
         "error": "403 Client Error: Forbidden for url: https://ew.com/feed/; feed autodiscovery failed: 403 Client Error: Forbidden for url: https://ew.com/"
       }
     ],
-    "stories_available": 1336
+    "stories_available": 1318
   },
   "content": {
-    "last_story_created": "2026-11-29T09:34:42.247084Z",
+    "last_story_created": "2026-11-29T09:39:53.196265Z",
     "last_story_age_minutes": 0.0,
-    "last_timeline_update": "2026-11-29T09:34:18.123457Z",
+    "last_timeline_update": "2026-11-29T09:39:27.718211Z",
     "last_timeline_age_minutes": 0.4,
     "published_timelines": 375,
-    "manifest_updated_at": "2026-11-29T09:34:31.514551Z"
+    "manifest_updated_at": "2026-11-29T09:39:41.436445Z"
   },
   "fast_path": {
-    "reports_evaluated": 69,
-    "candidate_events": 63,
-    "fast_path_events": 0,
+    "reports_evaluated": 70,
+    "candidate_events": 64,
+    "fast_path_events": 1,
     "held_for_normal_path": 63,
     "duplicate_reports_suppressed": 6,
-    "duplicate_event_rate_pct": 8.7,
-    "median_source_detection_latency_seconds": null,
-    "high_urgency_capture_pct": null,
-    "published_fast_path_events": 0,
-    "detection_to_publication_latency_seconds": null,
+    "duplicate_event_rate_pct": 8.57,
+    "median_source_detection_latency_seconds": 107.1,
+    "high_urgency_capture_pct": 100.0,
+    "published_fast_path_events": 1,
+    "detection_to_publication_latency_seconds": 35.4,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 0,
+      "published": 1,
       "editorially_suppressed": 0,
       "deferred": 0,
       "missed": 0
@@ -86,8 +90,8 @@
       "status": "HEALTHY",
       "criticality": "core",
       "attempts": 1,
-      "duration_seconds": 6.14,
-      "completed_at": "2026-11-29T09:33:58.207364Z",
+      "duration_seconds": 4.11,
+      "completed_at": "2026-11-29T09:39:06.013213Z",
       "consecutive_failures": 0,
       "artifact": "data/news.json",
       "message": "FAILED: Entertainment Weekly: 403 Client Error: Forbidden for url: https://ew.com/feed/; feed autodiscovery failed: 403 Client Error: Forbidden for url: https://ew.com/"
@@ -97,30 +101,30 @@
       "status": "HEALTHY",
       "criticality": "auxiliary",
       "attempts": 1,
-      "duration_seconds": 0.42,
-      "completed_at": "2026-11-29T09:33:58.631982Z",
+      "duration_seconds": 0.44,
+      "completed_at": "2026-11-29T09:39:06.449795Z",
       "consecutive_failures": 0,
       "artifact": "data/breaking_fast_path.json",
-      "message": "Fast path: 0 promoted, 63 kept on normal path, 6 duplicates grouped."
+      "message": "Fast path: 1 promoted, 63 kept on normal path, 6 duplicates grouped."
     },
     "clustering": {
       "label": "Story clustering",
       "status": "HEALTHY",
       "criticality": "core",
       "attempts": 1,
-      "duration_seconds": 19.46,
-      "completed_at": "2026-11-29T09:34:18.090907Z",
+      "duration_seconds": 21.23,
+      "completed_at": "2026-11-29T09:39:27.683045Z",
       "consecutive_failures": 0,
       "artifact": "data/storylines.json",
-      "message": "Built 1218 storylines; 40 multi-family; 2 breaking; 4 developing; 0 hot"
+      "message": "Built 1203 storylines; 37 multi-family; 4 breaking; 5 developing; 0 hot"
     },
     "history": {
       "label": "Timeline history",
       "status": "HEALTHY",
       "criticality": "core",
       "attempts": 1,
-      "duration_seconds": 0.93,
-      "completed_at": "2026-11-29T09:34:19.020717Z",
+      "duration_seconds": 0.96,
+      "completed_at": "2026-11-29T09:39:28.645675Z",
       "consecutive_failures": 0,
       "artifact": "data/history.json",
       "message": "History updated; 1000 retained storylines"
@@ -130,8 +134,8 @@
       "status": "HEALTHY",
       "criticality": "core",
       "attempts": 1,
-      "duration_seconds": 19.72,
-      "completed_at": "2026-11-29T09:34:38.741572Z",
+      "duration_seconds": 20.88,
+      "completed_at": "2026-11-29T09:39:49.523270Z",
       "consecutive_failures": 0,
       "artifact": "data/published_timelines.json",
       "message": "Published 375 autonomous source-backed story timelines"
@@ -141,8 +145,8 @@
       "status": "HEALTHY",
       "criticality": "core",
       "attempts": 1,
-      "duration_seconds": 0.07,
-      "completed_at": "2026-11-29T09:34:38.884110Z",
+      "duration_seconds": 0.08,
+      "completed_at": "2026-11-29T09:39:49.676977Z",
       "consecutive_failures": 0,
       "artifact": "index.html",
       "message": "Installed lean Rally Point homepage shell with resilient Wire fallback"
@@ -152,8 +156,8 @@
       "status": "HEALTHY",
       "criticality": "auxiliary",
       "attempts": 1,
-      "duration_seconds": 0.37,
-      "completed_at": "2026-11-29T09:34:39.253312Z",
+      "duration_seconds": 0.39,
+      "completed_at": "2026-11-29T09:39:50.062539Z",
       "consecutive_failures": 0,
       "artifact": "archive/index.html",
       "message": "Archived 1121 permanent timeline URLs; 375 currently active"
@@ -163,8 +167,8 @@
       "status": "HEALTHY",
       "criticality": "auxiliary",
       "attempts": 1,
-      "duration_seconds": 0.18,
-      "completed_at": "2026-11-29T09:34:39.504096Z",
+      "duration_seconds": 0.19,
+      "completed_at": "2026-11-29T09:39:50.328729Z",
       "consecutive_failures": 0,
       "artifact": "data/notification_health.json",
       "message": "Notification foundation ready: 0 candidate(s), 0 suppressed, 0 deduped; delivery disabled"
@@ -174,8 +178,8 @@
       "status": "HEALTHY",
       "criticality": "auxiliary",
       "attempts": 1,
-      "duration_seconds": 0.02,
-      "completed_at": "2026-11-29T09:34:39.529019Z",
+      "duration_seconds": 0.03,
+      "completed_at": "2026-11-29T09:39:50.355573Z",
       "consecutive_failures": 0,
       "artifact": "index.html",
       "message": "Discovery metadata already current"
@@ -186,7 +190,7 @@
       "criticality": "auxiliary",
       "attempts": 1,
       "duration_seconds": 0.04,
-      "completed_at": "2026-11-29T09:34:39.568672Z",
+      "completed_at": "2026-11-29T09:39:50.400232Z",
       "consecutive_failures": 0,
       "artifact": "recent/index.html",
       "message": "Built recent-headlines page with 150 attributed links."
@@ -196,8 +200,8 @@
       "status": "HEALTHY",
       "criticality": "auxiliary",
       "attempts": 1,
-      "duration_seconds": 0.24,
-      "completed_at": "2026-11-29T09:34:39.809328Z",
+      "duration_seconds": 0.27,
+      "completed_at": "2026-11-29T09:39:50.667105Z",
       "consecutive_failures": 0,
       "artifact": "feed.xml",
       "message": "Built RSS feed with 75 live timelines"
@@ -207,8 +211,8 @@
       "status": "HEALTHY",
       "criticality": "auxiliary",
       "attempts": 1,
-      "duration_seconds": 1.9,
-      "completed_at": "2026-11-29T09:34:41.706956Z",
+      "duration_seconds": 1.95,
+      "completed_at": "2026-11-29T09:39:52.614063Z",
       "consecutive_failures": 0,
       "artifact": "data/timeline_semantic_audit.json",
       "message": "}"
@@ -218,8 +222,8 @@
       "status": "HEALTHY",
       "criticality": "auxiliary",
       "attempts": 1,
-      "duration_seconds": 0.2,
-      "completed_at": "2026-11-29T09:34:41.904569Z",
+      "duration_seconds": 0.21,
+      "completed_at": "2026-11-29T09:39:52.826565Z",
       "consecutive_failures": 0,
       "artifact": "data/distribution_candidates.json",
       "message": "Built 12 selective distribution candidates; suppressed 1 duplicate event promotions"
@@ -229,8 +233,8 @@
       "status": "HEALTHY",
       "criticality": "auxiliary",
       "attempts": 1,
-      "duration_seconds": 0.2,
-      "completed_at": "2026-11-29T09:34:42.106424Z",
+      "duration_seconds": 0.22,
+      "completed_at": "2026-11-29T09:39:53.046035Z",
       "consecutive_failures": 0,
       "artifact": "sitemap.xml",
       "message": "Built focused sitemap for homepage, Story Desk, and authoritative canonical timelines"

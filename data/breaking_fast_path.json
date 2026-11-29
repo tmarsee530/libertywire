@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:43:40.750522Z",
+  "generated_at": "2026-11-29T04:48:45.055981Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,20 +7,20 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 111,
-    "candidate_events": 98,
-    "fast_path_events": 0,
-    "held_for_normal_path": 98,
-    "duplicate_reports_suppressed": 13,
-    "duplicate_event_rate_pct": 11.71,
-    "median_source_detection_latency_seconds": null,
-    "high_urgency_capture_pct": null,
-    "published_fast_path_events": 0,
-    "detection_to_publication_latency_seconds": null,
+    "reports_evaluated": 108,
+    "candidate_events": 93,
+    "fast_path_events": 1,
+    "held_for_normal_path": 92,
+    "duplicate_reports_suppressed": 15,
+    "duplicate_event_rate_pct": 13.89,
+    "median_source_detection_latency_seconds": 63.1,
+    "high_urgency_capture_pct": 100.0,
+    "published_fast_path_events": 1,
+    "detection_to_publication_latency_seconds": 26.4,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 0,
+      "published": 1,
       "editorially_suppressed": 0,
       "deferred": 0,
       "missed": 0
@@ -29,51 +29,103 @@
   },
   "candidates": [
     {
-      "id": "5a7eab2b7c94",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 61.22,
+      "id": "0c91dd3345d4",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 74.77,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.22,
+        "recency": 21.77,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
+        "velocity": 4,
+        "independent_confirmations": 6,
         "existing_timeline_interest": 8,
         "material_change": 6,
         "risk_penalty": 0
       },
       "matched_storyline_id": "1b7fcf66667c",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T04:24:48Z",
-      "source_detection_latency_seconds": 1132.8,
-      "factual_update": "Los Angeles hit by 5.0 magnitude earthquake, multiple aftershocks",
-      "source": "CBS News",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T04:47:42Z",
+      "source_detection_latency_seconds": 63.1,
+      "factual_update": "2 earthquakes, aftershocks shake Los Angeles",
+      "source": "ABC News",
       "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
+      "primary_source_link": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+      "independent_source_count": 2,
+      "trusted_independent_source_count": 2,
       "corroborating_sources": [
+        "ABC News",
         "CBS News"
       ],
       "corroborating_links": [
+        "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
         "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
       ],
       "risk_flags": [],
-      "age_minutes": 18.9
+      "age_minutes": 1.1,
+      "published_storyline_id": "1b7fcf66667c",
+      "published_at": "2026-11-29T04:49:11.484712Z",
+      "detection_to_publication_latency_seconds": 26.4
+    },
+    {
+      "id": "a05b8cacf46c",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 53.14,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 21.14,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 12,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "14b8529e83c5",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T04:44:47Z",
+      "source_detection_latency_seconds": 238.1,
+      "factual_update": "Mike Love, co-founder of the Beach Boys, dies at 85",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+      "independent_source_count": 6,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News",
+        "Deadline",
+        "New York Post",
+        "Rolling Stone",
+        "TMZ",
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/",
+        "https://pagesix.com/2026/11/28/entertainment/beach-boys-co-founder-mike-love-dead-at-85/",
+        "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
+        "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+        "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
+        "https://www.tmz.com/2026/11/28/mike-love-dead/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 4.0
     },
     {
       "id": "d6569e6572b7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 48.51,
+      "urgency_score": 48.14,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.51,
+        "recency": 7.14,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 6,
@@ -84,9 +136,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a258d68a1601",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:56:12Z",
-      "source_detection_latency_seconds": 6448.8,
+      "source_detection_latency_seconds": 6753.1,
       "factual_update": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
       "source": "Fox News",
       "source_tier": 2,
@@ -100,7 +152,7 @@
         "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution"
       ],
       "risk_flags": [],
-      "age_minutes": 107.5
+      "age_minutes": 112.6
     },
     {
       "id": "17ebb134d264",
@@ -121,7 +173,7 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "31e5aed50ca5",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-30T11:28:34Z",
       "source_detection_latency_seconds": 0,
       "factual_update": "There are no tropical cyclones at this time.",
@@ -144,10 +196,10 @@
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 46.91,
+      "urgency_score": 46.72,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.91,
+        "recency": 3.72,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -158,9 +210,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "75aedf6f3ea4",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:51:00Z",
-      "source_detection_latency_seconds": 10360.8,
+      "source_detection_latency_seconds": 10665.1,
       "factual_update": "Southern California rattled by magnitude 5 earthquake",
       "source": "CBS News",
       "source_tier": 2,
@@ -174,17 +226,17 @@
         "https://www.cbsnews.com/video/southern-california-rattled-by-magnitude-5-earthquake/"
       ],
       "risk_flags": [],
-      "age_minutes": 172.7
+      "age_minutes": 177.8
     },
     {
       "id": "d33477265f88",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 45.18,
+      "urgency_score": 44.97,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.18,
+        "recency": 3.97,
         "magnitude": 12,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -195,9 +247,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b21d9431bac0",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:57:35Z",
-      "source_detection_latency_seconds": 9965.8,
+      "source_detection_latency_seconds": 10270.1,
       "factual_update": "Officials say no lead found in Iowa water near site of military's controlled explosion",
       "source": "CBS News",
       "source_tier": 2,
@@ -211,17 +263,17 @@
         "https://www.cbsnews.com/video/officials-say-no-lead-found-in-iowa-water-near-site-of-militarys-controlled-explosion/"
       ],
       "risk_flags": [],
-      "age_minutes": 166.1
+      "age_minutes": 171.2
     },
     {
       "id": "c7ccc3047527",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 44.32,
+      "urgency_score": 44.16,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.32,
+        "recency": 3.16,
         "magnitude": 12,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -232,9 +284,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3c6bd63baed0",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:34:34Z",
-      "source_detection_latency_seconds": 11346.8,
+      "source_detection_latency_seconds": 11651.1,
       "factual_update": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
       "source": "ABC News",
       "source_tier": 2,
@@ -248,17 +300,17 @@
         "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977"
       ],
       "risk_flags": [],
-      "age_minutes": 189.1
+      "age_minutes": 194.2
     },
     {
       "id": "621b3db3fba8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 44.02,
+      "urgency_score": 43.77,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.02,
+        "recency": 4.77,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -269,9 +321,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8fde1624ef14",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:15:54Z",
-      "source_detection_latency_seconds": 8866.8,
+      "source_detection_latency_seconds": 9171.1,
       "factual_update": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
       "source": "Fox News",
       "source_tier": 2,
@@ -287,17 +339,17 @@
         "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service"
       ],
       "risk_flags": [],
-      "age_minutes": 147.8
+      "age_minutes": 152.9
     },
     {
       "id": "3c12a0034696",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 42.89,
+      "urgency_score": 42.15,
       "score_components": {
         "source_trust": 2,
-        "recency": 14.89,
+        "recency": 14.15,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -308,9 +360,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5eddbe66ac6f",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T04:04:37Z",
-      "source_detection_latency_seconds": 2343.8,
+      "source_detection_latency_seconds": 2648.1,
       "factual_update": "Knicks’ thriving with straightforward defensive style",
       "source": "New York Post",
       "source_tier": 3,
@@ -324,17 +376,17 @@
         "https://nypost.com/2026/11/28/sports/knicks-thriving-with-straight-forward-defensive-style/"
       ],
       "risk_flags": [],
-      "age_minutes": 39.1
+      "age_minutes": 44.1
     },
     {
       "id": "a1deefa89527",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 42.3,
+      "urgency_score": 41.94,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.3,
+        "recency": 6.94,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -345,9 +397,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1d3b2f453d4e",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:53:19Z",
-      "source_detection_latency_seconds": 6621.8,
+      "source_detection_latency_seconds": 6926.1,
       "factual_update": "Celebs rocked by LA earthquake reveal how they rode out the shaking — and endless aftershocks",
       "source": "New York Post",
       "source_tier": 3,
@@ -361,17 +413,17 @@
         "https://nypost.com/2026/11/28/us-news/heidi-klum-lizzo-and-hollywood-stars-react-to-powerful-la-earthquake-and-aftershocks/"
       ],
       "risk_flags": [],
-      "age_minutes": 110.4
+      "age_minutes": 115.4
     },
     {
       "id": "03543b0911ef",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 42.22,
+      "urgency_score": 41.91,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.22,
+        "recency": 5.91,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -382,9 +434,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a543776d2960",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:37:22Z",
-      "source_detection_latency_seconds": 7578.8,
+      "source_detection_latency_seconds": 7883.1,
       "factual_update": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
       "source": "BBC News",
       "source_tier": 2,
@@ -398,60 +450,54 @@
         "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 126.3
+      "age_minutes": 131.4
     },
     {
-      "id": "417a076618bc",
+      "id": "f99756c7b182",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 41.37,
+      "urgency_score": 40.5,
       "score_components": {
         "source_trust": 2,
-        "recency": 17.37,
-        "magnitude": 0,
-        "public_safety": 0,
+        "recency": 5.5,
+        "magnitude": 14,
+        "public_safety": 5,
         "institutional_prominence": 0,
-        "velocity": 12,
+        "velocity": 0,
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
-        "material_change": 2,
+        "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "14b8529e83c5",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T04:20:04Z",
-      "source_detection_latency_seconds": 1416.8,
-      "factual_update": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
-      "source": "Rolling Stone",
+      "matched_storyline_id": "ebe476c393da",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T02:30:02Z",
+      "source_detection_latency_seconds": 8323.1,
+      "factual_update": "Day in Photos: Snowstorm in Mexico, Thanksgiving Day Parade, and Earthquake in California",
+      "source": "The Epoch Times",
       "source_tier": 3,
-      "primary_source_link": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
-      "independent_source_count": 4,
+      "primary_source_link": "https://www.theepochtimes.com/article/day-in-photos-snowstorm-in-mexico-thanksgiving-day-parade-and-earthquake-in-california-6130495",
+      "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "New York Post",
-        "Rolling Stone",
-        "TMZ",
-        "Variety"
+        "The Epoch Times"
       ],
       "corroborating_links": [
-        "https://pagesix.com/2026/11/28/entertainment/beach-boys-co-founder-mike-love-dead-at-85/",
-        "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
-        "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
-        "https://www.tmz.com/2026/11/28/mike-love-dead/"
+        "https://www.theepochtimes.com/article/day-in-photos-snowstorm-in-mexico-thanksgiving-day-parade-and-earthquake-in-california-6130495"
       ],
       "risk_flags": [],
-      "age_minutes": 23.6
+      "age_minutes": 138.7
     },
     {
       "id": "0a76af123429",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.78,
+      "urgency_score": 40.25,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.78,
+        "recency": 10.25,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -462,9 +508,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1fa0fa9e79e7",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:32:22Z",
-      "source_detection_latency_seconds": 4278.8,
+      "source_detection_latency_seconds": 4583.1,
       "factual_update": "Americans pour $13.1B into Black Friday online shopping, beating expectations",
       "source": "Fox Business",
       "source_tier": 2,
@@ -480,95 +526,17 @@
         "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations"
       ],
       "risk_flags": [],
-      "age_minutes": 71.3
-    },
-    {
-      "id": "f99756c7b182",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 40.78,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.78,
-        "magnitude": 14,
-        "public_safety": 5,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "ebe476c393da",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T02:30:02Z",
-      "source_detection_latency_seconds": 8018.8,
-      "factual_update": "Day in Photos: Snowstorm in Mexico, Thanksgiving Day Parade, and Earthquake in California",
-      "source": "The Epoch Times",
-      "source_tier": 3,
-      "primary_source_link": "https://www.theepochtimes.com/article/day-in-photos-snowstorm-in-mexico-thanksgiving-day-parade-and-earthquake-in-california-6130495",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Epoch Times"
-      ],
-      "corroborating_links": [
-        "https://www.theepochtimes.com/article/day-in-photos-snowstorm-in-mexico-thanksgiving-day-parade-and-earthquake-in-california-6130495"
-      ],
-      "risk_flags": [],
-      "age_minutes": 133.6
-    },
-    {
-      "id": "40fccd1f7e10",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 40.52,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 6.52,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 8,
-        "independent_confirmations": 6,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "2646054c06fd",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T02:42:00Z",
-      "source_detection_latency_seconds": 7300.8,
-      "factual_update": "Macy's Thanksgiving Day Parade held in New York City after weather delay",
-      "source": "CBS News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/video/macys-thanksgiving-day-parade-held-in-new-york-city-after-weather-delay/",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 2,
-      "corroborating_sources": [
-        "CBS News",
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/",
-        "https://www.cbsnews.com/video/macys-thanksgiving-day-parade-held-in-new-york-city-after-weather-delay/",
-        "https://www.cbsnews.com/video/what-to-expect-from-the-weather-during-the-busiest-travel-day-of-the-thanksgiving-holiday/",
-        "https://www.foxnews.com/media/macys-thanksgiving-day-parade-sparks-backlash-rocky-horror-performance-lingerie-style-costumes"
-      ],
-      "risk_flags": [],
-      "age_minutes": 121.7
+      "age_minutes": 76.4
     },
     {
       "id": "31600bbf005e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.3,
+      "urgency_score": 40.09,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.3,
+        "recency": 4.09,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -579,9 +547,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "04c43c778644",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:00:26Z",
-      "source_detection_latency_seconds": 9794.8,
+      "source_detection_latency_seconds": 10099.1,
       "factual_update": "Putin's war with Ukraine shows no signs of slowing down despite Trump's efforts",
       "source": "CBS News",
       "source_tier": 2,
@@ -595,17 +563,57 @@
         "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/"
       ],
       "risk_flags": [],
-      "age_minutes": 163.2
+      "age_minutes": 168.3
+    },
+    {
+      "id": "20d46ed365b8",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 38.19,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 6.19,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 6,
+        "independent_confirmations": 6,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2646054c06fd",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T02:42:00Z",
+      "source_detection_latency_seconds": 7605.1,
+      "factual_update": "Macy's Thanksgiving Day Parade held in New York City after weather delay",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/video/macys-thanksgiving-day-parade-held-in-new-york-city-after-weather-delay/",
+      "independent_source_count": 2,
+      "trusted_independent_source_count": 2,
+      "corroborating_sources": [
+        "CBS News",
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/video/macys-thanksgiving-day-parade-held-in-new-york-city-after-weather-delay/",
+        "https://www.cbsnews.com/video/what-to-expect-from-the-weather-during-the-busiest-travel-day-of-the-thanksgiving-holiday/",
+        "https://www.foxnews.com/media/macys-thanksgiving-day-parade-sparks-backlash-rocky-horror-performance-lingerie-style-costumes"
+      ],
+      "risk_flags": [],
+      "age_minutes": 126.8
     },
     {
       "id": "f81abeb6ba4c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 37.51,
+      "urgency_score": 37.04,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.51,
+        "recency": 9.04,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -616,9 +624,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0d54fec7a407",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:19:51Z",
-      "source_detection_latency_seconds": 5029.8,
+      "source_detection_latency_seconds": 5334.1,
       "factual_update": "We Are Still Dealing With the Consequences of the First World War",
       "source": "American Spectator",
       "source_tier": 3,
@@ -632,17 +640,17 @@
         "https://spectator.org/we-are-still-dealing-with-the-consequences-of-the-first-world-war/"
       ],
       "risk_flags": [],
-      "age_minutes": 83.8
+      "age_minutes": 88.9
     },
     {
       "id": "6dd5a3ecf150",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 37.14,
+      "urgency_score": 36.64,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.14,
+        "recency": 9.64,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -653,9 +661,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9181e845022f",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:26:13Z",
-      "source_detection_latency_seconds": 4647.8,
+      "source_detection_latency_seconds": 4952.1,
       "factual_update": "Iran Used Starlink to Attack U.S. Troops, and Elon Musk Is Furious",
       "source": "PJ Media",
       "source_tier": 3,
@@ -669,17 +677,17 @@
         "https://pjmedia.com/matt-margolis/2026/11/28/iran-used-starlink-to-attack-us-troops-and-elon-musk-is-furious-n4959822"
       ],
       "risk_flags": [],
-      "age_minutes": 77.5
+      "age_minutes": 82.5
     },
     {
       "id": "07114ef94e0b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.74,
+      "urgency_score": 36.36,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.74,
+        "recency": 7.36,
         "magnitude": 0,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -690,9 +698,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "860f0e3af3ab",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:59:12Z",
-      "source_detection_latency_seconds": 6268.8,
+      "source_detection_latency_seconds": 6573.1,
       "factual_update": "Investigators team up to solve mystery of missing Iowa teen",
       "source": "CBS News",
       "source_tier": 2,
@@ -706,54 +714,17 @@
         "https://www.cbsnews.com/news/jade-colvin-iowa-missing-teen-search-48-hours/"
       ],
       "risk_flags": [],
-      "age_minutes": 104.5
-    },
-    {
-      "id": "975f27525cfa",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 36.17,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 16.17,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "714646a3d9c1",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T04:12:53Z",
-      "source_detection_latency_seconds": 1847.8,
-      "factual_update": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 30.8
+      "age_minutes": 109.6
     },
     {
       "id": "955d83ade1b2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 35.68,
+      "urgency_score": 35.45,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.68,
+        "recency": 4.45,
         "magnitude": 7,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -764,9 +735,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b06f083e326c",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:08:57Z",
-      "source_detection_latency_seconds": 9283.8,
+      "source_detection_latency_seconds": 9588.1,
       "factual_update": "Saudi and Houthi forces continue to trade strikes",
       "source": "CBS News",
       "source_tier": 2,
@@ -780,17 +751,54 @@
         "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
       ],
       "risk_flags": [],
-      "age_minutes": 154.7
+      "age_minutes": 159.8
+    },
+    {
+      "id": "975f27525cfa",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 35.37,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 15.37,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "714646a3d9c1",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T04:12:53Z",
+      "source_detection_latency_seconds": 2152.1,
+      "factual_update": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "source": "BBC News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC News"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 35.9
     },
     {
       "id": "f7eccffe21cf",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 35.64,
+      "urgency_score": 35.31,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.64,
+        "recency": 6.31,
         "magnitude": 0,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -801,9 +809,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "749594a24148",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:43:56Z",
-      "source_detection_latency_seconds": 7184.8,
+      "source_detection_latency_seconds": 7489.1,
       "factual_update": "Trump says ‘act of God’ flooded DC golf course, continues to pressure federal judge to authorize his renovation",
       "source": "The Hill",
       "source_tier": 2,
@@ -817,17 +825,17 @@
         "https://thehill.com/homenews/administration/6246374-trump-pressures-judge-dc-golf/"
       ],
       "risk_flags": [],
-      "age_minutes": 119.7
+      "age_minutes": 124.8
     },
     {
       "id": "e4c792dd4b0f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 34.65,
+      "urgency_score": 33.93,
       "score_components": {
         "source_trust": 10,
-        "recency": 14.65,
+        "recency": 13.93,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -838,9 +846,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "277ed7e2b94f",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T04:03:01Z",
-      "source_detection_latency_seconds": 2439.8,
+      "source_detection_latency_seconds": 2744.1,
       "factual_update": "\"48 Hours\" show schedule",
       "source": "CBS News",
       "source_tier": 2,
@@ -854,17 +862,17 @@
         "https://www.cbsnews.com/48-hours/episode-schedule/"
       ],
       "risk_flags": [],
-      "age_minutes": 40.7
+      "age_minutes": 45.7
     },
     {
       "id": "7584948abb4d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 34.21,
+      "urgency_score": 33.51,
       "score_components": {
         "source_trust": 10,
-        "recency": 14.21,
+        "recency": 13.51,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -875,9 +883,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e72bd1f4bf0e",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T04:00:00Z",
-      "source_detection_latency_seconds": 2620.8,
+      "source_detection_latency_seconds": 2925.1,
       "factual_update": "Father and son detectives team up to solve haunting cold case murder",
       "source": "CBS News",
       "source_tier": 2,
@@ -891,17 +899,17 @@
         "https://www.cbsnews.com/news/sarah-hunter-vermont-murder-david-morrison-48-hours/"
       ],
       "risk_flags": [],
-      "age_minutes": 43.7
+      "age_minutes": 48.8
     },
     {
       "id": "465b189c26c4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 33.59,
+      "urgency_score": 33.46,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.59,
+        "recency": 2.46,
         "magnitude": 10,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -912,9 +920,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "477be9a5a18c",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:09:41Z",
-      "source_detection_latency_seconds": 12839.8,
+      "source_detection_latency_seconds": 13144.1,
       "factual_update": "Pedro Pascal breaks down in tears as he recalls past struggles with suicide ideation",
       "source": "Page Six",
       "source_tier": 3,
@@ -928,91 +936,17 @@
         "https://pagesix.com/2026/11/28/celebrity-news/pedro-pascal-breaks-down-in-tears-recalling-past-struggles-with-suicide-ideation/"
       ],
       "risk_flags": [],
-      "age_minutes": 214.0
-    },
-    {
-      "id": "83af3df8fc4b",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.73,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 20.73,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "8d46587eeb04",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T04:37:44Z",
-      "source_detection_latency_seconds": 356.8,
-      "factual_update": "Tracking FBS conference championship scenarios: Big Ten matchup set after Washington upsets Oregon",
-      "source": "CBS Sports",
-      "source_tier": 3,
-      "primary_source_link": "https://www.cbssports.com/college-football/news/conference-championship-scenarios-2026-big-ten-sec-acc-big-12/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBS Sports"
-      ],
-      "corroborating_links": [
-        "https://www.cbssports.com/college-football/news/conference-championship-scenarios-2026-big-ten-sec-acc-big-12/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 5.9
-    },
-    {
-      "id": "f5fdeee6537f",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.69,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 20.69,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "8288b0dfacbe",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T04:37:31Z",
-      "source_detection_latency_seconds": 369.8,
-      "factual_update": "UCLA backs into Big Ten title game with a massive assist",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/11/28/sports/ucla-backs-into-big-ten-title-game-with-huge-assist/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/11/28/sports/ucla-backs-into-big-ten-title-game-with-huge-assist/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 6.2
+      "age_minutes": 219.1
     },
     {
       "id": "274ebc45db3d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 32.45,
+      "urgency_score": 32.23,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.45,
+        "recency": 4.23,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1023,9 +957,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b6bf0f639719",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:03:48Z",
-      "source_detection_latency_seconds": 9592.8,
+      "source_detection_latency_seconds": 9897.1,
       "factual_update": "Y’all Heard Her! Stella Parton Says 2026 Soul Train Awards Tribute To Her Sister Dolly Parton Was “One For The Books”",
       "source": "The Shade Room",
       "source_tier": 3,
@@ -1039,17 +973,54 @@
         "https://theshaderoom.com/dolly-parton-sister-stella-parton-reacts-2026-soul-train-awards-tribute-mickey-guyton-brittney-spencer/"
       ],
       "risk_flags": [],
-      "age_minutes": 159.9
+      "age_minutes": 165.0
+    },
+    {
+      "id": "cb4708edc260",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.16,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.16,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "7f1f184b838a",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T04:40:00Z",
+      "source_detection_latency_seconds": 525.1,
+      "factual_update": "‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 8.8
     },
     {
       "id": "a466f1b21e2e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 32.21,
+      "urgency_score": 32.0,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.21,
+        "recency": 4.0,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1060,9 +1031,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:58:23Z",
-      "source_detection_latency_seconds": 9917.8,
+      "source_detection_latency_seconds": 10222.1,
       "factual_update": "WWE star Charlotte Flair emerges as MVP of Women's WarGames match after high-risk moonsault in team's win",
       "source": "Fox News",
       "source_tier": 2,
@@ -1076,17 +1047,91 @@
         "https://www.foxnews.com/outkick-sports/wwe-star-charlotte-flair-emerges-mvp-womens-wargames-match-high-risk-moonsault-teams-win"
       ],
       "risk_flags": [],
-      "age_minutes": 165.3
+      "age_minutes": 170.4
+    },
+    {
+      "id": "83af3df8fc4b",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.7,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 19.7,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "8288b0dfacbe",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T04:37:44Z",
+      "source_detection_latency_seconds": 661.1,
+      "factual_update": "Tracking FBS conference championship scenarios: Big Ten matchup set after Washington upsets Oregon",
+      "source": "CBS Sports",
+      "source_tier": 3,
+      "primary_source_link": "https://www.cbssports.com/college-football/news/conference-championship-scenarios-2026-big-ten-sec-acc-big-12/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "CBS Sports"
+      ],
+      "corroborating_links": [
+        "https://www.cbssports.com/college-football/news/conference-championship-scenarios-2026-big-ten-sec-acc-big-12/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 11.0
+    },
+    {
+      "id": "f5fdeee6537f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.66,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 19.66,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "7e1bee2c9eb5",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T04:37:31Z",
+      "source_detection_latency_seconds": 674.1,
+      "factual_update": "UCLA backs into Big Ten title game with a massive assist",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/11/28/sports/ucla-backs-into-big-ten-title-game-with-huge-assist/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/11/28/sports/ucla-backs-into-big-ten-title-game-with-huge-assist/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 11.2
     },
     {
       "id": "ead0ccd61f8b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.46,
+      "urgency_score": 30.89,
       "score_components": {
         "source_trust": 10,
-        "recency": 11.46,
+        "recency": 10.89,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1097,9 +1142,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2f1562096246",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:38:26Z",
-      "source_detection_latency_seconds": 3914.8,
+      "source_detection_latency_seconds": 4219.1,
       "factual_update": "Georgia GOP chair blames Rick Jackson’s campaign for midterm loss",
       "source": "The Hill",
       "source_tier": 2,
@@ -1113,17 +1158,17 @@
         "https://thehill.com/homenews/state-watch/6246386-georgia-gop-election-strategy-failure/"
       ],
       "risk_flags": [],
-      "age_minutes": 65.2
+      "age_minutes": 70.3
     },
     {
       "id": "deb461afd167",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.08,
+      "urgency_score": 29.59,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.08,
+        "recency": 9.59,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1134,9 +1179,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "294c583258c3",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:25:40Z",
-      "source_detection_latency_seconds": 4680.8,
+      "source_detection_latency_seconds": 4985.1,
       "factual_update": "Michigan's day went from bad to worse when their post-game Chick-fil-A caught on fire",
       "source": "Fox News",
       "source_tier": 2,
@@ -1150,17 +1195,17 @@
         "https://www.foxnews.com/outkick-sports/michigans-day-went-bad-worse-post-game-chick-fil-a-caught-fire"
       ],
       "risk_flags": [],
-      "age_minutes": 78.0
+      "age_minutes": 83.1
     },
     {
-      "id": "e78fc03c721a",
+      "id": "4beec74666e3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.21,
+      "urgency_score": 28.69,
       "score_components": {
         "source_trust": 2,
-        "recency": 17.21,
+        "recency": 16.69,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1170,71 +1215,34 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "14b8529e83c5",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T04:19:08Z",
-      "source_detection_latency_seconds": 1472.8,
-      "factual_update": "Mike Love Dies: Beach Boys Co-Founder Who Sang & Wrote Era-Defining Hits Was 85",
-      "source": "Deadline",
+      "matched_storyline_id": "4c9ba31df6a7",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T04:21:06Z",
+      "source_detection_latency_seconds": 1659.1,
+      "factual_update": "Wizards fire Brian Keefe: Washington moves on from coach amid stretch of 10 losses in 13 games",
+      "source": "CBS Sports",
       "source_tier": 3,
-      "primary_source_link": "https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/",
+      "primary_source_link": "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "Deadline"
+        "CBS Sports"
       ],
       "corroborating_links": [
-        "https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/"
+        "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/"
       ],
       "risk_flags": [],
-      "age_minutes": 24.5
-    },
-    {
-      "id": "dca492486213",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.0,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.0,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "24fd6e0288e2",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T00:43:55Z",
-      "source_detection_latency_seconds": 14385.8,
-      "factual_update": "Wake Forest all but secures College Football Playoff berth with win over Duke, sets up ACC clash with Miami",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/outkick-sports/wake-forest-secures-college-football-playoff-berth-win-duke-sets-acc-clash-miami",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.foxnews.com/outkick-sports/wake-forest-secures-college-football-playoff-berth-win-duke-sets-acc-clash-miami"
-      ],
-      "risk_flags": [],
-      "age_minutes": 239.8
+      "age_minutes": 27.7
     },
     {
       "id": "c71af09b09a1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.81,
+      "urgency_score": 28.32,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.81,
+        "recency": 9.32,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -1245,9 +1253,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c262ed4e1127",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:22:52Z",
-      "source_detection_latency_seconds": 4848.8,
+      "source_detection_latency_seconds": 5153.1,
       "factual_update": "Social Security’s Date With Arithmetic",
       "source": "American Spectator",
       "source_tier": 3,
@@ -1261,17 +1269,17 @@
         "https://spectator.org/social-securitys-date-with-arithmetic/"
       ],
       "risk_flags": [],
-      "age_minutes": 80.8
+      "age_minutes": 85.9
     },
     {
       "id": "f63eff63b2b3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.43,
+      "urgency_score": 28.21,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.43,
+        "recency": 4.21,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1282,9 +1290,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "53e1549f4f7a",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:03:19Z",
-      "source_detection_latency_seconds": 9621.8,
+      "source_detection_latency_seconds": 9926.1,
       "factual_update": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
       "source": "NPR News",
       "source_tier": 2,
@@ -1300,17 +1308,17 @@
         "https://www.theepochtimes.com/business/first-citizens-takes-over-failed-united-fidelity-in-largest-us-bank-failure-since-2024-post-6130538"
       ],
       "risk_flags": [],
-      "age_minutes": 160.4
+      "age_minutes": 165.4
     },
     {
       "id": "d171a27f0363",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.04,
+      "urgency_score": 25.74,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.04,
+        "recency": 5.74,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1321,9 +1329,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7f77d40186d3",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:34:26Z",
-      "source_detection_latency_seconds": 7754.8,
+      "source_detection_latency_seconds": 8059.1,
       "factual_update": "Many Americans finding inventive ways to save on grocery costs",
       "source": "CBS News",
       "source_tier": 2,
@@ -1337,17 +1345,17 @@
         "https://www.cbsnews.com/news/americans-inventive-ways-to-save-grocery-costs/"
       ],
       "risk_flags": [],
-      "age_minutes": 129.2
+      "age_minutes": 134.3
     },
     {
       "id": "7e0ceefa13e2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.84,
+      "urgency_score": 25.55,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.84,
+        "recency": 5.55,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1358,9 +1366,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d22603a211ae",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:30:58Z",
-      "source_detection_latency_seconds": 7962.8,
+      "source_detection_latency_seconds": 8267.1,
       "factual_update": "San Francisco charity marks 50 million meals served amid growing need",
       "source": "CBS News",
       "source_tier": 2,
@@ -1374,54 +1382,17 @@
         "https://www.cbsnews.com/video/san-francisco-charity-marks-50-million-meals-served-amid-growing-need/"
       ],
       "risk_flags": [],
-      "age_minutes": 132.7
-    },
-    {
-      "id": "5a9f66755776",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.69,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 6.69,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e3eab85c1168",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T02:44:38Z",
-      "source_detection_latency_seconds": 7142.8,
-      "factual_update": "Sen. Rosen Defends Social Security As ‘Not a Ponzi Scheme’ — X Quickly Explained Why She’s Wrong",
-      "source": "Twitchy",
-      "source_tier": 3,
-      "primary_source_link": "https://twitchy.com/justmindy/2026/11/28/jacky-rosen-medicare-ponzi-scheme-n2434862",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Twitchy"
-      ],
-      "corroborating_links": [
-        "https://twitchy.com/justmindy/2026/11/28/jacky-rosen-medicare-ponzi-scheme-n2434862"
-      ],
-      "risk_flags": [],
-      "age_minutes": 119.0
+      "age_minutes": 137.8
     },
     {
       "id": "50caf4ea8b83",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.66,
+      "urgency_score": 25.38,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.66,
+        "recency": 5.38,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1432,9 +1403,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4c7b7f0b3307",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:27:57Z",
-      "source_detection_latency_seconds": 8143.8,
+      "source_detection_latency_seconds": 8448.1,
       "factual_update": "Pregnant prisoner who escaped in New Mexico remains at large",
       "source": "CBS News",
       "source_tier": 2,
@@ -1448,17 +1419,54 @@
         "https://www.cbsnews.com/video/pregnant-prisoner-who-escaped-in-new-mexico-remains-at-large/"
       ],
       "risk_flags": [],
-      "age_minutes": 135.7
+      "age_minutes": 140.8
+    },
+    {
+      "id": "5a9f66755776",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.36,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 6.36,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e3eab85c1168",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T02:44:38Z",
+      "source_detection_latency_seconds": 7447.1,
+      "factual_update": "Sen. Rosen Defends Social Security As ‘Not a Ponzi Scheme’ — X Quickly Explained Why She’s Wrong",
+      "source": "Twitchy",
+      "source_tier": 3,
+      "primary_source_link": "https://twitchy.com/justmindy/2026/11/28/jacky-rosen-medicare-ponzi-scheme-n2434862",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Twitchy"
+      ],
+      "corroborating_links": [
+        "https://twitchy.com/justmindy/2026/11/28/jacky-rosen-medicare-ponzi-scheme-n2434862"
+      ],
+      "risk_flags": [],
+      "age_minutes": 124.1
     },
     {
       "id": "86e322d6ae73",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.43,
+      "urgency_score": 25.21,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.43,
+        "recency": 4.21,
         "magnitude": 0,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -1469,9 +1477,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e7bb6c7c39b0",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:03:24Z",
-      "source_detection_latency_seconds": 9616.8,
+      "source_detection_latency_seconds": 9921.1,
       "factual_update": "Netanyahu Offers Rival First Turn as PM to Avert ‘Existential Danger'",
       "source": "Breitbart",
       "source_tier": 3,
@@ -1485,17 +1493,17 @@
         "https://www.breitbart.com/politics/2026/11/28/netanyahu-offers-rival-first-turn-as-pm-to-avert-existential-danger/"
       ],
       "risk_flags": [],
-      "age_minutes": 160.3
+      "age_minutes": 165.4
     },
     {
       "id": "656bd779cce9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.26,
+      "urgency_score": 24.61,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.26,
+        "recency": 12.61,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1506,9 +1514,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "952a7ea8c540",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:53:05Z",
-      "source_detection_latency_seconds": 3035.8,
+      "source_detection_latency_seconds": 3340.1,
       "factual_update": "Fireworks Balloon Ignites Over Myanmar Crowd, Burning 16 Spectators",
       "source": "Breitbart",
       "source_tier": 3,
@@ -1522,17 +1530,17 @@
         "https://www.breitbart.com/pre-viral/2026/11/28/fireworks-balloon-ignites-over-myanmar-crowd-burning-16-spectators/"
       ],
       "risk_flags": [],
-      "age_minutes": 50.6
+      "age_minutes": 55.7
     },
     {
       "id": "cb299e9aa173",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.25,
+      "urgency_score": 24.59,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.25,
+        "recency": 12.59,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1543,9 +1551,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5395b14e539e",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:52:58Z",
-      "source_detection_latency_seconds": 3042.8,
+      "source_detection_latency_seconds": 3347.1,
       "factual_update": "Dem gov admits he signed up kids for Trump accounts, urges parents to follow suit: ‘It just makes 100% sense’",
       "source": "New York Post",
       "source_tier": 3,
@@ -1559,54 +1567,17 @@
         "https://nypost.com/2026/11/28/us-news/dem-gov-admits-hes-set-up-trump-accounts-for-his-kids-urges-parents-to-do-the-same/"
       ],
       "risk_flags": [],
-      "age_minutes": 50.7
-    },
-    {
-      "id": "cb4708edc260",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.21,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.21,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T04:40:00Z",
-      "source_detection_latency_seconds": 220.8,
-      "factual_update": "‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 3.7
+      "age_minutes": 55.8
     },
     {
       "id": "bd4b150d8a51",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.72,
+      "urgency_score": 24.48,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.72,
+        "recency": 4.48,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1617,9 +1588,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "836143808f70",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:09:43Z",
-      "source_detection_latency_seconds": 9237.8,
+      "source_detection_latency_seconds": 9542.1,
       "factual_update": "Thousands still without power after Thanksgiving storms",
       "source": "CBS News",
       "source_tier": 2,
@@ -1633,121 +1604,10 @@
         "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/"
       ],
       "risk_flags": [],
-      "age_minutes": 154.0
+      "age_minutes": 159.0
     },
     {
       "id": "acdd29c67c62",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.63,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 4.63,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "34d40cba99fc",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T02:07:51Z",
-      "source_detection_latency_seconds": 9349.8,
-      "factual_update": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
-      "source": "CBS News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "CBS News"
-      ],
-      "corroborating_links": [
-        "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 155.8
-    },
-    {
-      "id": "567174595711",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.6,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 12.6,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "96101892d2df",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T03:47:56Z",
-      "source_detection_latency_seconds": 3344.8,
-      "factual_update": "College football winners, losers: Jeremiah Smith, Ohio State obliterate Michigan; UCLA melts down",
-      "source": "CBS Sports",
-      "source_tier": 3,
-      "primary_source_link": "https://www.cbssports.com/college-football/news/college-football-winners-losers-ucla-iowa-surge/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBS Sports"
-      ],
-      "corroborating_links": [
-        "https://www.cbssports.com/college-football/news/college-football-winners-losers-ucla-iowa-surge/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 55.7
-    },
-    {
-      "id": "31ee5c36e02f",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.53,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 12.53,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "2fe7835cfdc3",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T03:47:25Z",
-      "source_detection_latency_seconds": 3375.8,
-      "factual_update": "'Don't Flush Babies Act' to require abortion pill providers to supply catch kits",
-      "source": "The Christian Post",
-      "source_tier": 3,
-      "primary_source_link": "https://www.christianpost.com/news/us-lawmaker-aims-to-stop-babies-being-flushed-down-toilets.html",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Christian Post"
-      ],
-      "corroborating_links": [
-        "https://www.christianpost.com/news/us-lawmaker-aims-to-stop-babies-being-flushed-down-toilets.html"
-      ],
-      "risk_flags": [],
-      "age_minutes": 56.3
-    },
-    {
-      "id": "2643e9c07c8a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -1764,10 +1624,47 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "34d40cba99fc",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T02:07:51Z",
+      "source_detection_latency_seconds": 9654.1,
+      "factual_update": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 160.9
+    },
+    {
+      "id": "2643e9c07c8a",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.18,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 4.18,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "4ece4b952488",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:02:40Z",
-      "source_detection_latency_seconds": 9660.8,
+      "source_detection_latency_seconds": 9965.1,
       "factual_update": "Melee breaks out on the field after Penn State pulls off massive comeback over Maryland",
       "source": "Fox News",
       "source_tier": 2,
@@ -1781,17 +1678,91 @@
         "https://www.foxnews.com/outkick-sports/melee-breaks-field-penn-state-pulls-massive-comeback-maryland"
       ],
       "risk_flags": [],
-      "age_minutes": 161.0
+      "age_minutes": 166.1
+    },
+    {
+      "id": "567174595711",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.98,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.98,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "96101892d2df",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T03:47:56Z",
+      "source_detection_latency_seconds": 3649.1,
+      "factual_update": "College football winners, losers: Jeremiah Smith, Ohio State obliterate Michigan; UCLA melts down",
+      "source": "CBS Sports",
+      "source_tier": 3,
+      "primary_source_link": "https://www.cbssports.com/college-football/news/college-football-winners-losers-ucla-iowa-surge/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "CBS Sports"
+      ],
+      "corroborating_links": [
+        "https://www.cbssports.com/college-football/news/college-football-winners-losers-ucla-iowa-surge/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 60.8
+    },
+    {
+      "id": "31ee5c36e02f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.91,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.91,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2fe7835cfdc3",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T03:47:25Z",
+      "source_detection_latency_seconds": 3680.1,
+      "factual_update": "'Don't Flush Babies Act' to require abortion pill providers to supply catch kits",
+      "source": "The Christian Post",
+      "source_tier": 3,
+      "primary_source_link": "https://www.christianpost.com/news/us-lawmaker-aims-to-stop-babies-being-flushed-down-toilets.html",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Christian Post"
+      ],
+      "corroborating_links": [
+        "https://www.christianpost.com/news/us-lawmaker-aims-to-stop-babies-being-flushed-down-toilets.html"
+      ],
+      "risk_flags": [],
+      "age_minutes": 61.3
     },
     {
       "id": "d23b2c423228",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.65,
+      "urgency_score": 23.52,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.65,
+        "recency": 2.52,
         "magnitude": 0,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -1802,9 +1773,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "587d6d00bc63",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:12:00Z",
-      "source_detection_latency_seconds": 12700.8,
+      "source_detection_latency_seconds": 13005.1,
       "factual_update": "Trump's Pressure on Mexican Gov't Pays Off Big Time as Historic Crackdowns Take Out Cartel Lords Flooding the US with Drugs",
       "source": "Western Journal",
       "source_tier": 3,
@@ -1818,17 +1789,17 @@
         "https://www.westernjournal.com/trumps-pressure-mexican-govt-pays-off-big-time-historic-crackdowns-take-cartel-lords-flooding-us-drugs/"
       ],
       "risk_flags": [],
-      "age_minutes": 211.7
+      "age_minutes": 216.8
     },
     {
       "id": "f4f648d4595d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.62,
+      "urgency_score": 23.44,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.62,
+        "recency": 3.44,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1839,9 +1810,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "835b786e6ea2",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:43:13Z",
-      "source_detection_latency_seconds": 10827.8,
+      "source_detection_latency_seconds": 11132.1,
       "factual_update": "I can't picture myself getting married as a disabled woman",
       "source": "BBC News",
       "source_tier": 2,
@@ -1855,17 +1826,17 @@
         "https://www.bbc.co.uk/news/articles/crwy43ew9d27o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 180.5
+      "age_minutes": 185.5
     },
     {
       "id": "375173570f66",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.59,
+      "urgency_score": 23.02,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.59,
+        "recency": 11.02,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1876,9 +1847,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a2c591794fea",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:39:35Z",
-      "source_detection_latency_seconds": 3845.8,
+      "source_detection_latency_seconds": 4150.1,
       "factual_update": "Islanders bring effort coach demanded in grind-out win over Flyers",
       "source": "New York Post",
       "source_tier": 3,
@@ -1892,17 +1863,17 @@
         "https://nypost.com/2026/11/28/sports/islanders-up-effort-in-win-over-flyers-that-still-had-sloppy-moments/"
       ],
       "risk_flags": [],
-      "age_minutes": 64.1
+      "age_minutes": 69.2
     },
     {
       "id": "250271923500",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.99,
+      "urgency_score": 22.85,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.99,
+        "recency": 2.85,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1913,9 +1884,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3111e4b05c9f",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:24:13Z",
-      "source_detection_latency_seconds": 11967.8,
+      "source_detection_latency_seconds": 12272.1,
       "factual_update": "Wyoming linebacker levels on-field official in what should become a blooper reel mainstay",
       "source": "Fox News",
       "source_tier": 2,
@@ -1929,17 +1900,17 @@
         "https://www.foxnews.com/outkick-sports/wyoming-linebacker-levels-on-field-official-blooper-reel-mainstay"
       ],
       "risk_flags": [],
-      "age_minutes": 199.5
+      "age_minutes": 204.5
     },
     {
       "id": "389681543a8c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.76,
+      "urgency_score": 22.23,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.76,
+        "recency": 10.23,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1950,9 +1921,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "90efca07e6c5",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:32:08Z",
-      "source_detection_latency_seconds": 4292.8,
+      "source_detection_latency_seconds": 4597.1,
       "factual_update": "Jordon Hudson returns to the sidelines at Bill Belichick’s latest UNC game — nearly 1 month after their split",
       "source": "New York Post",
       "source_tier": 3,
@@ -1966,54 +1937,17 @@
         "https://pagesix.com/2026/11/28/celebrity-news/jordon-hudson-returns-to-the-sidelines-at-bill-belichicks-latest-unc-game/"
       ],
       "risk_flags": [],
-      "age_minutes": 71.5
-    },
-    {
-      "id": "f969a3cc3af8",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.53,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.53,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "8b610db413b6",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T03:30:00Z",
-      "source_detection_latency_seconds": 4420.8,
-      "factual_update": "How Richard Kind and Christy Carlson Romano got iconic ‘Inside Out’ and ‘Kim Possible’ lines into ‘Holiday Ever After’",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://decider.com/2026/11/28/how-richard-kind-christy-carlson-romano-inside-out-kim-possible-lines-holiday-ever-after/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://decider.com/2026/11/28/how-richard-kind-christy-carlson-romano-inside-out-kim-possible-lines-holiday-ever-after/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 73.7
+      "age_minutes": 76.6
     },
     {
       "id": "ee530b8fa114",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.23,
+      "urgency_score": 22.12,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.23,
+        "recency": 2.12,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2024,9 +1958,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2398eae3fc03",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T00:54:39Z",
-      "source_detection_latency_seconds": 13741.8,
+      "source_detection_latency_seconds": 14046.1,
       "factual_update": "November to end with heavy rain but drought continues into winter for many",
       "source": "BBC News",
       "source_tier": 2,
@@ -2040,17 +1974,54 @@
         "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 229.0
+      "age_minutes": 234.1
+    },
+    {
+      "id": "f969a3cc3af8",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.01,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 10.01,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "8b610db413b6",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T03:30:00Z",
+      "source_detection_latency_seconds": 4725.1,
+      "factual_update": "How Richard Kind and Christy Carlson Romano got iconic ‘Inside Out’ and ‘Kim Possible’ lines into ‘Holiday Ever After’",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://decider.com/2026/11/28/how-richard-kind-christy-carlson-romano-inside-out-kim-possible-lines-holiday-ever-after/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://decider.com/2026/11/28/how-richard-kind-christy-carlson-romano-inside-out-kim-possible-lines-holiday-ever-after/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 78.8
     },
     {
       "id": "7508dee3d602",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.04,
+      "urgency_score": 21.89,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.04,
+        "recency": 2.89,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -2061,9 +2032,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5f2c96700e9d",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:25:51Z",
-      "source_detection_latency_seconds": 11869.8,
+      "source_detection_latency_seconds": 12174.1,
       "factual_update": "Lane Kiffin's rivalry win upstaged by looming roster overhaul, SEC expulsion vote for LSU",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2077,91 +2048,17 @@
         "https://www.cbssports.com/college-football/news/lane-kiffins-win-upstaged-roster-overhaul-sec-expulsion-vote-lsu/"
       ],
       "risk_flags": [],
-      "age_minutes": 197.8
-    },
-    {
-      "id": "0936a80a5027",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.01,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.01,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "1582000b323d",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T00:44:32Z",
-      "source_detection_latency_seconds": 14348.8,
-      "factual_update": "Cohen regrets not running for reelection, says he ‘could have won one of the districts for sure’",
-      "source": "The Hill",
-      "source_tier": 2,
-      "primary_source_link": "https://thehill.com/homenews/house/6246347-steve-cohen-tennessee-redistricting-regret/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "The Hill"
-      ],
-      "corroborating_links": [
-        "https://thehill.com/homenews/house/6246347-steve-cohen-tennessee-redistricting-regret/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 239.1
-    },
-    {
-      "id": "39dc1afb8150",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 21.92,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 9.92,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "6a4bdf07c849",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T03:24:03Z",
-      "source_detection_latency_seconds": 4777.8,
-      "factual_update": "Sarah Strong shows UConn still can be elite in team’s impressive win over No. 5 Duke",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/11/28/sports/sarah-strong-dominates-in-uconns-impessive-win-over-no-5-duke/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/11/28/sports/sarah-strong-dominates-in-uconns-impessive-win-over-no-5-duke/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 79.6
+      "age_minutes": 202.9
     },
     {
       "id": "bbdb575e3645",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.87,
+      "urgency_score": 21.73,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.87,
+        "recency": 2.73,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -2172,9 +2069,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "459225ec4534",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:20:00Z",
-      "source_detection_latency_seconds": 12220.8,
+      "source_detection_latency_seconds": 12525.1,
       "factual_update": "Rudy Giuliani Defines the Presidential Medal of Freedom",
       "source": "Hot Air",
       "source_tier": 3,
@@ -2188,17 +2085,17 @@
         "https://hotair.com/headlines/2026/11/28/rudy-giuliani-defines-the-presidential-medal-of-freedom-n3821379"
       ],
       "risk_flags": [],
-      "age_minutes": 203.7
+      "age_minutes": 208.8
     },
     {
       "id": "430f64595319",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.84,
+      "urgency_score": 21.7,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.84,
+        "recency": 2.7,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -2209,9 +2106,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e60f59de8d53",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:19:00Z",
-      "source_detection_latency_seconds": 12280.8,
+      "source_detection_latency_seconds": 12585.1,
       "factual_update": "This Advent, Christians Face Persecution in Dozens of Countries",
       "source": "PJ Media",
       "source_tier": 3,
@@ -2225,17 +2122,54 @@
         "https://pjmedia.com/catherinesalgado/2026/11/28/this-advent-christians-face-persecution-in-dozens-of-countries-n4959817"
       ],
       "risk_flags": [],
-      "age_minutes": 204.7
+      "age_minutes": 209.8
+    },
+    {
+      "id": "39dc1afb8150",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 21.43,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 9.43,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "6a4bdf07c849",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T03:24:03Z",
+      "source_detection_latency_seconds": 5082.1,
+      "factual_update": "Sarah Strong shows UConn still can be elite in team’s impressive win over No. 5 Duke",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/11/28/sports/sarah-strong-dominates-in-uconns-impessive-win-over-no-5-duke/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/11/28/sports/sarah-strong-dominates-in-uconns-impessive-win-over-no-5-duke/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 84.7
     },
     {
       "id": "d9b21a0bdae9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.81,
+      "urgency_score": 21.32,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.81,
+        "recency": 9.32,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2246,9 +2180,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "eac327e992de",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:22:52Z",
-      "source_detection_latency_seconds": 4848.8,
+      "source_detection_latency_seconds": 5153.1,
       "factual_update": "Summer Lee’s Socialist Staying Power",
       "source": "American Spectator",
       "source_tier": 3,
@@ -2262,17 +2196,17 @@
         "https://spectator.org/summer-lees-socialist-staying-power/"
       ],
       "risk_flags": [],
-      "age_minutes": 80.8
+      "age_minutes": 85.9
     },
     {
       "id": "e438f48c3494",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.8,
+      "urgency_score": 21.32,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.8,
+        "recency": 9.32,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2283,9 +2217,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "607f76dcde11",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:22:51Z",
-      "source_detection_latency_seconds": 4849.8,
+      "source_detection_latency_seconds": 5154.1,
       "factual_update": "Nazism and Communism: The Shared Roots of Totalitarianism",
       "source": "American Spectator",
       "source_tier": 3,
@@ -2299,54 +2233,17 @@
         "https://spectator.org/nazism-and-communism-the-shared-roots-of-totalitarianism/"
       ],
       "risk_flags": [],
-      "age_minutes": 80.8
-    },
-    {
-      "id": "4beec74666e3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 21.55,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 17.55,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T04:21:06Z",
-      "source_detection_latency_seconds": 1354.8,
-      "factual_update": "Wizards fire Brian Keefe: Washington moves on from coach amid stretch of 10 losses in 13 games",
-      "source": "CBS Sports",
-      "source_tier": 3,
-      "primary_source_link": "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBS Sports"
-      ],
-      "corroborating_links": [
-        "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 22.6
+      "age_minutes": 85.9
     },
     {
       "id": "6d498239da2a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.52,
+      "urgency_score": 21.04,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.52,
+        "recency": 9.04,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2357,9 +2254,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fbe538c6943a",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:19:52Z",
-      "source_detection_latency_seconds": 5028.8,
+      "source_detection_latency_seconds": 5333.1,
       "factual_update": "Luigi Mangione and America’s Obsession With Outlaw Heroes",
       "source": "American Spectator",
       "source_tier": 3,
@@ -2373,17 +2270,17 @@
         "https://spectator.org/luigi-mangione-and-americas-obsession-with-outlaw-heroes/"
       ],
       "risk_flags": [],
-      "age_minutes": 83.8
+      "age_minutes": 88.9
     },
     {
       "id": "e7ac777eafab",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.36,
+      "urgency_score": 20.89,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.36,
+        "recency": 8.89,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2394,9 +2291,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0b0006fb662d",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:18:11Z",
-      "source_detection_latency_seconds": 5129.8,
+      "source_detection_latency_seconds": 5434.1,
       "factual_update": "Blackbirds may recognize venomous snakes without ever encountering them",
       "source": "ScienceDaily",
       "source_tier": 3,
@@ -2410,17 +2307,17 @@
         "https://www.sciencedaily.com/releases/2026/11/261126063328.htm"
       ],
       "risk_flags": [],
-      "age_minutes": 85.5
+      "age_minutes": 90.6
     },
     {
       "id": "567855666f8e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.23,
+      "urgency_score": 20.78,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.23,
+        "recency": 8.78,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2431,9 +2328,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "470285c5fe59",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:16:51Z",
-      "source_detection_latency_seconds": 5209.8,
+      "source_detection_latency_seconds": 5514.1,
       "factual_update": "Arab Voices for Peace: Confronting the History of Jewish Expulsion",
       "source": "American Spectator",
       "source_tier": 3,
@@ -2447,17 +2344,17 @@
         "https://spectator.org/arab-voices-for-peace-confronting-the-history-of-jewish-expulsion/"
       ],
       "risk_flags": [],
-      "age_minutes": 86.8
+      "age_minutes": 91.9
     },
     {
       "id": "da350c255651",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.09,
+      "urgency_score": 20.64,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.09,
+        "recency": 8.64,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2468,9 +2365,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b97371ae48b2",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:15:15Z",
-      "source_detection_latency_seconds": 5305.8,
+      "source_detection_latency_seconds": 5610.1,
       "factual_update": "The new Golden Age",
       "source": "Power Line",
       "source_tier": 3,
@@ -2484,17 +2381,17 @@
         "https://www.powerlineblog.com/archives/2026/11/the-new-golden-age.php"
       ],
       "risk_flags": [],
-      "age_minutes": 88.4
+      "age_minutes": 93.5
     },
     {
       "id": "9a27c06080f4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.58,
+      "urgency_score": 20.36,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.58,
+        "recency": 4.36,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2505,9 +2402,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:06:48Z",
-      "source_detection_latency_seconds": 9412.8,
+      "source_detection_latency_seconds": 9717.1,
       "factual_update": "Iowa detonation did not increase levels of lead in water, EPA says",
       "source": "CBS News",
       "source_tier": 2,
@@ -2523,17 +2420,17 @@
         "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/"
       ],
       "risk_flags": [],
-      "age_minutes": 156.9
+      "age_minutes": 162.0
     },
     {
       "id": "a75d5df8eec4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.25,
+      "urgency_score": 19.84,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.25,
+        "recency": 7.84,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2544,9 +2441,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "28f459b58424",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:05:38Z",
-      "source_detection_latency_seconds": 5882.8,
+      "source_detection_latency_seconds": 6187.1,
       "factual_update": "Rangers grind out win over Flames to snap three-game skid",
       "source": "New York Post",
       "source_tier": 3,
@@ -2560,17 +2457,17 @@
         "https://nypost.com/2026/11/28/sports/rangers-grind-out-win-over-flames-to-snap-three-game-skid/"
       ],
       "risk_flags": [],
-      "age_minutes": 98.0
+      "age_minutes": 103.1
     },
     {
       "id": "331584716e30",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.82,
+      "urgency_score": 19.44,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.82,
+        "recency": 7.44,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2581,9 +2478,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e870253328d9",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:00:16Z",
-      "source_detection_latency_seconds": 6204.8,
+      "source_detection_latency_seconds": 6509.1,
       "factual_update": "Baby Food Being Kept Under Lock and Key Is Proof That Capitalism Is a Death Cult",
       "source": "Twitchy",
       "source_tier": 3,
@@ -2597,17 +2494,17 @@
         "https://twitchy.com/brettt/2026/11/28/baby-food-being-kept-under-lock-and-key-proof-that-capitalism-is-a-death-cult-n2434838"
       ],
       "risk_flags": [],
-      "age_minutes": 103.4
+      "age_minutes": 108.5
     },
     {
       "id": "571fd128eae4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.81,
+      "urgency_score": 19.42,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.81,
+        "recency": 7.42,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2618,9 +2515,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "699c3a197e55",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:00:04Z",
-      "source_detection_latency_seconds": 6216.8,
+      "source_detection_latency_seconds": 6521.1,
       "factual_update": "Malaysia Airlines Parent Commits to Buying Up to 16 Boeing Dreamliners",
       "source": "The Epoch Times",
       "source_tier": 3,
@@ -2634,17 +2531,17 @@
         "https://www.theepochtimes.com/business/malaysia-airlines-parent-commits-to-buying-up-to-16-boeing-dreamliners-6130467"
       ],
       "risk_flags": [],
-      "age_minutes": 103.6
+      "age_minutes": 108.7
     },
     {
       "id": "facd1a3209d3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.8,
+      "urgency_score": 19.42,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.8,
+        "recency": 7.42,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2655,9 +2552,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5fd2a3c3f969",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T03:00:00Z",
-      "source_detection_latency_seconds": 6220.8,
+      "source_detection_latency_seconds": 6525.1,
       "factual_update": "Lacey Chabert teases Hallmark and Walt Disney World’s new ‘Holiday Ever After’ movie as “the ultimate Christmas magic”",
       "source": "New York Post",
       "source_tier": 3,
@@ -2671,17 +2568,17 @@
         "https://decider.com/2026/11/28/lacey-chabert-teases-hallmark-and-walt-disney-worlds-new-holiday-ever-after-movie-as-the-ultimate-christmas-magic/"
       ],
       "risk_flags": [],
-      "age_minutes": 103.7
+      "age_minutes": 108.8
     },
     {
       "id": "00cd6d587835",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.72,
+      "urgency_score": 19.34,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.72,
+        "recency": 7.34,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2692,9 +2589,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5ffabbce4b02",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:58:59Z",
-      "source_detection_latency_seconds": 6281.8,
+      "source_detection_latency_seconds": 6586.1,
       "factual_update": "Caleb Williams takes shot at UCLA after USC humiliates Bruins in rivalry matchup",
       "source": "New York Post",
       "source_tier": 3,
@@ -2708,17 +2605,17 @@
         "https://nypost.com/2026/11/28/sports/caleb-williams-takes-shot-at-ucla-after-usc-obliterates-bruins-in-rivalry-matchup/"
       ],
       "risk_flags": [],
-      "age_minutes": 104.7
+      "age_minutes": 109.8
     },
     {
       "id": "589489575eb8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.85,
+      "urgency_score": 18.51,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.85,
+        "recency": 6.51,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2729,9 +2626,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d839b87a1a90",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:47:03Z",
-      "source_detection_latency_seconds": 6997.8,
+      "source_detection_latency_seconds": 7302.1,
       "factual_update": "After the quakes: Three scenarios for what may be next — including the worst case",
       "source": "New York Post",
       "source_tier": 3,
@@ -2745,17 +2642,17 @@
         "https://nypost.com/2026/11/28/opinion/after-the-quakes-three-scenarios-for-what-may-be-next-including-the-worst-case/"
       ],
       "risk_flags": [],
-      "age_minutes": 116.6
+      "age_minutes": 121.7
     },
     {
       "id": "24a8c7df9005",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.34,
+      "urgency_score": 18.03,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.34,
+        "recency": 6.03,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2766,9 +2663,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "af80ef5e84a4",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:39:18Z",
-      "source_detection_latency_seconds": 7462.8,
+      "source_detection_latency_seconds": 7767.1,
       "factual_update": "Nets hang on for tight win over Hornets after fourth-quarter collapse",
       "source": "New York Post",
       "source_tier": 3,
@@ -2782,17 +2679,17 @@
         "https://nypost.com/2026/11/28/sports/nets-hang-on-for-tight-win-over-hornets-after-fourth-quarter-collapse/"
       ],
       "risk_flags": [],
-      "age_minutes": 124.4
+      "age_minutes": 129.5
     },
     {
       "id": "0a3cf7129b60",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.1,
+      "urgency_score": 17.8,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.1,
+        "recency": 5.8,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2803,9 +2700,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:35:27Z",
-      "source_detection_latency_seconds": 7693.8,
+      "source_detection_latency_seconds": 7998.1,
       "factual_update": "Pregnant inmate escapes in prison SUV after stop at Whataburger",
       "source": "CBS News",
       "source_tier": 2,
@@ -2819,17 +2716,17 @@
         "https://www.cbsnews.com/news/pregnant-prisoner-escapes-corrections-vehicle-new-mexico/"
       ],
       "risk_flags": [],
-      "age_minutes": 128.2
+      "age_minutes": 133.3
     },
     {
       "id": "e97ccba52f27",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.01,
+      "urgency_score": 17.72,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.01,
+        "recency": 5.72,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2840,9 +2737,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a4563b4564cd",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:33:59Z",
-      "source_detection_latency_seconds": 7781.8,
+      "source_detection_latency_seconds": 8086.1,
       "factual_update": "Anthony Duclair exits with apparent knee injury in potential Islanders nightmare",
       "source": "New York Post",
       "source_tier": 3,
@@ -2856,17 +2753,17 @@
         "https://nypost.com/2026/11/28/sports/anthony-duclair-exits-with-apparent-knee-injury-in-potential-islanders-nightmare/"
       ],
       "risk_flags": [],
-      "age_minutes": 129.7
+      "age_minutes": 134.8
     },
     {
       "id": "c9bfd34a3e7d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.94,
+      "urgency_score": 17.65,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.94,
+        "recency": 5.65,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2877,9 +2774,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f44bd885e3ae",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:32:49Z",
-      "source_detection_latency_seconds": 7851.8,
+      "source_detection_latency_seconds": 8156.1,
       "factual_update": "Aaron Rodgers comments sparked game-changing Steelers meeting that ‘humbled’ Mike McCarthy",
       "source": "New York Post",
       "source_tier": 3,
@@ -2893,17 +2790,17 @@
         "https://nypost.com/2026/11/28/sports/aaron-rodgers-comments-sparked-steelers-meeting-that-humbled-mike-mccarthy/"
       ],
       "risk_flags": [],
-      "age_minutes": 130.9
+      "age_minutes": 135.9
     },
     {
       "id": "07a37cc3b13a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.75,
+      "urgency_score": 17.46,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.75,
+        "recency": 5.46,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2914,9 +2811,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ea2e0af0070b",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:29:27Z",
-      "source_detection_latency_seconds": 8053.8,
+      "source_detection_latency_seconds": 8358.1,
       "factual_update": "Alex Vesia’s wife posts cute announcement of $39M Mets deal and Dodgers fans are reeling",
       "source": "New York Post",
       "source_tier": 3,
@@ -2930,47 +2827,10 @@
         "https://nypost.com/2026/11/28/sports/alex-vesias-wife-posts-unique-announcement-of-39m-mets-deal-and-dodgers-fans-are-reeling/"
       ],
       "risk_flags": [],
-      "age_minutes": 134.2
+      "age_minutes": 139.3
     },
     {
       "id": "91af61d15db3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.62,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.62,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "d7b94a37be83",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T02:27:15Z",
-      "source_detection_latency_seconds": 8185.8,
-      "factual_update": "Dave Chappelle Defends His Mockery of Charlie Kirk’s Death, Names the Real ‘Enemy’",
-      "source": "RedState",
-      "source_tier": 3,
-      "primary_source_link": "https://redstate.com/kyle-becker/2026/11/28/dave-chappelle-defends-his-mockery-of-charlie-kirks-death-names-the-real-enemy-n2209902",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "RedState"
-      ],
-      "corroborating_links": [
-        "https://redstate.com/kyle-becker/2026/11/28/dave-chappelle-defends-his-mockery-of-charlie-kirks-death-names-the-real-enemy-n2209902"
-      ],
-      "risk_flags": [],
-      "age_minutes": 136.4
-    },
-    {
-      "id": "b1c99c5d0538",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -2987,10 +2847,47 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "d7b94a37be83",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
+      "source_published_at": "2026-11-29T02:27:15Z",
+      "source_detection_latency_seconds": 8490.1,
+      "factual_update": "Dave Chappelle Defends His Mockery of Charlie Kirk’s Death, Names the Real ‘Enemy’",
+      "source": "RedState",
+      "source_tier": 3,
+      "primary_source_link": "https://redstate.com/kyle-becker/2026/11/28/dave-chappelle-defends-his-mockery-of-charlie-kirks-death-names-the-real-enemy-n2209902",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "RedState"
+      ],
+      "corroborating_links": [
+        "https://redstate.com/kyle-becker/2026/11/28/dave-chappelle-defends-his-mockery-of-charlie-kirks-death-names-the-real-enemy-n2209902"
+      ],
+      "risk_flags": [],
+      "age_minutes": 141.5
+    },
+    {
+      "id": "b1c99c5d0538",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.07,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.07,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "3a33cfe77539",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:22:01Z",
-      "source_detection_latency_seconds": 8499.8,
+      "source_detection_latency_seconds": 8804.1,
       "factual_update": "Larry Birkhead shares never-before-seen video of Anna Nicole Smith for what would have been her 59th birthday",
       "source": "Page Six",
       "source_tier": 3,
@@ -3004,17 +2901,17 @@
         "https://pagesix.com/2026/11/28/celebrity-news/larry-birkhead-shares-never-before-seen-video-of-anna-nicole-smith/"
       ],
       "risk_flags": [],
-      "age_minutes": 141.7
+      "age_minutes": 146.7
     },
     {
       "id": "e0456df33b8e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.47,
+      "urgency_score": 16.25,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.47,
+        "recency": 4.25,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3025,9 +2922,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "95f9c004e576",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:04:20Z",
-      "source_detection_latency_seconds": 9560.8,
+      "source_detection_latency_seconds": 9865.1,
       "factual_update": "WWE Star, Bronson Reed, 38, Dies Weeks After Riyadh Injury",
       "source": "Breitbart",
       "source_tier": 3,
@@ -3041,17 +2938,17 @@
         "https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/"
       ],
       "risk_flags": [],
-      "age_minutes": 159.3
+      "age_minutes": 164.4
     },
     {
       "id": "894f282f4b33",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.31,
+      "urgency_score": 16.1,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.31,
+        "recency": 4.1,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3062,9 +2959,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "535d63e8dbfe",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:00:39Z",
-      "source_detection_latency_seconds": 9781.8,
+      "source_detection_latency_seconds": 10086.1,
       "factual_update": "Lib Has Been Presenting Evidence for Two Years That Elon Musk Rigged the 2024 Election for Trump",
       "source": "Twitchy",
       "source_tier": 3,
@@ -3078,17 +2975,17 @@
         "https://twitchy.com/brettt/2026/11/28/lib-has-been-presenting-evidence-for-two-years-that-elon-musk-rigged-the-2024-election-for-trump-n2434837"
       ],
       "risk_flags": [],
-      "age_minutes": 163.0
+      "age_minutes": 168.1
     },
     {
       "id": "20f311c98415",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.3,
+      "urgency_score": 16.09,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.3,
+        "recency": 4.09,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3099,9 +2996,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "20bbfdf5d534",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:00:32Z",
-      "source_detection_latency_seconds": 9788.8,
+      "source_detection_latency_seconds": 10093.1,
       "factual_update": "Texas lands No. 1 overall prospect Beckham Black as Longhorns continue recruiting momentum under Sean Miller",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -3115,17 +3012,17 @@
         "https://www.cbssports.com/college-basketball/news/beckham-black-commitment-texas-longhorns-sean-miller-no-1-2027-recruting/"
       ],
       "risk_flags": [],
-      "age_minutes": 163.1
+      "age_minutes": 168.2
     },
     {
       "id": "62c6b83cf64f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.74,
+      "urgency_score": 15.55,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.74,
+        "recency": 3.55,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3136,9 +3033,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "83078858de44",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:46:24Z",
-      "source_detection_latency_seconds": 10636.8,
+      "source_detection_latency_seconds": 10941.1,
       "factual_update": "Ontario’s Doug Ford calls for stronger self-defense laws after series of high-profile acts of violence",
       "source": "Washington Examiner",
       "source_tier": 3,
@@ -3152,17 +3049,17 @@
         "https://www.washingtonexaminer.com/news/world/4817023/ontario-doug-ford-stronger-self-defense-laws/"
       ],
       "risk_flags": [],
-      "age_minutes": 177.3
+      "age_minutes": 182.4
     },
     {
       "id": "1ce7f28c9ecf",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.23,
+      "urgency_score": 15.07,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.23,
+        "recency": 3.07,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3173,9 +3070,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b4c7102b6de4",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:31:53Z",
-      "source_detection_latency_seconds": 11507.8,
+      "source_detection_latency_seconds": 11812.1,
       "factual_update": "American Women Think Being Mansplained Is Oppression. Afghan Women Just Lost the Right to Have Names",
       "source": "Twitchy",
       "source_tier": 3,
@@ -3189,17 +3086,17 @@
         "https://twitchy.com/justmindy/2026/11/28/afghan-women-afghanistan-women-bibi-erased-in-medicine-n2434848"
       ],
       "risk_flags": [],
-      "age_minutes": 191.8
+      "age_minutes": 196.9
     },
     {
       "id": "b0964c978951",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.17,
+      "urgency_score": 15.01,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.17,
+        "recency": 3.01,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3210,9 +3107,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1f5edb7288bd",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:30:00Z",
-      "source_detection_latency_seconds": 11620.8,
+      "source_detection_latency_seconds": 11925.1,
       "factual_update": "5 charging mistakes that could ruin your phone's battery life",
       "source": "Engadget",
       "source_tier": 3,
@@ -3226,17 +3123,17 @@
         "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/"
       ],
       "risk_flags": [],
-      "age_minutes": 193.7
+      "age_minutes": 198.8
     },
     {
       "id": "49d2b8570109",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.99,
+      "urgency_score": 14.84,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.99,
+        "recency": 2.84,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3247,9 +3144,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4d2137ac1724",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:24:00Z",
-      "source_detection_latency_seconds": 11980.8,
+      "source_detection_latency_seconds": 12285.1,
       "factual_update": "UK Cops Get Strict Guidelines for Kowtowing to, Uh, Dealing With Muslims",
       "source": "PJ Media",
       "source_tier": 3,
@@ -3263,17 +3160,17 @@
         "https://pjmedia.com/robert-spencer/2026/11/28/uk-cops-get-strict-guidelines-for-kowtowing-to-uh-dealing-with-muslims-n4959820"
       ],
       "risk_flags": [],
-      "age_minutes": 199.7
+      "age_minutes": 204.8
     },
     {
       "id": "7d9b2fbd3176",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.61,
+      "urgency_score": 14.48,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.61,
+        "recency": 2.48,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3284,9 +3181,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "287a4d86eab9",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:10:20Z",
-      "source_detection_latency_seconds": 12800.8,
+      "source_detection_latency_seconds": 13105.1,
       "factual_update": "Whew! Kristy Sarah Opens Up About Going Into “Wife Mode” While Dating After Divorce (VIDEO)",
       "source": "The Shade Room",
       "source_tier": 3,
@@ -3300,17 +3197,17 @@
         "https://theshaderoom.com/kristy-sarah-talks-wife-mode-dating-after-divorce-ex-husband-desmond-scott-bryson-tiller/"
       ],
       "risk_flags": [],
-      "age_minutes": 213.3
+      "age_minutes": 218.4
     },
     {
       "id": "42d79a639298",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.49,
+      "urgency_score": 14.37,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.49,
+        "recency": 2.37,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3321,9 +3218,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1f79f22e5dbf",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:05:56Z",
-      "source_detection_latency_seconds": 13064.8,
+      "source_detection_latency_seconds": 13369.1,
       "factual_update": "Apple’s Folding iPhone Is Easier To Admire Than To Love",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -3337,17 +3234,17 @@
         "https://www.nysun.com/article/apples-folding-iphone-is-easier-to-admire-than-to-love"
       ],
       "risk_flags": [],
-      "age_minutes": 217.7
+      "age_minutes": 222.8
     },
     {
       "id": "bc93f4582a22",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.37,
+      "urgency_score": 14.25,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.37,
+        "recency": 2.25,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3358,9 +3255,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e6ca327582fe",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:00:45Z",
-      "source_detection_latency_seconds": 13375.8,
+      "source_detection_latency_seconds": 13680.1,
       "factual_update": "Denny’s Restores Plaque Honoring Nvidia’s Jensen Huang After Brief Removal",
       "source": "The Epoch Times",
       "source_tier": 3,
@@ -3374,17 +3271,17 @@
         "https://www.theepochtimes.com/tech/dennys-restores-plaque-honoring-nvidias-jensen-huang-after-brief-removal-6130369"
       ],
       "risk_flags": [],
-      "age_minutes": 222.9
+      "age_minutes": 228.0
     },
     {
       "id": "1238f2659c9c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.37,
+      "urgency_score": 14.25,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.37,
+        "recency": 2.25,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3395,9 +3292,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6f6d66bd11da",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:00:43Z",
-      "source_detection_latency_seconds": 13377.8,
+      "source_detection_latency_seconds": 13682.1,
       "factual_update": "Saturday's Final Word",
       "source": "Hot Air",
       "source_tier": 3,
@@ -3411,17 +3308,17 @@
         "https://hotair.com/ed-morrissey/2026/11/28/saturdays-final-word-n3821407"
       ],
       "risk_flags": [],
-      "age_minutes": 223.0
+      "age_minutes": 228.0
     },
     {
       "id": "9744463cb7d1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.37,
+      "urgency_score": 14.25,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.37,
+        "recency": 2.25,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3432,9 +3329,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "998e7236ee27",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:00:43Z",
-      "source_detection_latency_seconds": 13377.8,
+      "source_detection_latency_seconds": 13682.1,
       "factual_update": "AWFL Who Started Calling Her Kids Habibi Says She Trusts Abdul El-Sayed With Her Life",
       "source": "Twitchy",
       "source_tier": 3,
@@ -3448,17 +3345,17 @@
         "https://twitchy.com/brettt/2026/11/28/awfl-who-started-calling-her-kids-habibi-says-she-trusts-abdul-el-sayed-with-her-life-n2434841"
       ],
       "risk_flags": [],
-      "age_minutes": 223.0
+      "age_minutes": 228.0
     },
     {
       "id": "cea2cd54db38",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.35,
+      "urgency_score": 14.23,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.35,
+        "recency": 2.23,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3469,9 +3366,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7b40d8f5ba9c",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T01:00:00Z",
-      "source_detection_latency_seconds": 13420.8,
+      "source_detection_latency_seconds": 13725.1,
       "factual_update": "The pros and cons of using mechanical vs. membrane keyboards",
       "source": "Engadget",
       "source_tier": 3,
@@ -3485,17 +3382,17 @@
         "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/"
       ],
       "risk_flags": [],
-      "age_minutes": 223.7
+      "age_minutes": 228.8
     },
     {
       "id": "464fd8f43bda",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.31,
+      "urgency_score": 14.2,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.31,
+        "recency": 2.2,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3506,9 +3403,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7c85badd2bc8",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T00:58:19Z",
-      "source_detection_latency_seconds": 13521.8,
+      "source_detection_latency_seconds": 13826.1,
       "factual_update": "Why damaged nerves struggle to heal may come down to a single protein",
       "source": "ScienceDaily",
       "source_tier": 3,
@@ -3522,91 +3419,17 @@
         "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
       ],
       "risk_flags": [],
-      "age_minutes": 225.4
-    },
-    {
-      "id": "a5ee4d68fd2b",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.08,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.08,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "6e0ad0638ec5",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T00:48:00Z",
-      "source_detection_latency_seconds": 14140.8,
-      "factual_update": "A Christian Woman Is Heading to Trial for Standing Still and Silently Praying",
-      "source": "Western Journal",
-      "source_tier": 3,
-      "primary_source_link": "https://www.westernjournal.com/christian-woman-heading-trial-standing-still-silently-praying/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Western Journal"
-      ],
-      "corroborating_links": [
-        "https://www.westernjournal.com/christian-woman-heading-trial-standing-still-silently-praying/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 235.7
-    },
-    {
-      "id": "f892a11e2ddf",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.02,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.02,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "604fe2cbd63b",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
-      "source_published_at": "2026-11-29T00:45:00Z",
-      "source_detection_latency_seconds": 14320.8,
-      "factual_update": "How long is a new smart TV actually supposed to last?",
-      "source": "Engadget",
-      "source_tier": 3,
-      "primary_source_link": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Engadget"
-      ],
-      "corroborating_links": [
-        "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 238.7
+      "age_minutes": 230.4
     },
     {
       "id": "e6351103eaa8",
       "path": "normal",
       "eligible": false,
       "reason": "held_unconfirmed",
-      "urgency_score": 11.46,
+      "urgency_score": 10.84,
       "score_components": {
         "source_trust": 10,
-        "recency": 12.46,
+        "recency": 11.84,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3617,9 +3440,9 @@
         "risk_penalty": -35
       },
       "matched_storyline_id": "da59bfb17ae0",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T02:04:15Z",
-      "source_detection_latency_seconds": 9565.8,
+      "source_detection_latency_seconds": 9870.1,
       "factual_update": "U.S. forces disable vessel that tried to breach blockade of Iranian ports",
       "source": "CBS News",
       "source_tier": 2,
@@ -3639,7 +3462,7 @@
       "risk_flags": [
         "unconfirmed_claim"
       ],
-      "age_minutes": 56.9
+      "age_minutes": 62.0
     },
     {
       "id": "8e8b300d1f1e",
@@ -3649,7 +3472,7 @@
       "urgency_score": 0,
       "score_components": {
         "source_trust": 2,
-        "recency": 16.68,
+        "recency": 15.85,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3660,9 +3483,9 @@
         "risk_penalty": -35
       },
       "matched_storyline_id": "0dca29d7e1d5",
-      "detected_at": "2026-11-29T04:43:40.750522Z",
+      "detected_at": "2026-11-29T04:48:45.055981Z",
       "source_published_at": "2026-11-29T04:15:58Z",
-      "source_detection_latency_seconds": 1662.8,
+      "source_detection_latency_seconds": 1967.1,
       "factual_update": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
       "source": "ScienceDaily",
       "source_tier": 3,
@@ -3680,8 +3503,14 @@
       "risk_flags": [
         "unconfirmed_claim"
       ],
-      "age_minutes": 27.7
+      "age_minutes": 32.8
     }
   ],
-  "publication_outcomes": []
+  "publication_outcomes": [
+    {
+      "candidate_id": "0c91dd3345d4",
+      "status": "published",
+      "storyline_id": "1b7fcf66667c"
+    }
+  ]
 }

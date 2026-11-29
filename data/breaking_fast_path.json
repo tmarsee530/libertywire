@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:48:36.372261Z",
+  "generated_at": "2026-11-29T07:53:27.215432Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,20 +7,20 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 76,
-    "candidate_events": 59,
-    "fast_path_events": 1,
-    "held_for_normal_path": 58,
+    "reports_evaluated": 77,
+    "candidate_events": 60,
+    "fast_path_events": 0,
+    "held_for_normal_path": 60,
     "duplicate_reports_suppressed": 17,
-    "duplicate_event_rate_pct": 22.37,
-    "median_source_detection_latency_seconds": 76.4,
-    "high_urgency_capture_pct": 100.0,
-    "published_fast_path_events": 1,
-    "detection_to_publication_latency_seconds": 22.6,
+    "duplicate_event_rate_pct": 22.08,
+    "median_source_detection_latency_seconds": null,
+    "high_urgency_capture_pct": null,
+    "published_fast_path_events": 0,
+    "detection_to_publication_latency_seconds": null,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 1,
+      "published": 0,
       "editorially_suppressed": 0,
       "deferred": 0,
       "missed": 0
@@ -30,13 +30,13 @@
   "candidates": [
     {
       "id": "e6e73c2087e2",
-      "path": "breaking",
-      "eligible": true,
-      "reason": "independently_corroborated",
-      "urgency_score": 65.72,
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 64.69,
       "score_components": {
         "source_trust": 10,
-        "recency": 21.72,
+        "recency": 20.69,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -47,9 +47,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "14b8529e83c5",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:47:20Z",
-      "source_detection_latency_seconds": 76.4,
+      "source_detection_latency_seconds": 367.2,
       "factual_update": "The Beach Boys co-founder Mike Love dies aged 85",
       "source": "BBC News",
       "source_tier": 2,
@@ -83,20 +83,17 @@
         "https://www.tmz.com/2026/11/28/mike-love-dead/"
       ],
       "risk_flags": [],
-      "age_minutes": 1.3,
-      "published_storyline_id": "14b8529e83c5",
-      "published_at": "2026-11-29T07:48:58.965223Z",
-      "detection_to_publication_latency_seconds": 22.6
+      "age_minutes": 6.1
     },
     {
       "id": "0c91dd3345d4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 56.6,
+      "urgency_score": 56.43,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.6,
+        "recency": 3.43,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -107,9 +104,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1b7fcf66667c",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T04:47:42Z",
-      "source_detection_latency_seconds": 10854.4,
+      "source_detection_latency_seconds": 11145.2,
       "factual_update": "2 earthquakes, aftershocks shake Los Angeles",
       "source": "ABC News",
       "source_tier": 2,
@@ -125,17 +122,54 @@
         "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
       ],
       "risk_flags": [],
-      "age_minutes": 180.9
+      "age_minutes": 185.8
+    },
+    {
+      "id": "955d83ade1b2",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 52.3,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 21.3,
+        "magnitude": 7,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "b06f083e326c",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T07:50:14Z",
+      "source_detection_latency_seconds": 193.2,
+      "factual_update": "Saudi and Houthi forces continue to trade strikes",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 3.2
     },
     {
       "id": "7e74daf136ae",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 51.96,
+      "urgency_score": 51.35,
       "score_components": {
         "source_trust": 10,
-        "recency": 12.96,
+        "recency": 12.35,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -146,9 +180,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fee92597cd38",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:55:43Z",
-      "source_detection_latency_seconds": 3173.4,
+      "source_detection_latency_seconds": 3464.2,
       "factual_update": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "source": "BBC News",
       "source_tier": 2,
@@ -162,17 +196,17 @@
         "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 52.9
+      "age_minutes": 57.7
     },
     {
       "id": "9161b760067b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 49.42,
+      "urgency_score": 48.83,
       "score_components": {
         "source_trust": 10,
-        "recency": 12.42,
+        "recency": 11.83,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -183,9 +217,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b7bc8eb98d60",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:51:26Z",
-      "source_detection_latency_seconds": 3430.4,
+      "source_detection_latency_seconds": 3721.2,
       "factual_update": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -200,7 +234,7 @@
         "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 57.2
+      "age_minutes": 62.0
     },
     {
       "id": "17ebb134d264",
@@ -221,7 +255,7 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "31e5aed50ca5",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-30T17:03:07Z",
       "source_detection_latency_seconds": 0,
       "factual_update": "There are no tropical cyclones at this time.",
@@ -244,10 +278,10 @@
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 44.02,
+      "urgency_score": 43.26,
       "score_components": {
         "source_trust": 2,
-        "recency": 16.02,
+        "recency": 15.26,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -258,9 +292,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "bb784d09e569",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:16:52Z",
-      "source_detection_latency_seconds": 1904.4,
+      "source_detection_latency_seconds": 2195.2,
       "factual_update": "Bali Studio That Rebuilt Postwar Malaya for Netflix’s ‘The Ghost and the Gun’ Sets Sights on International Shoots",
       "source": "Variety",
       "source_tier": 3,
@@ -274,17 +308,17 @@
         "https://variety.com/2026/film/markets-festivals/bali-studio-ghost-and-the-gun-international-shoots-1236960294/"
       ],
       "risk_flags": [],
-      "age_minutes": 31.7
+      "age_minutes": 36.6
     },
     {
       "id": "ef61398685f2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 43.42,
+      "urgency_score": 42.64,
       "score_components": {
         "source_trust": 10,
-        "recency": 16.42,
+        "recency": 15.64,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -295,9 +329,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "42c2242aa5a3",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:19:21Z",
-      "source_detection_latency_seconds": 1755.4,
+      "source_detection_latency_seconds": 2046.2,
       "factual_update": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
       "source": "Fox News",
       "source_tier": 2,
@@ -311,54 +345,17 @@
         "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot"
       ],
       "risk_flags": [],
-      "age_minutes": 29.3
-    },
-    {
-      "id": "ec0e2ea4b96f",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 40.18,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 20.18,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "cf00209c1a8a",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T07:39:57Z",
-      "source_detection_latency_seconds": 519.4,
-      "factual_update": "Who am I? Plus today's other quizzes",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 8.7
+      "age_minutes": 34.1
     },
     {
       "id": "0e27c4994a61",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.14,
+      "urgency_score": 39.56,
       "score_components": {
         "source_trust": 2,
-        "recency": 12.14,
+        "recency": 11.56,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -369,9 +366,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "df723573bf11",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:49:07Z",
-      "source_detection_latency_seconds": 3569.4,
+      "source_detection_latency_seconds": 3860.2,
       "factual_update": "North Carolina driver yanked out of home by police after flashing lights to warn motorists of parked cop",
       "source": "New York Post",
       "source_tier": 3,
@@ -385,17 +382,54 @@
         "https://nypost.com/2026/11/29/us-news/north-carolina-driver-hailey-brown-arrested-after-flashing-car-lights-to-warn-motorists-of-parked-cop/"
       ],
       "risk_flags": [],
-      "age_minutes": 59.5
+      "age_minutes": 64.3
+    },
+    {
+      "id": "ec0e2ea4b96f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 39.22,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 19.22,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "cf00209c1a8a",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T07:39:57Z",
+      "source_detection_latency_seconds": 810.2,
+      "factual_update": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 13.5
     },
     {
       "id": "07114ef94e0b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.83,
+      "urgency_score": 36.46,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.83,
+        "recency": 7.46,
         "magnitude": 0,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -406,9 +440,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "860f0e3af3ab",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:05:15Z",
-      "source_detection_latency_seconds": 6201.4,
+      "source_detection_latency_seconds": 6492.2,
       "factual_update": "Investigators team up to solve mystery of missing Iowa teen",
       "source": "CBS News",
       "source_tier": 2,
@@ -422,17 +456,17 @@
         "https://www.cbsnews.com/news/jade-colvin-iowa-missing-teen-search-48-hours/"
       ],
       "risk_flags": [],
-      "age_minutes": 103.4
+      "age_minutes": 108.2
     },
     {
       "id": "8226860a38f7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.43,
+      "urgency_score": 36.07,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.43,
+        "recency": 7.07,
         "magnitude": 0,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -443,9 +477,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ad7cde8396b5",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:00:00Z",
-      "source_detection_latency_seconds": 6516.4,
+      "source_detection_latency_seconds": 6807.2,
       "factual_update": "Jade Colvin is Missing",
       "source": "CBS News",
       "source_tier": 2,
@@ -459,17 +493,17 @@
         "https://www.cbsnews.com/video/112826-48-hours-jade-colvin-is-missing/"
       ],
       "risk_flags": [],
-      "age_minutes": 108.6
+      "age_minutes": 113.5
     },
     {
       "id": "975f27525cfa",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.42,
+      "urgency_score": 35.64,
       "score_components": {
         "source_trust": 10,
-        "recency": 16.42,
+        "recency": 15.64,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -480,9 +514,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "714646a3d9c1",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:19:21Z",
-      "source_detection_latency_seconds": 1755.4,
+      "source_detection_latency_seconds": 2046.2,
       "factual_update": "Israeli leadership rivals to hold critical talks to break election deadlock",
       "source": "BBC News",
       "source_tier": 2,
@@ -496,54 +530,17 @@
         "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 29.3
-    },
-    {
-      "id": "7584948abb4d",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 34.24,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 14.24,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e72bd1f4bf0e",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T07:05:05Z",
-      "source_detection_latency_seconds": 2611.4,
-      "factual_update": "Father and son detectives team up to solve haunting cold case murder",
-      "source": "CBS News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/news/sarah-hunter-vermont-murder-david-morrison-48-hours/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "CBS News"
-      ],
-      "corroborating_links": [
-        "https://www.cbsnews.com/news/sarah-hunter-vermont-murder-david-morrison-48-hours/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 43.5
+      "age_minutes": 34.1
     },
     {
       "id": "e4c792dd4b0f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 34.24,
+      "urgency_score": 33.56,
       "score_components": {
         "source_trust": 10,
-        "recency": 14.24,
+        "recency": 13.56,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -554,9 +551,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "277ed7e2b94f",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:05:05Z",
-      "source_detection_latency_seconds": 2611.4,
+      "source_detection_latency_seconds": 2902.2,
       "factual_update": "\"48 Hours\" show schedule",
       "source": "CBS News",
       "source_tier": 2,
@@ -570,17 +567,54 @@
         "https://www.cbsnews.com/48-hours/episode-schedule/"
       ],
       "risk_flags": [],
-      "age_minutes": 43.5
+      "age_minutes": 48.4
+    },
+    {
+      "id": "7584948abb4d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 33.56,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 13.56,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e72bd1f4bf0e",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T07:05:05Z",
+      "source_detection_latency_seconds": 2902.2,
+      "factual_update": "Father and son detectives team up to solve haunting cold case murder",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/news/sarah-hunter-vermont-murder-david-morrison-48-hours/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/news/sarah-hunter-vermont-murder-david-morrison-48-hours/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 48.4
     },
     {
       "id": "edb034d4ceed",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 33.53,
+      "urgency_score": 32.89,
       "score_components": {
         "source_trust": 10,
-        "recency": 13.53,
+        "recency": 12.89,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -591,9 +625,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9c1424edf75b",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:00:00Z",
-      "source_detection_latency_seconds": 2916.4,
+      "source_detection_latency_seconds": 3207.2,
       "factual_update": "Sarah Mattered",
       "source": "CBS News",
       "source_tier": 2,
@@ -607,54 +641,91 @@
         "https://www.cbsnews.com/video/112826-48-hours-sarah-mattered/"
       ],
       "risk_flags": [],
-      "age_minutes": 48.6
+      "age_minutes": 53.5
     },
     {
-      "id": "3c12a0034696",
+      "id": "1ee0021dc48a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.34,
+      "urgency_score": 32.75,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.34,
-        "magnitude": 12,
+        "recency": 21.75,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T07:52:18Z",
+      "source_detection_latency_seconds": 69.2,
+      "factual_update": "Franco-Ivorian Post-Production Outfit Cinekita Inks Deal With Ivory Coast Government to Support Local Cinema",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/film/global/cinekita-ivory-coast-post-production-deal-sica-1236960138/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/film/global/cinekita-ivory-coast-post-production-deal-sica-1236960138/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 1.2
+    },
+    {
+      "id": "487d95bf59eb",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.41,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.41,
+        "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
-        "material_change": 6,
+        "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "5eddbe66ac6f",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T04:04:37Z",
-      "source_detection_latency_seconds": 13439.4,
-      "factual_update": "Knicks thriving with straightforward defensive style",
-      "source": "New York Post",
+      "matched_storyline_id": "14b3cdc74f5f",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T07:45:57Z",
+      "source_detection_latency_seconds": 450.2,
+      "factual_update": "‘Aníkúlápó’ Filmmaker Kunle Afolayan on Preserving African Cinema’s Past and Building Its Future",
+      "source": "Variety",
       "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/11/28/sports/knicks-thriving-with-straight-forward-defensive-style/",
+      "primary_source_link": "https://variety.com/2026/film/global/kunle-afolayan-african-cinema-museum-itan-sica-1236960110/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "New York Post"
+        "Variety"
       ],
       "corroborating_links": [
-        "https://nypost.com/2026/11/28/sports/knicks-thriving-with-straight-forward-defensive-style/"
+        "https://variety.com/2026/film/global/kunle-afolayan-african-cinema-museum-itan-sica-1236960110/"
       ],
       "risk_flags": [],
-      "age_minutes": 224.0
+      "age_minutes": 7.5
     },
     {
       "id": "e0f4bc27ba6a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.04,
+      "urgency_score": 29.28,
       "score_components": {
         "source_trust": 2,
-        "recency": 16.04,
+        "recency": 15.28,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -665,9 +736,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ac4c07ae67b7",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:17:00Z",
-      "source_detection_latency_seconds": 1896.4,
+      "source_detection_latency_seconds": 2187.2,
       "factual_update": "Giants need to take care of business vs. Colts — no excuses",
       "source": "New York Post",
       "source_tier": 3,
@@ -682,17 +753,17 @@
         "https://nypost.com/2026/11/29/sports/giants-need-to-take-care-of-business-against-the-colts-no-excuses/"
       ],
       "risk_flags": [],
-      "age_minutes": 31.6
+      "age_minutes": 36.5
     },
     {
       "id": "0acca2852ce4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.28,
+      "urgency_score": 29.08,
       "score_components": {
         "source_trust": 15,
-        "recency": 4.28,
+        "recency": 4.08,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -703,9 +774,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "549d03ef58dd",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:05:00Z",
-      "source_detection_latency_seconds": 9816.4,
+      "source_detection_latency_seconds": 10107.2,
       "factual_update": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
       "source": "NASA News",
       "source_tier": 1,
@@ -719,17 +790,17 @@
         "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
       ],
       "risk_flags": [],
-      "age_minutes": 163.6
+      "age_minutes": 168.5
     },
     {
       "id": "53a3c866f484",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.2,
+      "urgency_score": 29.01,
       "score_components": {
         "source_trust": 15,
-        "recency": 4.2,
+        "recency": 4.01,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -740,9 +811,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9c2f0de85a8b",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:03:07Z",
-      "source_detection_latency_seconds": 9929.4,
+      "source_detection_latency_seconds": 10220.2,
       "factual_update": "Atlantic Tropical Weather Outlook",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -756,17 +827,17 @@
         "https://www.nhc.noaa.gov/gtwo.php?basin=atlc"
       ],
       "risk_flags": [],
-      "age_minutes": 165.5
+      "age_minutes": 170.3
     },
     {
       "id": "ec7d75f0c61a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.03,
+      "urgency_score": 28.22,
       "score_components": {
         "source_trust": 2,
-        "recency": 17.03,
+        "recency": 16.22,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -777,9 +848,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ff5b886ea307",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:23:00Z",
-      "source_detection_latency_seconds": 1536.4,
+      "source_detection_latency_seconds": 1827.2,
       "factual_update": "Judgment Day for Pedro Sánchez and Spain's Socialists",
       "source": "PJ Media",
       "source_tier": 3,
@@ -793,54 +864,17 @@
         "https://pjmedia.com/aaron-hanscom/2026/11/29/judgment-day-for-sanchez-and-spains-socialists-n4959823"
       ],
       "risk_flags": [],
-      "age_minutes": 25.6
-    },
-    {
-      "id": "9890a11af229",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 28.44,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 16.44,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "c278a0c45cd5",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T07:19:27Z",
-      "source_detection_latency_seconds": 1749.4,
-      "factual_update": "Jenny McCarthy says she ‘punched a guy in the nose’ when Hollywood executive crossed the line",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://pagesix.com/2026/11/29/celebrity-news/jenny-mccarthy-says-she-punched-a-hollywood-exec-in-the-nose/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://pagesix.com/2026/11/29/celebrity-news/jenny-mccarthy-says-she-punched-a-hollywood-exec-in-the-nose/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 29.2
+      "age_minutes": 30.5
     },
     {
       "id": "c974271e572b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.08,
+      "urgency_score": 27.69,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.08,
+        "recency": 7.69,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -851,9 +885,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4b3489ab45c2",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:08:23Z",
-      "source_detection_latency_seconds": 6013.4,
+      "source_detection_latency_seconds": 6304.2,
       "factual_update": "Derby day arrives as Liverpool find belief again with Iraola",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -867,17 +901,54 @@
         "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 100.2
+      "age_minutes": 105.1
+    },
+    {
+      "id": "9890a11af229",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 27.66,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 15.66,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "c278a0c45cd5",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T07:19:27Z",
+      "source_detection_latency_seconds": 2040.2,
+      "factual_update": "Jenny McCarthy says she ‘punched a guy in the nose’ when Hollywood executive crossed the line",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://pagesix.com/2026/11/29/celebrity-news/jenny-mccarthy-says-she-punched-a-hollywood-exec-in-the-nose/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://pagesix.com/2026/11/29/celebrity-news/jenny-mccarthy-says-she-punched-a-hollywood-exec-in-the-nose/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 34.0
     },
     {
       "id": "2c8ed323ffef",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.64,
+      "urgency_score": 27.23,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.64,
+        "recency": 8.23,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -888,9 +959,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3fa03ff02509",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:15:06Z",
-      "source_detection_latency_seconds": 5610.4,
+      "source_detection_latency_seconds": 5901.2,
       "factual_update": "Indonesian Locust Horror ‘Slaughterground,’ a Cannes Fantastic 7 Pick, Courts Global Buyers at JAFF Future Project",
       "source": "Variety",
       "source_tier": 3,
@@ -904,54 +975,17 @@
         "https://variety.com/2026/film/markets-festivals/indonesian-locust-horror-slaughterground-jaff-market-1236960264/"
       ],
       "risk_flags": [],
-      "age_minutes": 93.5
-    },
-    {
-      "id": "aa10dd615c38",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 26.93,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 14.93,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "7361f6cfb3cb",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T07:09:50Z",
-      "source_detection_latency_seconds": 2326.4,
-      "factual_update": "Thanksgiving flight disruptions could persist through Tuesday with 50,000-plus daily flights ahead",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/11/29/us-news/thanksgiving-flight-delays-could-persist-through-tuesday-transportation-secretary-sean-duffy-warns/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/11/29/us-news/thanksgiving-flight-delays-could-persist-through-tuesday-transportation-secretary-sean-duffy-warns/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 38.8
+      "age_minutes": 98.4
     },
     {
       "id": "0182ff3e8e57",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.88,
+      "urgency_score": 26.56,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.88,
+        "recency": 6.56,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -962,9 +996,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "41df28a8b279",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:52:23Z",
-      "source_detection_latency_seconds": 6973.4,
+      "source_detection_latency_seconds": 7264.2,
       "factual_update": "How Cardiff are changing Swansea derby narrative",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -978,17 +1012,91 @@
         "https://www.bbc.co.uk/sport/football/articles/c6174nyvq2evo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 116.2
+      "age_minutes": 121.1
+    },
+    {
+      "id": "aa10dd615c38",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 26.22,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 14.22,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "7361f6cfb3cb",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T07:09:50Z",
+      "source_detection_latency_seconds": 2617.2,
+      "factual_update": "Thanksgiving flight disruptions could persist through Tuesday with 50,000-plus daily flights ahead",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/11/29/us-news/thanksgiving-flight-delays-could-persist-through-tuesday-transportation-secretary-sean-duffy-warns/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/11/29/us-news/thanksgiving-flight-delays-could-persist-through-tuesday-transportation-secretary-sean-duffy-warns/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 43.6
+    },
+    {
+      "id": "729995e804e1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.84,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 21.84,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T07:52:44Z",
+      "source_detection_latency_seconds": 43.2,
+      "factual_update": "Jets, Aaron Glenn have chance to end some frustrating milestones",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/11/29/sports/jets-aaron-glenn-have-chance-to-end-some-frustrating-milestones/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/11/29/sports/jets-aaron-glenn-have-chance-to-end-some-frustrating-milestones/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 0.7
     },
     {
       "id": "843e60b4312c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.5,
+      "urgency_score": 25.81,
       "score_components": {
         "source_trust": 2,
-        "recency": 14.5,
+        "recency": 13.81,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -999,9 +1107,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9e20ac5036f1",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:06:53Z",
-      "source_detection_latency_seconds": 2503.4,
+      "source_detection_latency_seconds": 2794.2,
       "factual_update": "Mikel Brown Jr.’s now freed up to play back-to-back games for Nets",
       "source": "New York Post",
       "source_tier": 3,
@@ -1015,17 +1123,17 @@
         "https://nypost.com/2026/11/29/sports/mikel-brown-jr-s-now-freed-up-to-play-back-to-back-games-for-nets/"
       ],
       "risk_flags": [],
-      "age_minutes": 41.7
+      "age_minutes": 46.6
     },
     {
       "id": "ac81a60ac47d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.72,
+      "urgency_score": 25.45,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.72,
+        "recency": 5.45,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1036,9 +1144,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8288b0dfacbe",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:33:54Z",
-      "source_detection_latency_seconds": 8082.4,
+      "source_detection_latency_seconds": 8373.2,
       "factual_update": "Auburn ends Alabama’s 91-game streak and leaves the Crimson Tide begging for a CFP bid, as Big Ten goes crazy",
       "source": "Fox News",
       "source_tier": 2,
@@ -1052,17 +1160,17 @@
         "https://www.foxnews.com/outkick-sports/auburn-ends-alabama-91-game-streak-leaves-crimson-tide-begging-cfp-bid-big-ten-goes-crazy"
       ],
       "risk_flags": [],
-      "age_minutes": 134.7
+      "age_minutes": 139.6
     },
     {
       "id": "00e0fa479a3f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.62,
+      "urgency_score": 24.97,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.62,
+        "recency": 12.97,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1073,9 +1181,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ce0274abbbed",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:00:39Z",
-      "source_detection_latency_seconds": 2877.4,
+      "source_detection_latency_seconds": 3168.2,
       "factual_update": "Periodical Fits of Morality: Why Trump Will Outlast the Latest Bout of Hysteria",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1089,17 +1197,17 @@
         "https://amgreatness.com/2026/11/29/periodical-fits-of-morality-why-trump-will-outlast-the-latest-bout-of-hysteria/"
       ],
       "risk_flags": [],
-      "age_minutes": 48.0
+      "age_minutes": 52.8
     },
     {
       "id": "fd016915eebc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.61,
+      "urgency_score": 24.96,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.61,
+        "recency": 12.96,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1110,9 +1218,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1711493fa374",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:00:34Z",
-      "source_detection_latency_seconds": 2882.4,
+      "source_detection_latency_seconds": 3173.2,
       "factual_update": "Why Is Ted Cruz Taking On Trump on Prediction Markets?",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1126,17 +1234,17 @@
         "https://amgreatness.com/2026/11/29/why-is-ted-cruz-taking-on-trump-on-prediction-markets/"
       ],
       "risk_flags": [],
-      "age_minutes": 48.0
+      "age_minutes": 52.9
     },
     {
       "id": "a24e6958a350",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.59,
+      "urgency_score": 24.94,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.59,
+        "recency": 12.94,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1147,9 +1255,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "eb03d11554e3",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:00:24Z",
-      "source_detection_latency_seconds": 2892.4,
+      "source_detection_latency_seconds": 3183.2,
       "factual_update": "The Children Come Last",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1163,17 +1271,17 @@
         "https://amgreatness.com/2026/11/29/the-children-come-last/"
       ],
       "risk_flags": [],
-      "age_minutes": 48.2
+      "age_minutes": 53.1
     },
     {
       "id": "3a192391abcc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.56,
+      "urgency_score": 24.92,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.56,
+        "recency": 12.92,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1184,9 +1292,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "857bd3b02ee4",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T07:00:13Z",
-      "source_detection_latency_seconds": 2903.4,
+      "source_detection_latency_seconds": 3194.2,
       "factual_update": "Lamentation (And Hope?) of a California Conservative",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1200,128 +1308,17 @@
         "https://amgreatness.com/2026/11/29/lamentation-and-hope-of-a-california-conservative/"
       ],
       "risk_flags": [],
-      "age_minutes": 48.4
-    },
-    {
-      "id": "051f247e7663",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.54,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 13.54,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "7a7fc15f5dda",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T07:00:03Z",
-      "source_detection_latency_seconds": 2913.4,
-      "factual_update": "Tomorrow's Top 25 Today: Alabama falls from top 10 as Auburn, Washington enter college football rankings",
-      "source": "CBS Sports",
-      "source_tier": 3,
-      "primary_source_link": "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-week-14-2026/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBS Sports"
-      ],
-      "corroborating_links": [
-        "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-week-14-2026/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 48.6
-    },
-    {
-      "id": "487d95bf59eb",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.42,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.42,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T07:45:57Z",
-      "source_detection_latency_seconds": 159.4,
-      "factual_update": "‘Aníkúlápó’ Filmmaker Kunle Afolayan on Preserving African Cinema’s Past and Building Its Future",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/film/global/kunle-afolayan-african-cinema-museum-itan-sica-1236960110/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/film/global/kunle-afolayan-african-cinema-museum-itan-sica-1236960110/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 2.7
-    },
-    {
-      "id": "8929ea5ca41b",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.24,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 13.24,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "30166c497cef",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T06:57:49Z",
-      "source_detection_latency_seconds": 3047.4,
-      "factual_update": "TikTok Beats Critics as Indonesian Moviegoers Hop Between Cinema and Streaming",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/film/markets-festivals/tiktok-beats-critics-indonesian-viewers-hop-between-screens-1236960290/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/film/markets-festivals/tiktok-beats-critics-indonesian-viewers-hop-between-screens-1236960290/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 50.8
+      "age_minutes": 53.2
     },
     {
       "id": "f0ffb2cf50c7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.15,
+      "urgency_score": 24.91,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.15,
+        "recency": 4.91,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1332,9 +1329,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "23f417ead00b",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:23:26Z",
-      "source_detection_latency_seconds": 8710.4,
+      "source_detection_latency_seconds": 9001.2,
       "factual_update": "The Papers: 'Harry meets King' and 'Plea to vax kids'",
       "source": "BBC News",
       "source_tier": 2,
@@ -1348,17 +1345,91 @@
         "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 145.2
+      "age_minutes": 150.0
+    },
+    {
+      "id": "051f247e7663",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.9,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 12.9,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "7a7fc15f5dda",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T07:00:03Z",
+      "source_detection_latency_seconds": 3204.2,
+      "factual_update": "Tomorrow's Top 25 Today: Alabama falls from top 10 as Auburn, Washington enter college football rankings",
+      "source": "CBS Sports",
+      "source_tier": 3,
+      "primary_source_link": "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-week-14-2026/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "CBS Sports"
+      ],
+      "corroborating_links": [
+        "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-week-14-2026/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 53.4
+    },
+    {
+      "id": "8929ea5ca41b",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.61,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 12.61,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "30166c497cef",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T06:57:49Z",
+      "source_detection_latency_seconds": 3338.2,
+      "factual_update": "TikTok Beats Critics as Indonesian Moviegoers Hop Between Cinema and Streaming",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/film/markets-festivals/tiktok-beats-critics-indonesian-viewers-hop-between-screens-1236960290/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/film/markets-festivals/tiktok-beats-critics-indonesian-viewers-hop-between-screens-1236960290/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 55.6
     },
     {
       "id": "3d3d8a350147",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.85,
+      "urgency_score": 22.33,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.85,
+        "recency": 10.33,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1369,9 +1440,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ce5738323768",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:37:53Z",
-      "source_detection_latency_seconds": 4243.4,
+      "source_detection_latency_seconds": 4534.2,
       "factual_update": "Indonesian Film Admissions Fall 16% in 2026 as Hollywood Imports Rebound",
       "source": "Variety",
       "source_tier": 3,
@@ -1385,17 +1456,17 @@
         "https://variety.com/2026/film/markets-festivals/indonesian-film-admissions-fall-16-percent-hollywood-imports-rebound-1236960287/"
       ],
       "risk_flags": [],
-      "age_minutes": 70.7
+      "age_minutes": 75.6
     },
     {
       "id": "6074ec601260",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.97,
+      "urgency_score": 21.5,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.97,
+        "recency": 9.5,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1406,9 +1477,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d90e41b67e8a",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:29:27Z",
-      "source_detection_latency_seconds": 4749.4,
+      "source_detection_latency_seconds": 5040.2,
       "factual_update": "See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song",
       "source": "Rolling Stone",
       "source_tier": 3,
@@ -1422,17 +1493,17 @@
         "https://www.rollingstone.com/music/music-news/mike-love-brian-wilson-fun-fun-fun-last-concert-show-1235665687/"
       ],
       "risk_flags": [],
-      "age_minutes": 79.2
+      "age_minutes": 84.0
     },
     {
       "id": "fe9706995b6e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.91,
+      "urgency_score": 21.44,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.91,
+        "recency": 9.44,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1443,9 +1514,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "72757864b8e1",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:28:53Z",
-      "source_detection_latency_seconds": 4783.4,
+      "source_detection_latency_seconds": 5074.2,
       "factual_update": "Indonesian Fantasy ‘Orphaned Atlas’ Confronts Authoritarianism and the Rewriting of the Past at JAFF Market",
       "source": "Variety",
       "source_tier": 3,
@@ -1459,17 +1530,17 @@
         "https://variety.com/2026/film/markets-festivals/indonesian-fantasy-orphaned-atlas-confronts-authoritarianism-1236960279/"
       ],
       "risk_flags": [],
-      "age_minutes": 79.7
+      "age_minutes": 84.6
     },
     {
       "id": "49e8f09e34a4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.89,
+      "urgency_score": 20.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.89,
+        "recency": 8.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1480,9 +1551,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fa0c6d71335e",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T06:18:03Z",
-      "source_detection_latency_seconds": 5433.4,
+      "source_detection_latency_seconds": 5724.2,
       "factual_update": "College football Week 13 overreactions: Kalen DeBoer's Alabama honeymoon is officially over",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1496,17 +1567,17 @@
         "https://www.cbssports.com/college-football/news/college-football-overreactions-week-13-kalen-deboer-alabama-honeymoon-over/"
       ],
       "risk_flags": [],
-      "age_minutes": 90.6
+      "age_minutes": 95.4
     },
     {
       "id": "811fd0fbbccc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.85,
+      "urgency_score": 19.66,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.85,
+        "recency": 3.66,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1517,9 +1588,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T04:54:11Z",
-      "source_detection_latency_seconds": 10465.4,
+      "source_detection_latency_seconds": 10756.2,
       "factual_update": "Washington stuns Oregon in double-overtime instant classic, knocks rival out of Big Ten title game and CFP",
       "source": "Fox News",
       "source_tier": 2,
@@ -1535,84 +1606,10 @@
         "https://www.foxnews.com/outkick-sports/washington-stuns-oregon-double-overtime-instant-classic-knocks-rival-out-big-ten-title-game-cfp"
       ],
       "risk_flags": [],
-      "age_minutes": 174.4
+      "age_minutes": 179.3
     },
     {
       "id": "82f0958bd016",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 19.34,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 7.34,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e1d7871cdb02",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T05:58:53Z",
-      "source_detection_latency_seconds": 6583.4,
-      "factual_update": "Mason Taylor out for revenge after torching Dolphins in Week 7 Jets loss",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/11/29/sports/mason-taylor-out-for-revenge-after-torching-dolphins-in-week-7-jets-loss/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/11/29/sports/mason-taylor-out-for-revenge-after-torching-dolphins-in-week-7-jets-loss/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 109.7
-    },
-    {
-      "id": "74e7d9510bd1",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 19.21,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 7.21,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "3deb7b49e101",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T05:57:03Z",
-      "source_detection_latency_seconds": 6693.4,
-      "factual_update": "‘Ghost in the Cell,’ ‘How to Make Millions Before Grandma Dies’ Filmmakers on Taking Local Stories Global",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/film/markets-festivals/ghost-in-the-cell-grandma-filmmakers-local-films-global-1236960258/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/film/markets-festivals/ghost-in-the-cell-grandma-filmmakers-local-films-global-1236960258/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 111.6
-    },
-    {
-      "id": "182b55eb90f6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -1629,10 +1626,84 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "e1d7871cdb02",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T05:58:53Z",
+      "source_detection_latency_seconds": 6874.2,
+      "factual_update": "Mason Taylor out for revenge after torching Dolphins in Week 7 Jets loss",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/11/29/sports/mason-taylor-out-for-revenge-after-torching-dolphins-in-week-7-jets-loss/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/11/29/sports/mason-taylor-out-for-revenge-after-torching-dolphins-in-week-7-jets-loss/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 114.6
+    },
+    {
+      "id": "74e7d9510bd1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 18.87,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 6.87,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "3deb7b49e101",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T05:57:03Z",
+      "source_detection_latency_seconds": 6984.2,
+      "factual_update": "‘Ghost in the Cell,’ ‘How to Make Millions Before Grandma Dies’ Filmmakers on Taking Local Stories Global",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/film/markets-festivals/ghost-in-the-cell-grandma-filmmakers-local-films-global-1236960258/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/film/markets-festivals/ghost-in-the-cell-grandma-filmmakers-local-films-global-1236960258/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 116.4
+    },
+    {
+      "id": "182b55eb90f6",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 18.67,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 6.67,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "20ea7a9abfc3",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:54:04Z",
-      "source_detection_latency_seconds": 6872.4,
+      "source_detection_latency_seconds": 7163.2,
       "factual_update": "Rangers fans serenade Joonas Korpisalo after first shutout with Blueshirts",
       "source": "New York Post",
       "source_tier": 3,
@@ -1646,17 +1717,17 @@
         "https://nypost.com/2026/11/29/sports/rangers-fans-serenade-joonas-korpisalo-after-first-shutout-with-blueshirts/"
       ],
       "risk_flags": [],
-      "age_minutes": 114.5
+      "age_minutes": 119.4
     },
     {
       "id": "826791985485",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.9,
+      "urgency_score": 18.57,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.9,
+        "recency": 6.57,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1667,9 +1738,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "109170176b5a",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:52:39Z",
-      "source_detection_latency_seconds": 6957.4,
+      "source_detection_latency_seconds": 7248.2,
       "factual_update": "Bowl projections: Slotting all 47 games as Rivalry Week shakes up postseason picture",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1683,17 +1754,17 @@
         "https://www.cbssports.com/college-football/news/college-football-bowl-projections-cfp-bracket-predictions-rivalry-week-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 116.0
+      "age_minutes": 120.8
     },
     {
       "id": "2a6352b05607",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.29,
+      "urgency_score": 17.99,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.29,
+        "recency": 5.99,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1704,9 +1775,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ebd9101212e1",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:43:22Z",
-      "source_detection_latency_seconds": 7514.4,
+      "source_detection_latency_seconds": 7805.2,
       "factual_update": "Top team in MLS history swept out of first round in huge upset",
       "source": "New York Post",
       "source_tier": 3,
@@ -1720,17 +1791,17 @@
         "https://nypost.com/2026/11/29/sports/nashville-sc-swept-by-fc-cincinnati-in-historic-mls-upset/"
       ],
       "risk_flags": [],
-      "age_minutes": 125.2
+      "age_minutes": 130.1
     },
     {
       "id": "b414341b4c05",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.46,
+      "urgency_score": 17.2,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.46,
+        "recency": 5.2,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1741,9 +1812,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "145ded6ed12b",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:29:14Z",
-      "source_detection_latency_seconds": 8362.4,
+      "source_detection_latency_seconds": 8653.2,
       "factual_update": "One thing exceeded expectations at WWE Survivor Series — and it wasn’t The Rock",
       "source": "New York Post",
       "source_tier": 3,
@@ -1757,17 +1828,17 @@
         "https://nypost.com/2026/11/29/sports/wwe-survivor-series-review-grade-946-stands-tall-the-rock-teases-retirement/"
       ],
       "risk_flags": [],
-      "age_minutes": 139.4
+      "age_minutes": 144.2
     },
     {
       "id": "24b584b13825",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.98,
+      "urgency_score": 16.74,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.98,
+        "recency": 4.74,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1778,9 +1849,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "58d4f7b65a37",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:20:00Z",
-      "source_detection_latency_seconds": 8916.4,
+      "source_detection_latency_seconds": 9207.2,
       "factual_update": "America First and the Republican Deadwood",
       "source": "Hot Air",
       "source_tier": 3,
@@ -1794,158 +1865,10 @@
         "https://hotair.com/headlines/2026/11/29/america-first-and-the-republican-deadwood-n3821411"
       ],
       "risk_flags": [],
-      "age_minutes": 148.6
+      "age_minutes": 153.5
     },
     {
       "id": "cd9849598b52",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 16.28,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.28,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "4f8b058397e1",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T05:05:00Z",
-      "source_detection_latency_seconds": 9816.4,
-      "factual_update": "Iran–Contra at Forty",
-      "source": "The American Conservative",
-      "source_tier": 3,
-      "primary_source_link": "https://www.theamericanconservative.com/iran-contra-at-forty/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The American Conservative"
-      ],
-      "corroborating_links": [
-        "https://www.theamericanconservative.com/iran-contra-at-forty/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 163.6
-    },
-    {
-      "id": "3700f7d3daf3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 16.27,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.27,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "bd493aec84cc",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T05:04:42Z",
-      "source_detection_latency_seconds": 9834.4,
-      "factual_update": "Tot dies during routine dental work after unapproved anesthesia: suit",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/11/29/us-news/tot-dies-during-routine-dental-work-after-unapproved-anesthesia-suit/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/11/29/us-news/tot-dies-during-routine-dental-work-after-unapproved-anesthesia-suit/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 163.9
-    },
-    {
-      "id": "f3294216fb33",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 16.2,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.2,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "4ea41e696250",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T05:03:00Z",
-      "source_detection_latency_seconds": 9936.4,
-      "factual_update": "Speaking Well of Charlatans",
-      "source": "The American Conservative",
-      "source_tier": 3,
-      "primary_source_link": "https://www.theamericanconservative.com/speaking-well-of-charlatans/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The American Conservative"
-      ],
-      "corroborating_links": [
-        "https://www.theamericanconservative.com/speaking-well-of-charlatans/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 165.6
-    },
-    {
-      "id": "51fc766368c9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 16.12,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.12,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "84e46fa14be4",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T05:01:00Z",
-      "source_detection_latency_seconds": 10056.4,
-      "factual_update": "Why Putin Denies NATO Is a Defensive Alliance",
-      "source": "The American Conservative",
-      "source_tier": 3,
-      "primary_source_link": "https://www.theamericanconservative.com/why-putin-denies-nato-is-a-defensive-alliance/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The American Conservative"
-      ],
-      "corroborating_links": [
-        "https://www.theamericanconservative.com/why-putin-denies-nato-is-a-defensive-alliance/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 167.6
-    },
-    {
-      "id": "08e4ec466150",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -1962,34 +1885,34 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "0d6ab6dbf5f0",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T05:00:00Z",
-      "source_detection_latency_seconds": 10116.4,
-      "factual_update": "Comedian Upset With ‘Dirty Pigs’ Honoring Fallen K-9 Officer They Made Do Their Violence",
-      "source": "Twitchy",
+      "matched_storyline_id": "4f8b058397e1",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T05:05:00Z",
+      "source_detection_latency_seconds": 10107.2,
+      "factual_update": "Iran–Contra at Forty",
+      "source": "The American Conservative",
       "source_tier": 3,
-      "primary_source_link": "https://twitchy.com/brettt/2026/11/29/comedian-upset-with-dirty-pigs-honoring-fallen-k-9-officer-they-made-do-their-violence-n2434844",
+      "primary_source_link": "https://www.theamericanconservative.com/iran-contra-at-forty/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "Twitchy"
+        "The American Conservative"
       ],
       "corroborating_links": [
-        "https://twitchy.com/brettt/2026/11/29/comedian-upset-with-dirty-pigs-honoring-fallen-k-9-officer-they-made-do-their-violence-n2434844"
+        "https://www.theamericanconservative.com/iran-contra-at-forty/"
       ],
       "risk_flags": [],
-      "age_minutes": 168.6
+      "age_minutes": 168.5
     },
     {
-      "id": "73dc5a4babd0",
+      "id": "3700f7d3daf3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.94,
+      "urgency_score": 16.07,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.94,
+        "recency": 4.07,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1999,27 +1922,64 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "1d6135fc0463",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T04:56:35Z",
-      "source_detection_latency_seconds": 10321.4,
-      "factual_update": "St. John’s needs to pass another key test before Big East schedule begins",
+      "matched_storyline_id": "bd493aec84cc",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T05:04:42Z",
+      "source_detection_latency_seconds": 10125.2,
+      "factual_update": "Tot dies during routine dental work after unapproved anesthesia: suit",
       "source": "New York Post",
       "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/11/28/sports/st-johns-needs-to-pass-another-key-tests-before-big-east-schedule-begins/",
+      "primary_source_link": "https://nypost.com/2026/11/29/us-news/tot-dies-during-routine-dental-work-after-unapproved-anesthesia-suit/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
         "New York Post"
       ],
       "corroborating_links": [
-        "https://nypost.com/2026/11/28/sports/st-johns-needs-to-pass-another-key-tests-before-big-east-schedule-begins/"
+        "https://nypost.com/2026/11/29/us-news/tot-dies-during-routine-dental-work-after-unapproved-anesthesia-suit/"
       ],
       "risk_flags": [],
-      "age_minutes": 172.0
+      "age_minutes": 168.8
     },
     {
-      "id": "756cd47e73cb",
+      "id": "f3294216fb33",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 16.0,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 4.0,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "4ea41e696250",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T05:03:00Z",
+      "source_detection_latency_seconds": 10227.2,
+      "factual_update": "Speaking Well of Charlatans",
+      "source": "The American Conservative",
+      "source_tier": 3,
+      "primary_source_link": "https://www.theamericanconservative.com/speaking-well-of-charlatans/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The American Conservative"
+      ],
+      "corroborating_links": [
+        "https://www.theamericanconservative.com/speaking-well-of-charlatans/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 170.5
+    },
+    {
+      "id": "51fc766368c9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -2036,10 +1996,121 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "84e46fa14be4",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T05:01:00Z",
+      "source_detection_latency_seconds": 10347.2,
+      "factual_update": "Why Putin Denies NATO Is a Defensive Alliance",
+      "source": "The American Conservative",
+      "source_tier": 3,
+      "primary_source_link": "https://www.theamericanconservative.com/why-putin-denies-nato-is-a-defensive-alliance/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The American Conservative"
+      ],
+      "corroborating_links": [
+        "https://www.theamericanconservative.com/why-putin-denies-nato-is-a-defensive-alliance/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 172.5
+    },
+    {
+      "id": "08e4ec466150",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 15.88,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 3.88,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "0d6ab6dbf5f0",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T05:00:00Z",
+      "source_detection_latency_seconds": 10407.2,
+      "factual_update": "Comedian Upset With ‘Dirty Pigs’ Honoring Fallen K-9 Officer They Made Do Their Violence",
+      "source": "Twitchy",
+      "source_tier": 3,
+      "primary_source_link": "https://twitchy.com/brettt/2026/11/29/comedian-upset-with-dirty-pigs-honoring-fallen-k-9-officer-they-made-do-their-violence-n2434844",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Twitchy"
+      ],
+      "corroborating_links": [
+        "https://twitchy.com/brettt/2026/11/29/comedian-upset-with-dirty-pigs-honoring-fallen-k-9-officer-they-made-do-their-violence-n2434844"
+      ],
+      "risk_flags": [],
+      "age_minutes": 173.5
+    },
+    {
+      "id": "73dc5a4babd0",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 15.75,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 3.75,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "1d6135fc0463",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
+      "source_published_at": "2026-11-29T04:56:35Z",
+      "source_detection_latency_seconds": 10612.2,
+      "factual_update": "St. John’s needs to pass another key test before Big East schedule begins",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/11/28/sports/st-johns-needs-to-pass-another-key-tests-before-big-east-schedule-begins/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/11/28/sports/st-johns-needs-to-pass-another-key-tests-before-big-east-schedule-begins/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 176.9
+    },
+    {
+      "id": "756cd47e73cb",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 15.74,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 3.74,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "ef1a0b93dd26",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T04:56:13Z",
-      "source_detection_latency_seconds": 10343.4,
+      "source_detection_latency_seconds": 10634.2,
       "factual_update": "Auburn likely gives fatal blow to Alabama’s CFP hopes with upset in Iron Bowl classic",
       "source": "New York Post",
       "source_tier": 3,
@@ -2053,17 +2124,17 @@
         "https://nypost.com/2026/11/28/sports/auburn-likely-gives-fatal-blow-to-alabamas-cfp-hopes-with-upset-in-iron-bowl-classic/"
       ],
       "risk_flags": [],
-      "age_minutes": 172.4
+      "age_minutes": 177.2
     },
     {
       "id": "2ae1498ba2be",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.65,
+      "urgency_score": 15.38,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.65,
+        "recency": 5.38,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2074,9 +2145,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T05:32:41Z",
-      "source_detection_latency_seconds": 8155.4,
+      "source_detection_latency_seconds": 8446.2,
       "factual_update": "2026 Big Ten Championship Game: Indiana to face UCLA with College Football Playoff bid at stake",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2093,17 +2164,17 @@
         "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/"
       ],
       "risk_flags": [],
-      "age_minutes": 135.9
+      "age_minutes": 140.8
     },
     {
       "id": "cb4708edc260",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.34,
+      "urgency_score": 15.18,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.34,
+        "recency": 3.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2114,9 +2185,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7f1f184b838a",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T04:40:00Z",
-      "source_detection_latency_seconds": 11316.4,
+      "source_detection_latency_seconds": 11607.2,
       "factual_update": "‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)",
       "source": "Variety",
       "source_tier": 3,
@@ -2130,17 +2201,17 @@
         "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/"
       ],
       "risk_flags": [],
-      "age_minutes": 188.6
+      "age_minutes": 193.5
     },
     {
       "id": "4beec74666e3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.76,
+      "urgency_score": 14.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.76,
+        "recency": 2.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2151,9 +2222,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4c9ba31df6a7",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T04:21:06Z",
-      "source_detection_latency_seconds": 12450.4,
+      "source_detection_latency_seconds": 12741.2,
       "factual_update": "Wizards fire Brian Keefe: Washington moves on from coach amid stretch of 10 losses in 13 games",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2167,44 +2238,7 @@
         "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/"
       ],
       "risk_flags": [],
-      "age_minutes": 207.5
-    },
-    {
-      "id": "656bd779cce9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.09,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.09,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "952a7ea8c540",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
-      "source_published_at": "2026-11-29T03:53:05Z",
-      "source_detection_latency_seconds": 14131.4,
-      "factual_update": "Fireworks Balloon Ignites Over Myanmar Crowd, Burning 16 Spectators",
-      "source": "Breitbart",
-      "source_tier": 3,
-      "primary_source_link": "https://www.breitbart.com/pre-viral/2026/11/28/fireworks-balloon-ignites-over-myanmar-crowd-burning-16-spectators/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Breitbart"
-      ],
-      "corroborating_links": [
-        "https://www.breitbart.com/pre-viral/2026/11/28/fireworks-balloon-ignites-over-myanmar-crowd-burning-16-spectators/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 235.5
+      "age_minutes": 212.4
     },
     {
       "id": "d90eb4ed5db5",
@@ -2214,7 +2248,7 @@
       "urgency_score": 0,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.62,
+        "recency": 2.5,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2225,9 +2259,9 @@
         "risk_penalty": -35
       },
       "matched_storyline_id": "0dca29d7e1d5",
-      "detected_at": "2026-11-29T07:48:36.372261Z",
+      "detected_at": "2026-11-29T07:53:27.215432Z",
       "source_published_at": "2026-11-29T04:15:58Z",
-      "source_detection_latency_seconds": 12758.4,
+      "source_detection_latency_seconds": 13049.2,
       "factual_update": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
       "source": "ScienceDaily",
       "source_tier": 3,
@@ -2243,14 +2277,8 @@
       "risk_flags": [
         "unconfirmed_claim"
       ],
-      "age_minutes": 212.6
+      "age_minutes": 217.5
     }
   ],
-  "publication_outcomes": [
-    {
-      "candidate_id": "e6e73c2087e2",
-      "status": "published",
-      "storyline_id": "14b8529e83c5"
-    }
-  ]
+  "publication_outcomes": []
 }

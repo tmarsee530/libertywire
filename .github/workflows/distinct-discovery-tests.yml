@@ -1,0 +1,16 @@
+name: Distinct timeline discovery
+on:
+  pull_request:
+    paths:
+      - 'scripts/build_timelines.py'
+      - 'tests/test_distinct_discovery.py'
+      - '.github/workflows/distinct-discovery-tests.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests -p test_distinct_discovery.py -v

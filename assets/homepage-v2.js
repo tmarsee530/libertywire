@@ -58,6 +58,8 @@
    }catch(e){}
    const context=summary&&summary!==canonicalTitle(lead)?`<p class="lead-summary">${esc(summary)}</p>`:'';
    if(el)el.innerHTML=`<div class="lead-package${leadHot?' is-hot':''}${leadUpdated?' has-live-update':''}" data-timeline-id="${esc(lead.id)}">${photo}<div class="lead-copy"><div class="lead-topic">${leadUpdated?'UPDATED · ':''}TOP DEVELOPING STORY</div><h1><a href="/stories/${esc(lead.id)}/">${esc(canonicalTitle(lead)||first.title)}</a></h1>${context}<div class="source-tag">${c.length} distinct developments · Updated ${age(first.date)}</div>${storyCta(lead,c,'Follow the timeline →')}</div></div>`;
+   const leadImage=el?.querySelector('.lead-photo img');
+   if(leadImage){const remove=()=>leadImage.closest('.lead-photo')?.remove();leadImage.addEventListener('error',remove,{once:true});if(leadImage.complete&&!leadImage.naturalWidth)remove();}
   }
   const grid=document.getElementById('grid');if(!grid)return;const groups=[],used=new Set(c.map(x=>x.link));
   for(const story of timelineStories){if(groups.length>=12)break;if(story===lead)continue;const max=story.status==='breaking'?8:story.status==='hot'?8:story.status==='developing'?6:Number(story.source_family_count||story.source_count||0)>=2?4:1;const coverage=materialDevelopments(story,max).filter((x,i)=>i===0||!used.has(x.link));if(!coverage.length)continue;coverage.forEach(x=>used.add(x.link));const imageItem=coverage.find(x=>imageByLink.get(x.link));groups.push({story,coverage,imageItem})}

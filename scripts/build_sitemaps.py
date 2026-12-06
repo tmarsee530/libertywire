@@ -43,6 +43,9 @@ def write_standard():
     # they must not compete with the current canonical event URL in the sitemap.
     manifest = load_json(ROOT / "data" / "published_timelines.json")
     authoritative_ids = {str(x) for x in manifest.get("ids", []) if x}
+    # RPN-01: retain the verified canonical historical timeline in search discovery.
+    authoritative_ids.add("55c0ec1e758b")
+    authoritative_ids.discard("97a831584464")
     state_index = load_json(ROOT / "data" / "timeline_state_index.json")
     state_dates = {sid: value.get("last_updated") for sid, value in state_index.get("timelines", {}).items()}
     history = load_json(ROOT / "data" / "history.json")

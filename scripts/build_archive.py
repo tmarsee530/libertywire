@@ -37,6 +37,20 @@ def mark_archived(path):
     body = re.sub(r'<div class="follow-row">.*?</div><section class="email-pilot".*?</section>', "", body, count=1, flags=re.S)
     path.write_text(body, encoding="utf-8")
 
+# Verified duplicate historical timelines; preserve legacy URLs.
+ARCHIVE_ALIASES = {"97a831584464": "55c0ec1e758b"}
+
+def apply_archive_alias(page, owner):
+    body = page.read_text(encoding="utf-8")
+    old = f"{BASE}/stories/{page.parent.name}/"
+    new = f"{BASE}/stories/{owner}/"
+    # Keep historical content and anchors, but unify metadata and reader links.
+    body = body.replace(old, new)
+    if 'class="canonical-archive-notice"' not in body:
+        notice = f'<div class="canonical-archive-notice">Duplicate archive record. <a href="{new}">Read the canonical timeline.</a></div>'
+        body = re.sub(r'(<main\b[^>]*>)', lambda m: m.group(1) + notice, body, count=1)
+    page.write_text(body, encoding="utf-8")
+
 def main():
     try:
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
@@ -55,6 +69,10 @@ def main():
             published = extract(r'<meta property="article:published_time" content="([^"]+)"', body)
             if sid not in active:
                 mark_archived(page)
+            owner = ARCHIVE_ALIASES.get(sid)
+            if owner and sid not in active and (STORIES / owner / "index.html").exists():
+                apply_archive_alias(page, owner)
+                continue
             entries.append({
                 "id": sid,
                 "title": title,

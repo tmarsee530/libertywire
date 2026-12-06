@@ -199,7 +199,8 @@ def page(record, published_records):
     related.sort(key=lambda x:(x[0],x[1],x[2]),reverse=True)
     related_html="".join(f'<li><a href="/stories/{esc(x[3].get("id"))}/">{esc(clean_title(x[3].get("current_title")))}</a></li>' for x in related[:4])
     related_section=('<section class="related"><h2>Related developing stories</h2><ul>'+related_html+'</ul></section>') if related_html else ""
-    more_candidates=[x for x in published_records if x.get("id")!=record.get("id") and eligible(x)]
+    shown_ids={x[3].get("id") for x in related[:4]}
+    more_candidates=[x for x in published_records if x.get("id")!=record.get("id") and x.get("id") not in shown_ids and eligible(x)]
     more_candidates.sort(key=lambda x:parse_dt(x.get("last_seen")),reverse=True)
     more_html="".join(f'<li><a href="/stories/{esc(x.get("id"))}/">{esc(clean_title(x.get("current_title")))}</a></li>' for x in more_candidates[:4])
     more_section=('<section class="related more-live"><h2>More live timelines</h2><ul>'+more_html+'</ul></section>') if more_html else ""

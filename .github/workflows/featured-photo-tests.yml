@@ -1,0 +1,19 @@
+name: Featured photography regression
+on:
+  pull_request:
+    paths:
+      - 'scripts/install_homepage_v2.py'
+      - 'assets/homepage-v2.*'
+      - 'data/featured_images.json'
+      - 'tests/test_featured_photo.py'
+      - '.github/workflows/featured-photo-tests.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check assets/homepage-v2.js
+      - run: python3 -m unittest discover -s tests -p test_featured_photo.py -v

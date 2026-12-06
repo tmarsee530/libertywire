@@ -15,7 +15,7 @@ if ns!=s:s=ns;changed=True
 for pattern in [r'\n?<link rel="preconnect" href="https://fonts\.googleapis\.com">',r'\n?<link rel="preconnect" href="https://fonts\.gstatic\.com" crossorigin>',r'\n?<link href="https://fonts\.googleapis\.com/css2\?[^\"]+" rel="stylesheet">',r'\n?<style>.*?</style>',r'\n?<div class="utility-bar">.*?</div>',r'\n?<div class="ticker-bar".*?</div></div></div>']:
  ns=re.sub(pattern,'',s,count=1,flags=re.S)
  if ns!=s:s=ns;changed=True
-css='<link rel="stylesheet" href="assets/homepage-v2.css?v=42">';state_js='<script src="assets/timeline-state.js?v=4" defer></script>';js='<script src="assets/homepage-v2.js?v=49" defer></script>'
+css='<link rel="stylesheet" href="assets/homepage-v2.css?v=43">';state_js='<script src="assets/timeline-state.js?v=4" defer></script>';js='<script src="assets/homepage-v2.js?v=50" defer></script>'
 ns=re.sub(r'<link rel="stylesheet" href="assets/homepage-v2\.css(?:\?v=\d+)?">',css,s)
 if ns!=s:s=ns;changed=True
 ns=re.sub(r'<script src="assets/homepage-v2\.js(?:\?v=\d+)?" defer></script>',js,s)
@@ -74,6 +74,16 @@ try:
   audited={}
  stories.sort(key=lambda story:homepage_quality(story,state_index.get(str(story.get('id')),{}),(audited.get(str(story.get('id'))) or {}).get('findings',[])),reverse=True)
  def e(v):return html.escape(str(v or ''),quote=True)
+ def featured_photo(sid):
+  try:
+   image=json.loads((root/'data/featured_images.json').read_text()).get('images',{}).get(str(sid),{})
+   path=image.get('path','')
+   if not re.fullmatch(r'/assets/editorial/[a-zA-Z0-9_-]+\.(webp|jpg|jpeg|png)',path):return ''
+   if not (root/path.lstrip('/')).is_file():return ''
+   if not all(image.get(k) for k in ('alt','credit','license')):return ''
+   if not all(str(image.get(k,'')).startswith('https://') for k in ('source_url','license_url')):return ''
+   return '<figure class="lead-photo"><img src="'+e(path)+'" alt="'+e(image['alt'])+'" width="960" height="540" decoding="async"><figcaption><a href="'+e(image['source_url'])+'" rel="noopener">'+e(image['credit'])+'</a> · <a href="'+e(image['license_url'])+'" rel="noopener">'+e(image['license'])+'</a></figcaption></figure>'
+  except (OSError,ValueError,TypeError,AttributeError):return ''
  stop={'the','and','for','from','with','into','over','after','amid','says','said','report','reports','live','update','updates','latest','breaking','exclusive','video','photo','photos','this','that','these','those','new','news'}
  state={'approves','approved','blocks','blocked','orders','ordered','resigns','resigned','dies','died','killed','arrests','arrested','indicts','indicted','charges','charged','wins','won','loses','lost','launches','launched','strikes','struck','evacuates','evacuated','confirms','confirmed','withdraws','withdrew','suspends','suspended','rejects','rejected','passes','passed','fails','failed','overturns','overturned','delays','delayed','cancels','canceled','cancelled','announces','announced'}
  def toks(title):return {w for w in re.findall(r"[a-z0-9']+",str(title or '').lower()) if len(w)>3 and w not in stop}
@@ -152,7 +162,7 @@ try:
   sid=e(story.get('id'));label=e(primary_title)
   summary=str(authoritative.get('currentStatus') or '').strip()
   summary_html=('<p class="lead-summary">'+e(summary)+'</p>') if summary and summary.rstrip('.').lower()!=primary_title.rstrip('.').lower() else ''
-  lead_content='<div class="lead-package"><div class="lead-copy"><div class="lead-topic">TOP DEVELOPING STORY</div><h1><a href="/stories/'+sid+'/">'+label+'</a></h1>'+summary_html+'<div class="source-tag">'+str(len(authoritative.get('developments') or []))+' distinct developments</div><a class="timeline-link" href="/stories/'+sid+'/">Follow the timeline →</a></div></div>'
+  lead_content='<div class="lead-package">'+featured_photo(story.get('id'))+'<div class="lead-copy"><div class="lead-topic">TOP DEVELOPING STORY</div><h1><a href="/stories/'+sid+'/">'+label+'</a></h1>'+summary_html+'<div class="source-tag">'+str(len(authoritative.get('developments') or []))+' distinct developments</div><a class="timeline-link" href="/stories/'+sid+'/">Follow the timeline →</a></div></div>'
   lead_markup='<section class="lead" id="lead-wrap"><div class="lead-inner"><div id="lead" aria-live="polite">'+lead_content+'</div></div></section>'
   prior_lead=re.search(r'<section class="lead" id="lead-wrap">.*?</section>',s,re.S)
   if prior_lead and prior_lead.group()!=lead_markup:

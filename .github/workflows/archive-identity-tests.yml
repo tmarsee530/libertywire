@@ -1,0 +1,18 @@
+name: Archive identity regression
+on:
+  pull_request:
+    paths:
+      - 'scripts/build_archive.py'
+      - 'scripts/build_sitemaps.py'
+      - 'tests/test_rpn01_archive_identity.py'
+      - '.github/workflows/archive-identity-tests.yml'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run archive regression
+        run: python3 -m unittest discover -s tests -p test_rpn01_archive_identity.py -v

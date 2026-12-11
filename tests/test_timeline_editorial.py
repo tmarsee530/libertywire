@@ -201,4 +201,33 @@ class ReviewedTimelineTests(unittest.TestCase):
             with self.subTest(title=title): self.assertFalse(in_scope(title, 'https://source.test/a', events[sid]))
 
 
+    def test_liang_scopes_preserve_ids_and_exclude_unrelated_events(self):
+        cases = {
+            "35df0e9dee15": (
+                ["Trump grants visas to family of Liang Jie Cai at Mamdani’s request",
+                 "Thousands protest in New York City after death of Chinese immigrant beaten on subway"],
+                ["New York State Senate Majority Leader Andrea Stewart-Cousins dies at 76",
+                 "NYC Dem emerges as surprise candidate to lead state Senate"]),
+            "001f7a5e9133": (
+                ["Thousands March in NYC Against the Killing of Jacky Liang",
+                 "Chef assaulted on New York City subway platform declared dead: Brooklyn DA"],
+                ["Heartless brute accused of punching 1-year-old NYC girl in custody",
+                 "Spat over subway seat sparked fatal NYC stabbing: sources"])
+        }
+        for sid, (valid, unrelated) in cases.items():
+            with self.subTest(sid=sid):
+                raw = {"id": sid, "current_title": unrelated[0],
+                       "coverage": [source(t, n) for n, t in enumerate(valid + unrelated)]}
+                before = copy.deepcopy(raw)
+                fixed, decisions = prepare_records([raw], load_config())
+                self.assertEqual(raw, before)
+                self.assertEqual(fixed[0]["id"], sid)
+                self.assertEqual(fixed[0]["current_title"], "Jacky Liang subway beating case and response")
+                self.assertEqual({s["title"] for s in fixed[0]["coverage"]}, set(valid))
+                self.assertEqual(len(decisions), len(unrelated))
+                rendered = page(fixed[0], fixed)
+                for title in unrelated:
+                    self.assertNotIn(title, rendered)
+
+
 if __name__ == '__main__': unittest.main()

@@ -4,6 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from scripts.timeline_editorial import prepare_records, load_config, in_scope
+from scripts.canonical_ownership import enforce_unique_updates
 from scripts.build_timelines import page, index_page, continuity_page
 
 SID = '123456abcdef'
@@ -54,6 +55,52 @@ class ReviewedTimelineTests(unittest.TestCase):
         self.assertTrue(all("Georgia" in x["title"] for x in fixed[0]["coverage"]))
         again, _ = prepare_records(fixed, {"events": {}, "aliases": {}})
         self.assertEqual(fixed, again)
+
+    def test_liang_scope_keeps_verified_links_and_rejects_adjacent_cases(self):
+        config = load_config()
+        first = config["events"]["35df0e9dee15"]
+        second = config["events"]["001f7a5e9133"]
+        court = first["retain_reviewed_links"][2]
+        abc = second["retain_reviewed_links"][0]
+        self.assertTrue(in_scope("Court ruling on detention", court + "?utm_source=rss", first))
+        self.assertFalse(in_scope("Court ruling on detention", court + "-other-case", first))
+        self.assertFalse(in_scope("Court ruling on detention", court, second))
+        self.assertTrue(in_scope("ABC updated the charges", abc, second))
+        self.assertFalse(in_scope("Daniel Penny on the Jacky Liang case", court, first))
+        for e in (first, second):
+            for title in ("Teens Busted In NYC Subway Beating That Echoes Fatal Jacky Liang Attack",
+                          "Gavin Newsom faces backlash after his aide is sentenced",
+                          "Jacky Liang: Letters to the Editor",
+                          "Man dies after double stabbing in Bronx playground"):
+                self.assertFalse(in_scope(title, "https://example.test/report", e))
+        self.assertTrue(all(sid not in config["aliases"] for sid in ("35df0e9dee15", "001f7a5e9133")))
+
+    def test_liang_reviewed_source_does_not_duplicate_update_or_move_it(self):
+        event = load_config()["events"]["001f7a5e9133"]
+        link = event["prefer_reviewed_update_links"][0]
+        update = {"id": "caaded7cfd82c834", "label": "Mayor visits Jacky Liang’s family",
+                  "date": "2026-12-05T00:00:00Z", "sources": [{"link": link}]}
+        reviewed = {"id": "001f7a5e9133", "current_title": event["title"],
+                    "editorial": event, "updates": [update]}
+        other = {"id": "33a0fa20adb8", "current_title": update["label"], "updates": [update]}
+        records, decisions, _ = enforce_unique_updates([other, reviewed], {other["id"]})
+        self.assertEqual(decisions[0]["owner_id"], reviewed["id"])
+        self.assertEqual(records[0]["updates"], [])
+        self.assertEqual(records[1]["updates"], [update])
+
+    def test_prevent_reviewed_subway_reports_from_spilling_to_football_page(self):
+        config = load_config()
+        sid = "33a0fa20adb8"
+        rejected = config["coverage_exclusions"][sid][0]
+        headline = "Army vs. Navy football uniforms"
+        raw = {"id": sid, "current_title": headline, "coverage": [
+            source(headline, 0), {**source("Unrelated subway policy reaction", 1), "link": rejected}]}
+        other = {**raw, "id": "abcd5678eeee", "current_title": "Subway policy reaction"}
+        records, decisions = prepare_records([raw, other], config)
+        self.assertEqual(records[0]["current_title"], headline)
+        self.assertEqual(records[0]["coverage"], raw["coverage"][:1])
+        self.assertEqual(records[1]["coverage"], other["coverage"])
+        self.assertEqual(decisions[0]["reason"], "reviewed_source_exclusion")
 
     def test_retail_promotions_cannot_contaminate_october_news_event(self):
         raw = {"id": "fe81d65952a8",

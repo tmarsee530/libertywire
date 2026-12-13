@@ -25,6 +25,10 @@ def load_config(path=None):
         if not re.fullmatch(r"[a-f0-9]{12}", sid) or not event.get("title") or not event.get("reviewed_at"):
             raise ValueError("Editorial event needs a durable ID, title and review date")
         re.compile(event["scope"], re.I)
+        reviewed = {canonical_link(link) for link in event.get("retain_reviewed_links", [])}
+        preferred = {canonical_link(link) for link in event.get("prefer_reviewed_update_links", [])}
+        if not preferred <= reviewed:
+            raise ValueError("Preferred update links must be explicitly reviewed")
         if event.get("exclude_pattern"):
             re.compile(event["exclude_pattern"], re.I)
     for alias, owner in aliases.items():
@@ -38,6 +42,8 @@ def in_scope(title, link, event):
         return False
     if event.get("exclude_pattern") and re.search(event["exclude_pattern"], str(title), re.I):
         return False
+    if link and canonical_link(link) in {canonical_link(x) for x in event.get("retain_reviewed_links", [])}:
+        return True
     return bool(re.search(event["scope"], str(title), re.I))
 
 
@@ -56,9 +62,12 @@ def prepare_records(records, config=None):
             # team, betting topic or broad event does not justify cross-game reuse.
             anchor = str(original.get("current_title") or "")
             coverage = []
+            excluded = {canonical_link(link) for link in config.get("coverage_exclusions", {}).get(sid, [])}
             for source in original.get("coverage", []):
                 reason = None
-                if incompatible_named_fixtures(anchor, source.get("title")):
+                if source.get("link") and canonical_link(source["link"]) in excluded:
+                    reason = "reviewed_source_exclusion"
+                elif incompatible_named_fixtures(anchor, source.get("title")):
                     reason = "different_named_sports_fixture"
                 elif incompatible_commercial_retail_offer(anchor, source.get("title")):
                     reason = "unrelated_commercial_retail_offer"

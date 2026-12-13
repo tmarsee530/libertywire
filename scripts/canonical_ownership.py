@@ -12,10 +12,10 @@ from datetime import datetime, timezone
 
 try:
     from event_identity import compare as compare_events, content_kinds
-    from timeline_intelligence import commentary_only, current_status
+    from timeline_intelligence import canonical_link, commentary_only, current_status
 except ModuleNotFoundError:
     from scripts.event_identity import compare as compare_events, content_kinds
-    from scripts.timeline_intelligence import commentary_only, current_status
+    from scripts.timeline_intelligence import canonical_link, commentary_only, current_status
 
 
 def parse_dt(value):
@@ -144,6 +144,11 @@ def ownership_map(records, current_ids):
     return aliases, groups
 
 
+def has_reviewed_link(update, links):
+    reviewed = {canonical_link(link) for link in links if link}
+    return any(s.get("link") and canonical_link(s["link"]) in reviewed for s in update.get("sources", []))
+
+
 def update_owner(record, update, current_ids):
     label = str(update.get("label") or update.get("source_title") or "")
     matches = [compare_events(label, title) for title in event_titles(record)[:4]]
@@ -151,7 +156,8 @@ def update_owner(record, update, current_ids):
     other_updates = [item for item in record.get("updates", []) if item.get("id") != update.get("id")]
     coherent = sum(bool(compare_events(label, str(item.get("label") or "")).same_event) for item in other_updates)
     rank = owner_rank(record, current_ids)
-    return (int(match.same_event), round(match.confidence, 3), coherent, *rank)
+    preferred = has_reviewed_link(update, (record.get("editorial") or {}).get("prefer_reviewed_update_links", []))
+    return (int(preferred), int(match.same_event), round(match.confidence, 3), coherent, *rank)
 
 
 def enforce_unique_updates(records, current_ids):
@@ -161,6 +167,7 @@ def enforce_unique_updates(records, current_ids):
     for record in copies:
         record_kinds = content_kinds(record.get("current_title"))
         kept = []
+        reviewed = (record.get("editorial") or {}).get("retain_reviewed_links", [])
         for update in record.get("updates", []):
             label = str(update.get("label") or update.get("source_title") or "")
             update_kinds = content_kinds(label)
@@ -180,7 +187,7 @@ def enforce_unique_updates(records, current_ids):
             for update in kept:
                 label = str(update.get("label") or update.get("source_title") or "")
                 match = compare_events(anchor, label)
-                if match.same_event or match.confidence < .30:
+                if match.same_event or match.confidence < .30 or has_reviewed_link(update, reviewed):
                     coherent.append(update)
                     continue
                 purity_decisions.append({

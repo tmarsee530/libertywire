@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:04:59.040660Z",
+  "generated_at": "2026-12-14T10:10:09.578551Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,16 +7,16 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 79,
-    "candidate_events": 72,
+    "reports_evaluated": 95,
+    "candidate_events": 84,
     "fast_path_events": 2,
-    "held_for_normal_path": 70,
-    "duplicate_reports_suppressed": 7,
-    "duplicate_event_rate_pct": 8.86,
-    "median_source_detection_latency_seconds": 147.0,
+    "held_for_normal_path": 82,
+    "duplicate_reports_suppressed": 11,
+    "duplicate_event_rate_pct": 11.58,
+    "median_source_detection_latency_seconds": 302.3,
     "high_urgency_capture_pct": 100.0,
     "published_fast_path_events": 1,
-    "detection_to_publication_latency_seconds": 28.7,
+    "detection_to_publication_latency_seconds": 32.3,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
@@ -29,14 +29,67 @@
   },
   "candidates": [
     {
+      "id": "5f4723e78b5c",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 79.0,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 22.0,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 9,
+        "velocity": 12,
+        "independent_confirmations": 12,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "233aab411f69",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T11:00:03Z",
+      "source_detection_latency_seconds": 0,
+      "factual_update": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled",
+      "independent_source_count": 7,
+      "trusted_independent_source_count": 3,
+      "corroborating_sources": [
+        "ABC News",
+        "American Greatness",
+        "Fox News",
+        "NPR News",
+        "RealClearPolitics",
+        "The Blaze",
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+        "https://amgreatness.com/2026/12/14/trump-to-host-new-israeli-prime-minister-eisenkot-at-mar-a-lago-for-talks-on-iran-and-gaza/",
+        "https://www.foxnews.com/opinion/melania-trumps-wonderful-christmas-theme-reminded-me-what-my-mother-taught-me",
+        "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled",
+        "https://www.npr.org/2026/12/14/nx-s1-6071913/newsbrief-trump-g20-at-doral-congress-unfinished-business-trumps-lisa-cook-hearing",
+        "https://www.nysun.com/article/at-60-how-the-grinch-stole-christmas-abides-as-a-timeless-tale-of-the-yuletides-true-meaning",
+        "https://www.realclearpolitics.com/presidential/links/would-trump-sign-limits-on-the-next-president-2026-12-14",
+        "https://www.theblaze.com/columns/opinion/christmas-trees-are-out-but-snowmen-pass-the-inclusion-test"
+      ],
+      "risk_flags": [],
+      "age_minutes": 0.0,
+      "published_storyline_id": "75796a0b6136",
+      "published_at": "2026-12-14T10:10:41.867382Z",
+      "detection_to_publication_latency_seconds": 32.3
+    },
+    {
       "id": "17ebb134d264",
       "path": "breaking",
       "eligible": true,
       "reason": "trusted_primary_source",
-      "urgency_score": 68.95,
+      "urgency_score": 67.89,
       "score_components": {
         "source_trust": 15,
-        "recency": 20.95,
+        "recency": 19.89,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -47,9 +100,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T10:00:05Z",
-      "source_detection_latency_seconds": 294.0,
+      "source_detection_latency_seconds": 604.6,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -63,61 +116,17 @@
         "https://www.nhc.noaa.gov/"
       ],
       "risk_flags": [],
-      "age_minutes": 4.9
-    },
-    {
-      "id": "8e3f6a25c762",
-      "path": "breaking",
-      "eligible": true,
-      "reason": "independently_corroborated",
-      "urgency_score": 66.0,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 22.0,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 6,
-        "velocity": 8,
-        "independent_confirmations": 6,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "798c45aa0df7",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T11:00:03Z",
-      "source_detection_latency_seconds": 0,
-      "factual_update": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
-      "source": "Fox News Politics",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled",
-      "independent_source_count": 3,
-      "trusted_independent_source_count": 2,
-      "corroborating_sources": [
-        "American Greatness",
-        "Fox News Politics",
-        "NPR News"
-      ],
-      "corroborating_links": [
-        "https://amgreatness.com/2026/12/14/trump-to-host-new-israeli-prime-minister-eisenkot-at-mar-a-lago-for-talks-on-iran-and-gaza/",
-        "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled",
-        "https://www.npr.org/2026/12/14/nx-s1-6071913/newsbrief-trump-g20-at-doral-congress-unfinished-business-trumps-lisa-cook-hearing"
-      ],
-      "risk_flags": [],
-      "age_minutes": 0.0,
-      "published_storyline_id": "4960e389843d",
-      "published_at": "2026-12-14T10:05:27.727701Z",
-      "detection_to_publication_latency_seconds": 28.7
+      "age_minutes": 10.1
     },
     {
       "id": "ac84cff5f1db",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 66.03,
+      "urgency_score": 65.07,
       "score_components": {
         "source_trust": 10,
-        "recency": 19.03,
+        "recency": 18.07,
         "magnitude": 23,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -128,9 +137,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ba25619d6ce6",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T09:50:30Z",
-      "source_detection_latency_seconds": 869.0,
+      "source_detection_latency_seconds": 1179.6,
       "factual_update": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
       "source": "ABC News",
       "source_tier": 2,
@@ -144,17 +153,56 @@
         "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979"
       ],
       "risk_flags": [],
-      "age_minutes": 14.5
+      "age_minutes": 19.7
+    },
+    {
+      "id": "033c232fc6c7",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 63.69,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.69,
+        "magnitude": 10,
+        "public_safety": 5,
+        "institutional_prominence": 0,
+        "velocity": 4,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2488c4226ae3",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T07:40:56Z",
+      "source_detection_latency_seconds": 8953.6,
+      "factual_update": "More than 100,000 portable power banks recalled over fire, burn risk",
+      "source": "Fox Business",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxbusiness.com/economy/more-than-100000-portable-power-banks-recalled-over-fire-burn-risk",
+      "independent_source_count": 2,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox Business",
+        "RealClearPolitics"
+      ],
+      "corroborating_links": [
+        "https://www.foxbusiness.com/economy/more-than-100000-portable-power-banks-recalled-over-fire-burn-risk",
+        "https://www.realclearpolitics.com/technology/links/ai-more-like-growing-a-plant-than-building-a-bridge-2026-12-14"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.2
     },
     {
       "id": "f1fb36939030",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 64.01,
+      "urgency_score": 63.3,
       "score_components": {
         "source_trust": 10,
-        "recency": 14.01,
+        "recency": 13.3,
         "magnitude": 21,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -165,9 +213,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b31e251f837b",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T09:19:52Z",
-      "source_detection_latency_seconds": 2707.0,
+      "source_detection_latency_seconds": 3017.6,
       "factual_update": "Scores killed as earthquake strikes mountainous Chinese region",
       "source": "BBC News",
       "source_tier": 2,
@@ -181,17 +229,17 @@
         "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 45.1
+      "age_minutes": 50.3
     },
     {
       "id": "14894a34574c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 61.93,
+      "urgency_score": 60.87,
       "score_components": {
         "source_trust": 2,
-        "recency": 20.93,
+        "recency": 19.87,
         "magnitude": 12,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -202,9 +250,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ac132da362e1",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T10:00:00Z",
-      "source_detection_latency_seconds": 299.0,
+      "source_detection_latency_seconds": 609.6,
       "factual_update": "Mamdani’s ‘new’ homeless plan gurantees more failure at a higher cost",
       "source": "New York Post",
       "source_tier": 3,
@@ -222,58 +270,17 @@
         "https://twitchy.com/warren-squire/2026/12/14/kristen-welker-mamdani-jacky-liang-homelessness-mental-health-funding-n2435366"
       ],
       "risk_flags": [],
-      "age_minutes": 5.0
-    },
-    {
-      "id": "45633c500c9e",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 59.37,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 19.37,
-        "magnitude": 8,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 8,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "afeeb8ba28e4",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:52:15Z",
-      "source_detection_latency_seconds": 764.0,
-      "factual_update": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 3,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News",
-        "Deadline",
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/",
-        "https://nypost.com/2026/12/14/us-news/metas-instagram-facebook-whatsapp-down-for-thousands-of-us-users-downdetector-shows/",
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 12.7
+      "age_minutes": 10.2
     },
     {
       "id": "38cf1295b4a1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 58.16,
+      "urgency_score": 57.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 17.16,
+        "recency": 16.29,
         "magnitude": 20,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -284,9 +291,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "231ad558abbb",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T09:40:08Z",
-      "source_detection_latency_seconds": 1491.0,
+      "source_detection_latency_seconds": 1801.6,
       "factual_update": "Peru declares 90-day health emergency over dengue",
       "source": "Medical Xpress",
       "source_tier": 3,
@@ -300,18 +307,18 @@
         "https://medicalxpress.com/news/2026-12-peru-declares-day-health-emergency.html"
       ],
       "risk_flags": [],
-      "age_minutes": 24.9
+      "age_minutes": 30.0
     },
     {
-      "id": "cd76f095b7e1",
+      "id": "447750d505ca",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 56.62,
+      "urgency_score": 55.93,
       "score_components": {
         "source_trust": 10,
-        "recency": 21.62,
-        "magnitude": 11,
+        "recency": 19.93,
+        "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
@@ -320,71 +327,34 @@
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "c729fd7f952a",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T10:03:14Z",
-      "source_detection_latency_seconds": 105.0,
-      "factual_update": "Iran live updates: Kuwait's army reports fresh drone attacks",
-      "source": "ABC News",
+      "matched_storyline_id": "470449b80a06",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:00:18Z",
+      "source_detection_latency_seconds": 591.6,
+      "factual_update": "Watchdog report blows lid off H-1B visa system 'spin' exposing what critics have long warned: 'Kabuki theatre'",
+      "source": "Fox News",
       "source_tier": 2,
-      "primary_source_link": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+      "primary_source_link": "https://www.foxnews.com/politics/watchdog-report-blows-lid-h1b-visa-system-spin-exposing-critics-warned-kabuki-theatre",
       "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
-        "ABC News"
+        "Fox News"
       ],
       "corroborating_links": [
-        "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+        "https://www.foxnews.com/politics/watchdog-report-blows-lid-h1b-visa-system-spin-exposing-critics-warned-kabuki-theatre"
       ],
       "risk_flags": [],
-      "age_minutes": 1.8
-    },
-    {
-      "id": "9f154f137b9f",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 54.88,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 15.88,
-        "magnitude": 10,
-        "public_safety": 5,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "a0b2b53741d6",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:32:22Z",
-      "source_detection_latency_seconds": 1957.0,
-      "factual_update": "Carse recalled and in contention for first Test",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 32.6
+      "age_minutes": 9.9
     },
     {
       "id": "b0e127b45eec",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 53.14,
+      "urgency_score": 54.73,
       "score_components": {
         "source_trust": 10,
-        "recency": 20.14,
+        "recency": 21.73,
         "magnitude": 9,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -395,9 +365,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c55c578b9962",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:56:08Z",
-      "source_detection_latency_seconds": 531.0,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:08:56Z",
+      "source_detection_latency_seconds": 73.6,
       "factual_update": "Vasseur resigns as Ferrari team boss after difficult season",
       "source": "BBC News",
       "source_tier": 2,
@@ -411,54 +381,93 @@
         "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 8.9
+      "age_minutes": 1.2
     },
     {
-      "id": "447750d505ca",
+      "id": "141e84de1380",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 48.99,
+      "urgency_score": 54.39,
       "score_components": {
         "source_trust": 10,
-        "recency": 20.99,
-        "magnitude": 12,
+        "recency": 18.39,
+        "magnitude": 8,
         "public_safety": 0,
         "institutional_prominence": 0,
-        "velocity": 0,
+        "velocity": 4,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
+        "existing_timeline_interest": 8,
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T10:00:18Z",
-      "source_detection_latency_seconds": 281.0,
-      "factual_update": "Watchdog report blows lid off H-1B visa system 'spin' exposing what critics have long warned: 'Kabuki theatre'",
-      "source": "Fox News Politics",
+      "matched_storyline_id": "afeeb8ba28e4",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:52:15Z",
+      "source_detection_latency_seconds": 1074.6,
+      "factual_update": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "source": "BBC News",
       "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/politics/watchdog-report-blows-lid-h1b-visa-system-spin-exposing-critics-warned-kabuki-theatre",
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 2,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC News",
+        "Deadline"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/",
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 17.9
+    },
+    {
+      "id": "9f154f137b9f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 54.08,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 15.08,
+        "magnitude": 10,
+        "public_safety": 5,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "a0b2b53741d6",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:32:22Z",
+      "source_detection_latency_seconds": 2267.6,
+      "factual_update": "Carse recalled and in contention for first Test",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
       "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
-        "Fox News Politics"
+        "BBC Sport"
       ],
       "corroborating_links": [
-        "https://www.foxnews.com/politics/watchdog-report-blows-lid-h1b-visa-system-spin-exposing-critics-warned-kabuki-theatre"
+        "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 4.7
+      "age_minutes": 37.8
     },
     {
       "id": "82c0f727674e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 47.86,
+      "urgency_score": 47.61,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.86,
+        "recency": 4.61,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -469,9 +478,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fe2d7c822086",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:33:56Z",
-      "source_detection_latency_seconds": 9063.0,
+      "source_detection_latency_seconds": 9373.6,
       "factual_update": "Strong earthquake in China kills dozens, injures more than 100, state media reports",
       "source": "ABC News",
       "source_tier": 2,
@@ -485,17 +494,17 @@
         "https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237"
       ],
       "risk_flags": [],
-      "age_minutes": 151.1
+      "age_minutes": 156.2
     },
     {
       "id": "b0b0a72147b6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 46.02,
+      "urgency_score": 45.87,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.02,
+        "recency": 2.87,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -506,9 +515,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "34cd873b402a",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T06:46:24Z",
-      "source_detection_latency_seconds": 11915.0,
+      "source_detection_latency_seconds": 12225.6,
       "factual_update": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
       "source": "NPR News",
       "source_tier": 2,
@@ -522,54 +531,54 @@
         "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
       ],
       "risk_flags": [],
-      "age_minutes": 198.6
+      "age_minutes": 203.8
     },
     {
-      "id": "26223bbb2258",
+      "id": "22a6fce6075a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 44.21,
+      "urgency_score": 45.46,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.21,
-        "magnitude": 10,
-        "public_safety": 5,
+        "recency": 18.46,
+        "magnitude": 11,
+        "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
+        "existing_timeline_interest": 0,
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "2488c4226ae3",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T07:40:56Z",
-      "source_detection_latency_seconds": 8643.0,
-      "factual_update": "More than 100,000 portable power banks recalled over fire, burn risk",
-      "source": "Fox Business",
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:52:37Z",
+      "source_detection_latency_seconds": 1052.6,
+      "factual_update": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "source": "BBC News",
       "source_tier": 2,
-      "primary_source_link": "https://www.foxbusiness.com/economy/more-than-100000-portable-power-banks-recalled-over-fire-burn-risk",
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
-        "Fox Business"
+        "BBC News"
       ],
       "corroborating_links": [
-        "https://www.foxbusiness.com/economy/more-than-100000-portable-power-banks-recalled-over-fire-burn-risk"
+        "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 144.1
+      "age_minutes": 17.5
     },
     {
       "id": "cbd7c7254fe4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 42.85,
+      "urgency_score": 42.36,
       "score_components": {
         "source_trust": 10,
-        "recency": 9.85,
+        "recency": 9.36,
         "magnitude": 9,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -580,9 +589,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8adff1f52f71",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:44:40Z",
-      "source_detection_latency_seconds": 4819.0,
+      "source_detection_latency_seconds": 5129.6,
       "factual_update": "Man City appeal against financial breaches verdict set to start",
       "source": "BBC News",
       "source_tier": 2,
@@ -596,17 +605,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 80.3
+      "age_minutes": 85.5
     },
     {
       "id": "dfc3c1e1bf1d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 41.25,
+      "urgency_score": 40.18,
       "score_components": {
         "source_trust": 10,
-        "recency": 21.25,
+        "recency": 20.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -617,9 +626,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ab8d3c9316b2",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T10:01:31Z",
-      "source_detection_latency_seconds": 208.0,
+      "source_detection_latency_seconds": 518.6,
       "factual_update": "BP agrees $3.6bn deal to exit North Sea after 60 years",
       "source": "BBC News",
       "source_tier": 2,
@@ -633,54 +642,17 @@
         "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 3.5
+      "age_minutes": 8.6
     },
     {
-      "id": "5d431b2d96ab",
+      "id": "af28ce198c2f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 39.49,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.49,
-        "magnitude": 12,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "79ffb42daf75",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:00:00Z",
-      "source_detection_latency_seconds": 3899.0,
-      "factual_update": "Marxist Group Celebrates ‘Socialism AI’ as Veep Warns Against Revolution in Response to AI’s Corporate Success",
-      "source": "The New York Sun",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nysun.com/article/marxist-group-celebrates-socialism-ai-as-veep-warns-against-revolution-in-response-to-ais-corporate-success",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The New York Sun"
-      ],
-      "corroborating_links": [
-        "https://www.nysun.com/article/marxist-group-celebrates-socialism-ai-as-veep-warns-against-revolution-in-response-to-ais-corporate-success"
-      ],
-      "risk_flags": [],
-      "age_minutes": 65.0
-    },
-    {
-      "id": "21e0cb80514b",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 35.42,
+      "urgency_score": 40.12,
       "score_components": {
         "source_trust": 10,
-        "recency": 15.42,
+        "recency": 20.12,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -690,145 +662,34 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "5413c565c396",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:29:25Z",
-      "source_detection_latency_seconds": 2134.0,
-      "factual_update": "TV actor Lee Majors dies aged 87 as William Shatner pays tribute",
-      "source": "BBC Entertainment & Arts",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Entertainment & Arts"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 35.6
-    },
-    {
-      "id": "cee96bd995a3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 35.29,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 8.29,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "4a2ce21ab5d0",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T08:27:23Z",
-      "source_detection_latency_seconds": 5856.0,
-      "factual_update": "Russia likely behind energy hack, British prime minister says",
+      "matched_storyline_id": "5aa8c7d65dd3",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:01:14Z",
+      "source_detection_latency_seconds": 535.6,
+      "factual_update": "Hawley moves to ban U.S. AI tech exports and diversions to China",
       "source": "CBS News",
       "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
+      "primary_source_link": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
         "CBS News"
       ],
       "corroborating_links": [
-        "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/"
+        "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/"
       ],
       "risk_flags": [],
-      "age_minutes": 97.6
+      "age_minutes": 8.9
     },
     {
-      "id": "b4d2d80c3d1e",
+      "id": "fcb37206be3f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 34.91,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.91,
-        "magnitude": 16,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "093dfb887579",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T06:42:32Z",
-      "source_detection_latency_seconds": 12147.0,
-      "factual_update": "Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition",
-      "source": "Deadline",
-      "source_tier": 3,
-      "primary_source_link": "https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Deadline"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 202.5
-    },
-    {
-      "id": "4f08fb159c23",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 33.93,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 6.93,
-        "magnitude": 11,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "60a555cc385c",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T08:09:25Z",
-      "source_detection_latency_seconds": 6934.0,
-      "factual_update": "Iran claims drone attack on Kuwait’s Ali Al Salem airbase used by the US military",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 115.6
-    },
-    {
-      "id": "48fc7bf0d334",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 33.46,
+      "urgency_score": 39.95,
       "score_components": {
         "source_trust": 10,
-        "recency": 13.46,
+        "recency": 19.95,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -838,145 +699,34 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "451b5bb709dc",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:15:49Z",
-      "source_detection_latency_seconds": 2950.0,
-      "factual_update": "Burnham will call out Putin if he joins G20 via video",
-      "source": "BBC News",
+      "matched_storyline_id": "fcdcdee38942",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:00:22Z",
+      "source_detection_latency_seconds": 587.6,
+      "factual_update": "It’s time to end America’s obsession with the traditional four-year college degree",
+      "source": "Fox News",
       "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "primary_source_link": "https://www.foxnews.com/opinion/time-end-americas-obsession-traditional-four-year-college-degree",
       "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
-        "BBC News"
+        "Fox News"
       ],
       "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+        "https://www.foxnews.com/opinion/time-end-americas-obsession-traditional-four-year-college-degree"
       ],
       "risk_flags": [],
-      "age_minutes": 49.2
+      "age_minutes": 9.8
     },
     {
-      "id": "9db9969fe4dc",
+      "id": "aca064de3e2a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 33.11,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.11,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "12c0f1fbadc4",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T10:00:51Z",
-      "source_detection_latency_seconds": 248.0,
-      "factual_update": "Meet the Oil Tycoon Bankrolling Colorado's Left-Wing Takeover, From Tax Hikes on Businesses to a 'Racial Equity' Commission Studying 'Reparative Capital'",
-      "source": "Washington Free Beacon",
-      "source_tier": 3,
-      "primary_source_link": "https://freebeacon.com/politics/meet-the-oil-tycoon-bankrolling-colorados-left-wing-takeover-from-tax-hikes-on-businesses-to-a-racial-equity-commission-studying-reparative-capital/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Washington Free Beacon"
-      ],
-      "corroborating_links": [
-        "https://freebeacon.com/politics/meet-the-oil-tycoon-bankrolling-colorados-left-wing-takeover-from-tax-hikes-on-businesses-to-a-racial-equity-commission-studying-reparative-capital/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 4.1
-    },
-    {
-      "id": "3a8e7871625f",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.93,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 20.93,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9ae013c04801",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T10:00:01Z",
-      "source_detection_latency_seconds": 298.0,
-      "factual_update": "Scientists develop toolkit to transform research on women's aging",
-      "source": "Medical Xpress",
-      "source_tier": 3,
-      "primary_source_link": "https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Medical Xpress"
-      ],
-      "corroborating_links": [
-        "https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html"
-      ],
-      "risk_flags": [],
-      "age_minutes": 5.0
-    },
-    {
-      "id": "34ebd798a443",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.93,
+      "urgency_score": 39.06,
       "score_components": {
         "source_trust": 10,
-        "recency": 20.93,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T10:00:00Z",
-      "source_detection_latency_seconds": 299.0,
-      "factual_update": "Meat grown from animal cells is showing up on menus. What is it?",
-      "source": "NPR News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "NPR News"
-      ],
-      "corroborating_links": [
-        "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells"
-      ],
-      "risk_flags": [],
-      "age_minutes": 5.0
-    },
-    {
-      "id": "afa01cd3a421",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.06,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.06,
+        "recency": 20.06,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -987,9 +737,46 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:00:56Z",
+      "source_detection_latency_seconds": 553.6,
+      "factual_update": "I helped shut down USAID. Its audits were so shockingly bad, we need Congress to act",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/opinion/helped-shut-down-usaid-audits-shockingly-bad-congress-act",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/opinion/helped-shut-down-usaid-audits-shockingly-bad-congress-act"
+      ],
+      "risk_flags": [],
+      "age_minutes": 9.2
+    },
+    {
+      "id": "afa01cd3a421",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 39.0,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.0,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e277304651b3",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T10:00:37Z",
-      "source_detection_latency_seconds": 262.0,
+      "source_detection_latency_seconds": 572.6,
       "factual_update": "Jasmine Crockett's Pastor, Elected To Succeed Her in Congress, Failed To Disclose Payments From Black Church PAC To Give Speeches Praising Kamala Harris",
       "source": "Washington Free Beacon",
       "source_tier": 3,
@@ -1003,17 +790,54 @@
         "https://freebeacon.com/democrats/jasmine-crocketts-pastor-elected-to-succeed-her-in-congress-failed-to-disclose-payments-from-black-church-pac-to-give-speeches-praising-kamala-harris/"
       ],
       "risk_flags": [],
-      "age_minutes": 4.4
+      "age_minutes": 9.5
     },
     {
-      "id": "836268fabb59",
+      "id": "5d431b2d96ab",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.93,
+      "urgency_score": 38.91,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.93,
+        "recency": 10.91,
+        "magnitude": 12,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "79ffb42daf75",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:00:00Z",
+      "source_detection_latency_seconds": 4209.6,
+      "factual_update": "Marxist Group Celebrates ‘Socialism AI’ as Veep Warns Against Revolution in Response to AI’s Corporate Success",
+      "source": "The New York Sun",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nysun.com/article/marxist-group-celebrates-socialism-ai-as-veep-warns-against-revolution-in-response-to-ais-corporate-success",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.nysun.com/article/marxist-group-celebrates-socialism-ai-as-veep-warns-against-revolution-in-response-to-ais-corporate-success"
+      ],
+      "risk_flags": [],
+      "age_minutes": 70.2
+    },
+    {
+      "id": "cee96bd995a3",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 34.87,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 7.87,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -1023,480 +847,219 @@
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "2ec005cf8e1a",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:03:49Z",
-      "source_detection_latency_seconds": 3670.0,
-      "factual_update": "Bel Powley: HBO’s ‘Harry Potter’ Series Shows Petunia Dursley’s Secret Love For Young Wizard",
-      "source": "Deadline",
-      "source_tier": 3,
-      "primary_source_link": "https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Deadline"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 61.2
-    },
-    {
-      "id": "5a2e32476ade",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 30.28,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 18.28,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "2bb76e61e50b",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:46:27Z",
-      "source_detection_latency_seconds": 1112.0,
-      "factual_update": "The Era of Boycotts Is Over’: Israel Seeks Embassy Reopening in Ireland Despite Bitter Rift",
-      "source": "The New York Sun",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nysun.com/article/the-era-of-boycotts-is-over-israel-seeks-embassy-reopening-in-ireland-despite-bitter-rift",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The New York Sun"
-      ],
-      "corroborating_links": [
-        "https://www.nysun.com/article/the-era-of-boycotts-is-over-israel-seeks-embassy-reopening-in-ireland-despite-bitter-rift"
-      ],
-      "risk_flags": [],
-      "age_minutes": 18.5
-    },
-    {
-      "id": "afac87da77b1",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.77,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 8.77,
-        "magnitude": 0,
-        "public_safety": 5,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "84831ccb7405",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T08:33:00Z",
-      "source_detection_latency_seconds": 5519.0,
-      "factual_update": "Democrats Condemn Jensen Huang, but Ignore Danger of Stifling AI Infrastructure Development",
-      "source": "The New York Sun",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nysun.com/article/democrats-condemn-jensen-huang-but-ignore-danger-of-stifling-ai-infrastructure-development",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The New York Sun"
-      ],
-      "corroborating_links": [
-        "https://www.nysun.com/article/democrats-condemn-jensen-huang-but-ignore-danger-of-stifling-ai-infrastructure-development"
-      ],
-      "risk_flags": [],
-      "age_minutes": 92.0
-    },
-    {
-      "id": "696875c4a831",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.43,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 7.43,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 6,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "37ece793907a",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T08:16:25Z",
-      "source_detection_latency_seconds": 6514.0,
-      "factual_update": "CIA and State Department Treated Vaccine Mandate Protesters as a Security Concern, Documents Show",
-      "source": "American Greatness",
-      "source_tier": 3,
-      "primary_source_link": "https://amgreatness.com/2026/12/14/cia-and-state-department-treated-vaccine-mandate-protesters-as-a-security-concern-documents-show/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Greatness"
-      ],
-      "corroborating_links": [
-        "https://amgreatness.com/2026/12/14/cia-and-state-department-treated-vaccine-mandate-protesters-as-a-security-concern-documents-show/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 108.6
-    },
-    {
-      "id": "75648592ff21",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 27.63,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 15.63,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "7eda4c061f5a",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:30:49Z",
-      "source_detection_latency_seconds": 2050.0,
-      "factual_update": "Dario Amodei: The Altruist Who Knows Best",
-      "source": "American Greatness",
-      "source_tier": 3,
-      "primary_source_link": "https://amgreatness.com/2026/12/14/dario-amodei-the-altruist-who-knows-best/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Greatness"
-      ],
-      "corroborating_links": [
-        "https://amgreatness.com/2026/12/14/dario-amodei-the-altruist-who-knows-best/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 34.2
-    },
-    {
-      "id": "c822931e8785",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 27.62,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 7.62,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e6d24f1166af",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T08:18:57Z",
-      "source_detection_latency_seconds": 6362.0,
-      "factual_update": "Canadian pilot who dropped leaflets over Cuba arrested in South Florida",
+      "matched_storyline_id": "4a2ce21ab5d0",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T08:27:23Z",
+      "source_detection_latency_seconds": 6166.6,
+      "factual_update": "Russia likely behind energy hack, British prime minister says",
       "source": "CBS News",
       "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/",
+      "primary_source_link": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
         "CBS News"
       ],
       "corroborating_links": [
-        "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/"
+        "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/"
       ],
       "risk_flags": [],
-      "age_minutes": 106.0
+      "age_minutes": 102.8
     },
     {
-      "id": "e4b98c9ca734",
+      "id": "b4d2d80c3d1e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.51,
+      "urgency_score": 34.76,
       "score_components": {
         "source_trust": 2,
-        "recency": 15.51,
-        "magnitude": 0,
+        "recency": 2.76,
+        "magnitude": 16,
         "public_safety": 0,
         "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "ed1430e2f502",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:30:00Z",
-      "source_detection_latency_seconds": 2099.0,
-      "factual_update": "A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored",
-      "source": "STAT",
-      "source_tier": 3,
-      "primary_source_link": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "STAT"
-      ],
-      "corroborating_links": [
-        "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 35.0
-    },
-    {
-      "id": "9a2002e359a9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 27.51,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 15.51,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "0654bbbeb76f",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:30:00Z",
-      "source_detection_latency_seconds": 2099.0,
-      "factual_update": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
-      "source": "STAT",
-      "source_tier": 3,
-      "primary_source_link": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "STAT"
-      ],
-      "corroborating_links": [
-        "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 35.0
-    },
-    {
-      "id": "aa8e2df6e21f",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 27.49,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.49,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 4,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "8c5dd4a8f1aa",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:00:00Z",
-      "source_detection_latency_seconds": 3899.0,
-      "factual_update": "Christmas trees are out, but snowmen pass the inclusion test",
-      "source": "The Blaze",
-      "source_tier": 3,
-      "primary_source_link": "https://www.theblaze.com/columns/opinion/christmas-trees-are-out-but-snowmen-pass-the-inclusion-test",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Blaze",
-        "The New York Sun"
-      ],
-      "corroborating_links": [
-        "https://www.nysun.com/article/at-60-how-the-grinch-stole-christmas-abides-as-a-timeless-tale-of-the-yuletides-true-meaning",
-        "https://www.theblaze.com/columns/opinion/christmas-trees-are-out-but-snowmen-pass-the-inclusion-test"
-      ],
-      "risk_flags": [],
-      "age_minutes": 65.0
-    },
-    {
-      "id": "a3198429e4cd",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 27.17,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 7.17,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "b6abdd5c873b",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T08:12:56Z",
-      "source_detection_latency_seconds": 6723.0,
-      "factual_update": "New Zealand superstar Barrett to join Bristol",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 112.1
-    },
-    {
-      "id": "aed6a4f2b2cd",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 27.15,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 7.15,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "2724f08c4b26",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T08:12:34Z",
-      "source_detection_latency_seconds": 6745.0,
-      "factual_update": "Geminid meteor shower peaks in one of the most active displays of the year",
-      "source": "BBC Science & Environment",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Science & Environment"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 112.4
-    },
-    {
-      "id": "c60dc13dc3e3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 26.45,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 14.45,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "bf9bc08de5a8",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:22:57Z",
-      "source_detection_latency_seconds": 2522.0,
-      "factual_update": "Taylor Swift dazzles in baby blue as she celebrates 37th birthday in NYC",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://pagesix.com/2026/12/14/entertainment/taylor-swift-stuns-in-baby-blue-as-she-celebrates-37th-birthday-in-nyc/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://pagesix.com/2026/12/14/entertainment/taylor-swift-stuns-in-baby-blue-as-she-celebrates-37th-birthday-in-nyc/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 42.0
-    },
-    {
-      "id": "2708915aa238",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.18,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 6.18,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
         "velocity": 0,
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "369dc5ca65bc",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T07:58:01Z",
-      "source_detection_latency_seconds": 7618.0,
-      "factual_update": "Neighbor sneaks into Boston woman’s apartment through secret panel in her closet: cops",
+      "matched_storyline_id": "093dfb887579",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T06:42:32Z",
+      "source_detection_latency_seconds": 12457.6,
+      "factual_update": "Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition",
+      "source": "Deadline",
+      "source_tier": 3,
+      "primary_source_link": "https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Deadline"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 207.6
+    },
+    {
+      "id": "21e0cb80514b",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 34.64,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 14.64,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "5413c565c396",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:29:25Z",
+      "source_detection_latency_seconds": 2444.6,
+      "factual_update": "TV actor Lee Majors dies aged 87 as William Shatner pays tribute",
+      "source": "BBC Entertainment & Arts",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Entertainment & Arts"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 40.7
+    },
+    {
+      "id": "4f08fb159c23",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 33.58,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 6.58,
+        "magnitude": 11,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "60a555cc385c",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T08:09:25Z",
+      "source_detection_latency_seconds": 7244.6,
+      "factual_update": "Iran claims drone attack on Kuwait’s Ali Al Salem airbase used by the US military",
       "source": "New York Post",
       "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/14/us-news/a-boston-woman-was-jolted-awake-in-the-middle-of-the-night-to-find-her-next-door-neighbor-standing-over-her/",
+      "primary_source_link": "https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
         "New York Post"
       ],
       "corroborating_links": [
-        "https://nypost.com/2026/12/14/us-news/a-boston-woman-was-jolted-awake-in-the-middle-of-the-night-to-find-her-next-door-neighbor-standing-over-her/"
+        "https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/"
       ],
       "risk_flags": [],
-      "age_minutes": 127.0
+      "age_minutes": 120.7
     },
     {
-      "id": "daa8ca302f6f",
+      "id": "48fc7bf0d334",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.94,
+      "urgency_score": 32.78,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 12.78,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "451b5bb709dc",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:15:49Z",
+      "source_detection_latency_seconds": 3260.6,
+      "factual_update": "Burnham will call out Putin if he joins G20 via video",
+      "source": "BBC News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC News"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 54.3
+    },
+    {
+      "id": "4cd5eb73489e",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.69,
       "score_components": {
         "source_trust": 2,
-        "recency": 20.94,
+        "recency": 20.69,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "5aa8c7d65dd3",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:04:00Z",
+      "source_detection_latency_seconds": 369.6,
+      "factual_update": "Nvidia, China and Iran: Adversary vs. Enemy",
+      "source": "RealClearPolitics",
+      "source_tier": 3,
+      "primary_source_link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/nvidia-china-and-iran-adversary-vs-enemy-2026-12-14",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "RealClearPolitics"
+      ],
+      "corroborating_links": [
+        "https://www.realclearpolitics.com/foreign-policy-national-security/links/nvidia-china-and-iran-adversary-vs-enemy-2026-12-14"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.2
+    },
+    {
+      "id": "34bec5716b7e",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.13,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.13,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1507,9 +1070,120 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:01:17Z",
+      "source_detection_latency_seconds": 532.6,
+      "factual_update": "Itauma to fight Makhmudov in February in London",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 8.9
+    },
+    {
+      "id": "9db9969fe4dc",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.04,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.04,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "40e606d9fc9a",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:00:51Z",
+      "source_detection_latency_seconds": 558.6,
+      "factual_update": "Meet the Oil Tycoon Bankrolling Colorado's Left-Wing Takeover, From Tax Hikes on Businesses to a 'Racial Equity' Commission Studying 'Reparative Capital'",
+      "source": "Washington Free Beacon",
+      "source_tier": 3,
+      "primary_source_link": "https://freebeacon.com/politics/meet-the-oil-tycoon-bankrolling-colorados-left-wing-takeover-from-tax-hikes-on-businesses-to-a-racial-equity-commission-studying-reparative-capital/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Washington Free Beacon"
+      ],
+      "corroborating_links": [
+        "https://freebeacon.com/politics/meet-the-oil-tycoon-bankrolling-colorados-left-wing-takeover-from-tax-hikes-on-businesses-to-a-racial-equity-commission-studying-reparative-capital/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 9.3
+    },
+    {
+      "id": "3c736ec7fdec",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.9,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 19.9,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:00:07Z",
+      "source_detection_latency_seconds": 602.6,
+      "factual_update": "Medicaid fraying under Trump's work rules: \"This is ridiculous\"",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/news/medicaid-coverage-trump-work-rules/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/news/medicaid-coverage-trump-work-rules/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 10.0
+    },
+    {
+      "id": "daa8ca302f6f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.89,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 19.89,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e9a25a49acb3",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T10:00:04Z",
-      "source_detection_latency_seconds": 295.0,
+      "source_detection_latency_seconds": 605.6,
       "factual_update": "Texas Gov-Elect's 'Bipartisan' Transition Team Joins Forces With 'Proud Red Diaper Baby' To Create DSA-Led 'Economic Justice Blueprint'",
       "source": "Washington Free Beacon",
       "source_tier": 3,
@@ -1523,17 +1197,683 @@
         "https://freebeacon.com/democrats/texas-gov-elects-bipartisan-transition-team-joins-forces-with-proud-red-diaper-baby-to-create-dsa-led-economic-justice-blueprint/"
       ],
       "risk_flags": [],
-      "age_minutes": 4.9
+      "age_minutes": 10.1
+    },
+    {
+      "id": "3a8e7871625f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.88,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 19.88,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "c7f4a91cc83e",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:00:01Z",
+      "source_detection_latency_seconds": 608.6,
+      "factual_update": "Scientists develop toolkit to transform research on women's aging",
+      "source": "Medical Xpress",
+      "source_tier": 3,
+      "primary_source_link": "https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Medical Xpress"
+      ],
+      "corroborating_links": [
+        "https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html"
+      ],
+      "risk_flags": [],
+      "age_minutes": 10.1
+    },
+    {
+      "id": "836268fabb59",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 30.33,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.33,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2ec005cf8e1a",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:03:49Z",
+      "source_detection_latency_seconds": 3980.6,
+      "factual_update": "Bel Powley: HBO’s ‘Harry Potter’ Series Shows Petunia Dursley’s Secret Love For Young Wizard",
+      "source": "Deadline",
+      "source_tier": 3,
+      "primary_source_link": "https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Deadline"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 66.3
+    },
+    {
+      "id": "5a2e32476ade",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 29.36,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 17.36,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2bb76e61e50b",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:46:27Z",
+      "source_detection_latency_seconds": 1422.6,
+      "factual_update": "The Era of Boycotts Is Over’: Israel Seeks Embassy Reopening in Ireland Despite Bitter Rift",
+      "source": "The New York Sun",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nysun.com/article/the-era-of-boycotts-is-over-israel-seeks-embassy-reopening-in-ireland-despite-bitter-rift",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.nysun.com/article/the-era-of-boycotts-is-over-israel-seeks-embassy-reopening-in-ireland-despite-bitter-rift"
+      ],
+      "risk_flags": [],
+      "age_minutes": 23.7
+    },
+    {
+      "id": "afac87da77b1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 29.33,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 8.33,
+        "magnitude": 0,
+        "public_safety": 5,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "84831ccb7405",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T08:33:00Z",
+      "source_detection_latency_seconds": 5829.6,
+      "factual_update": "Democrats Condemn Jensen Huang, but Ignore Danger of Stifling AI Infrastructure Development",
+      "source": "The New York Sun",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nysun.com/article/democrats-condemn-jensen-huang-but-ignore-danger-of-stifling-ai-infrastructure-development",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.nysun.com/article/democrats-condemn-jensen-huang-but-ignore-danger-of-stifling-ai-infrastructure-development"
+      ],
+      "risk_flags": [],
+      "age_minutes": 97.2
+    },
+    {
+      "id": "696875c4a831",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 29.05,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 7.05,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 6,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "37ece793907a",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T08:16:25Z",
+      "source_detection_latency_seconds": 6824.6,
+      "factual_update": "CIA and State Department Treated Vaccine Mandate Protesters as a Security Concern, Documents Show",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/14/cia-and-state-department-treated-vaccine-mandate-protesters-as-a-security-concern-documents-show/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/14/cia-and-state-department-treated-vaccine-mandate-protesters-as-a-security-concern-documents-show/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 113.7
+    },
+    {
+      "id": "c822931e8785",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 27.24,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 7.24,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e6d24f1166af",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T08:18:57Z",
+      "source_detection_latency_seconds": 6672.6,
+      "factual_update": "Canadian pilot who dropped leaflets over Cuba arrested in South Florida",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 111.2
+    },
+    {
+      "id": "75648592ff21",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 26.84,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 14.84,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "7eda4c061f5a",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:30:49Z",
+      "source_detection_latency_seconds": 2360.6,
+      "factual_update": "Dario Amodei: The Altruist Who Knows Best",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/14/dario-amodei-the-altruist-who-knows-best/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/14/dario-amodei-the-altruist-who-knows-best/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 39.3
+    },
+    {
+      "id": "a3198429e4cd",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 26.81,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 6.81,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "b6abdd5c873b",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T08:12:56Z",
+      "source_detection_latency_seconds": 7033.6,
+      "factual_update": "New Zealand superstar Barrett to join Bristol",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 117.2
+    },
+    {
+      "id": "aed6a4f2b2cd",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 26.79,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 6.79,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2724f08c4b26",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T08:12:34Z",
+      "source_detection_latency_seconds": 7055.6,
+      "factual_update": "Geminid meteor shower peaks in one of the most active displays of the year",
+      "source": "BBC Science & Environment",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Science & Environment"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 117.6
+    },
+    {
+      "id": "e4b98c9ca734",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 26.72,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 14.72,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "ed1430e2f502",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:30:00Z",
+      "source_detection_latency_seconds": 2409.6,
+      "factual_update": "A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored",
+      "source": "STAT",
+      "source_tier": 3,
+      "primary_source_link": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "STAT"
+      ],
+      "corroborating_links": [
+        "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 40.2
+    },
+    {
+      "id": "9a2002e359a9",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 26.72,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 14.72,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "0654bbbeb76f",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:30:00Z",
+      "source_detection_latency_seconds": 2409.6,
+      "factual_update": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+      "source": "STAT",
+      "source_tier": 3,
+      "primary_source_link": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "STAT"
+      ],
+      "corroborating_links": [
+        "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 40.2
+    },
+    {
+      "id": "c60dc13dc3e3",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.72,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 13.72,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "bf9bc08de5a8",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:22:57Z",
+      "source_detection_latency_seconds": 2832.6,
+      "factual_update": "Taylor Swift dazzles in baby blue as she celebrates 37th birthday in NYC",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://pagesix.com/2026/12/14/entertainment/taylor-swift-stuns-in-baby-blue-as-she-celebrates-37th-birthday-in-nyc/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://pagesix.com/2026/12/14/entertainment/taylor-swift-stuns-in-baby-blue-as-she-celebrates-37th-birthday-in-nyc/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 47.2
+    },
+    {
+      "id": "2708915aa238",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.87,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.87,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "369dc5ca65bc",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T07:58:01Z",
+      "source_detection_latency_seconds": 7928.6,
+      "factual_update": "Neighbor sneaks into Boston woman’s apartment through secret panel in her closet: cops",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/14/us-news/a-boston-woman-was-jolted-awake-in-the-middle-of-the-night-to-find-her-next-door-neighbor-standing-over-her/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/14/us-news/a-boston-woman-was-jolted-awake-in-the-middle-of-the-night-to-find-her-next-door-neighbor-standing-over-her/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 132.1
+    },
+    {
+      "id": "f3c74ef64b92",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.69,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.69,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:04:01Z",
+      "source_detection_latency_seconds": 368.6,
+      "factual_update": "AOC's Rise Is Part of Pelosi's Legacy",
+      "source": "RealClearPolitics",
+      "source_tier": 3,
+      "primary_source_link": "https://www.realclearpolitics.com/congress/links/aocs-rise-is-part-of-pelosis-legacy-2026-12-14",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "RealClearPolitics"
+      ],
+      "corroborating_links": [
+        "https://www.realclearpolitics.com/congress/links/aocs-rise-is-part-of-pelosis-legacy-2026-12-14"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.1
+    },
+    {
+      "id": "bcdba16cd8d8",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.69,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.69,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:04:01Z",
+      "source_detection_latency_seconds": 368.6,
+      "factual_update": "The Answer to the 'John Henry Question'",
+      "source": "RealClearPolitics",
+      "source_tier": 3,
+      "primary_source_link": "https://www.realclearpolitics.com/markets/links/the-answer-to-the-john-henry-question-2026-12-14",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "RealClearPolitics"
+      ],
+      "corroborating_links": [
+        "https://www.realclearpolitics.com/markets/links/the-answer-to-the-john-henry-question-2026-12-14"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.1
+    },
+    {
+      "id": "6eb3afa5c046",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.68,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.68,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:03:59Z",
+      "source_detection_latency_seconds": 370.6,
+      "factual_update": "West Bank Violence?",
+      "source": "RealClearPolitics",
+      "source_tier": 3,
+      "primary_source_link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/west-bank-violence-2026-12-14",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "RealClearPolitics"
+      ],
+      "corroborating_links": [
+        "https://www.realclearpolitics.com/foreign-policy-national-security/links/west-bank-violence-2026-12-14"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.2
+    },
+    {
+      "id": "83d87a96bd9c",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.68,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.68,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:03:59Z",
+      "source_detection_latency_seconds": 370.6,
+      "factual_update": "The Sad Loss of a Generation of Leaders",
+      "source": "RealClearPolitics",
+      "source_tier": 3,
+      "primary_source_link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/the-sad-loss-of-a-generation-of-leaders-2026-12-14",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "RealClearPolitics"
+      ],
+      "corroborating_links": [
+        "https://www.realclearpolitics.com/foreign-policy-national-security/links/the-sad-loss-of-a-generation-of-leaders-2026-12-14"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.2
+    },
+    {
+      "id": "603ac67e5438",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.68,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.68,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:03:58Z",
+      "source_detection_latency_seconds": 371.6,
+      "factual_update": "Iran Has Become a Never-Ending Quagmire Like Iraq",
+      "source": "RealClearPolitics",
+      "source_tier": 3,
+      "primary_source_link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/iran-has-become-a-never-ending-quagmire-like-iraq-2026-12-14",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "RealClearPolitics"
+      ],
+      "corroborating_links": [
+        "https://www.realclearpolitics.com/foreign-policy-national-security/links/iran-has-become-a-never-ending-quagmire-like-iraq-2026-12-14"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.2
     },
     {
       "id": "73a2dff22744",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.78,
+      "urgency_score": 24.54,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.78,
+        "recency": 4.54,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1544,9 +1884,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4b5b6af5867c",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:32:21Z",
-      "source_detection_latency_seconds": 9158.0,
+      "source_detection_latency_seconds": 9468.6,
       "factual_update": "Battles England must win to have any chance of beating SA",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1560,91 +1900,91 @@
         "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 152.6
+      "age_minutes": 157.8
     },
     {
-      "id": "c7b751a7d187",
+      "id": "41e77f4639b3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.27,
+      "urgency_score": 24.01,
       "score_components": {
         "source_trust": 2,
-        "recency": 12.27,
+        "recency": 20.01,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
+        "existing_timeline_interest": 0,
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "2d0dc2ee48ed",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:06:35Z",
-      "source_detection_latency_seconds": 3504.0,
-      "factual_update": "'Morning Edition' hosts on favorite interviews with authors and artists in 2026",
-      "source": "NPR Culture",
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:00:41Z",
+      "source_detection_latency_seconds": 568.6,
+      "factual_update": "How Scammers Manipulate Smart People",
+      "source": "The Epoch Times",
       "source_tier": 3,
-      "primary_source_link": "https://www.npr.org/2026/12/14/nx-s1-6055661/morning-edition-hosts-on-favorite-interviews-with-authors-and-artists-in-2026",
+      "primary_source_link": "https://www.theepochtimes.com/article/how-scammers-manipulate-smart-people-6117460",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "NPR Culture"
+        "The Epoch Times"
       ],
       "corroborating_links": [
-        "https://www.npr.org/2026/12/14/nx-s1-6055661/morning-edition-hosts-on-favorite-interviews-with-authors-and-artists-in-2026"
+        "https://www.theepochtimes.com/article/how-scammers-manipulate-smart-people-6117460"
       ],
       "risk_flags": [],
-      "age_minutes": 58.4
+      "age_minutes": 9.5
     },
     {
-      "id": "7e81bb42a244",
+      "id": "73ced900e108",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.08,
+      "urgency_score": 23.88,
       "score_components": {
         "source_trust": 2,
-        "recency": 12.08,
+        "recency": 19.88,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
+        "existing_timeline_interest": 0,
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "dba64768ae57",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:05:00Z",
-      "source_detection_latency_seconds": 3599.0,
-      "factual_update": "NJ Gov. Mikie Sherrill Says She’ll Be Angry If Only Straight, White Men Are on Dem Prez Debate Stage",
-      "source": "Twitchy",
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T10:00:02Z",
+      "source_detection_latency_seconds": 607.6,
+      "factual_update": "Holiday Rush Brings Big Box Challenge to Remote Arizona Post Office",
+      "source": "The Epoch Times",
       "source_tier": 3,
-      "primary_source_link": "https://twitchy.com/warren-squire/2026/12/14/nu-gov-mikie-sherrill-cnn-dana-bash-furious-if-straight-white-males-run-for-dem-president-n2435352",
+      "primary_source_link": "https://www.theepochtimes.com/us/holiday-rush-brings-big-box-challenge-to-remote-arizona-post-office-6135326",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "Twitchy"
+        "The Epoch Times"
       ],
       "corroborating_links": [
-        "https://twitchy.com/warren-squire/2026/12/14/nu-gov-mikie-sherrill-cnn-dana-bash-furious-if-straight-white-males-run-for-dem-president-n2435352"
+        "https://www.theepochtimes.com/us/holiday-rush-brings-big-box-challenge-to-remote-arizona-post-office-6135326"
       ],
       "risk_flags": [],
-      "age_minutes": 60.0
+      "age_minutes": 10.1
     },
     {
       "id": "fad28909c91f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.93,
+      "urgency_score": 23.74,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.93,
+        "recency": 3.74,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1655,9 +1995,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "820e81331b51",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:12:50Z",
-      "source_detection_latency_seconds": 10329.0,
+      "source_detection_latency_seconds": 10639.6,
       "factual_update": "Bills deny Packers as 49ers book play-off spot - NFL week 14",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1671,17 +2011,17 @@
         "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 172.2
+      "age_minutes": 177.3
     },
     {
-      "id": "f2a18dc45938",
+      "id": "c7b751a7d187",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.92,
+      "urgency_score": 23.65,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.92,
+        "recency": 11.65,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1691,34 +2031,71 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "20404280ec6a",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:03:44Z",
-      "source_detection_latency_seconds": 3675.0,
-      "factual_update": "Georgia mayor Donya Sartor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
-      "source": "New York Post",
+      "matched_storyline_id": "2d0dc2ee48ed",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:06:35Z",
+      "source_detection_latency_seconds": 3814.6,
+      "factual_update": "'Morning Edition' hosts on favorite interviews with authors and artists in 2026",
+      "source": "NPR Culture",
       "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/14/us-news/georgia-mayor-donya-sartor-escorted-from-jonesboro-city-council-meeting/",
+      "primary_source_link": "https://www.npr.org/2026/12/14/nx-s1-6055661/morning-edition-hosts-on-favorite-interviews-with-authors-and-artists-in-2026",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "New York Post"
+        "NPR Culture"
       ],
       "corroborating_links": [
-        "https://nypost.com/2026/12/14/us-news/georgia-mayor-donya-sartor-escorted-from-jonesboro-city-council-meeting/"
+        "https://www.npr.org/2026/12/14/nx-s1-6055661/morning-edition-hosts-on-favorite-interviews-with-authors-and-artists-in-2026"
       ],
       "risk_flags": [],
-      "age_minutes": 61.3
+      "age_minutes": 63.6
+    },
+    {
+      "id": "7e81bb42a244",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.47,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.47,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "dba64768ae57",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:05:00Z",
+      "source_detection_latency_seconds": 3909.6,
+      "factual_update": "NJ Gov. Mikie Sherrill Says She’ll Be Angry If Only Straight, White Men Are on Dem Prez Debate Stage",
+      "source": "Twitchy",
+      "source_tier": 3,
+      "primary_source_link": "https://twitchy.com/warren-squire/2026/12/14/nu-gov-mikie-sherrill-cnn-dana-bash-furious-if-straight-white-males-run-for-dem-president-n2435352",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Twitchy"
+      ],
+      "corroborating_links": [
+        "https://twitchy.com/warren-squire/2026/12/14/nu-gov-mikie-sherrill-cnn-dana-bash-furious-if-straight-white-males-run-for-dem-president-n2435352"
+      ],
+      "risk_flags": [],
+      "age_minutes": 65.2
     },
     {
       "id": "ef7814e2bc8c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.59,
+      "urgency_score": 23.41,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.59,
+        "recency": 3.41,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1729,9 +2106,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "cf00209c1a8a",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:03:40Z",
-      "source_detection_latency_seconds": 10879.0,
+      "source_detection_latency_seconds": 11189.6,
       "factual_update": "Who am I? Plus today's other quizzes",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1745,17 +2122,54 @@
         "https://www.bbc.co.uk/sport/football/articles/c6d91wvevy01o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 181.3
+      "age_minutes": 186.5
+    },
+    {
+      "id": "f2a18dc45938",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.32,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.32,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "20404280ec6a",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:03:44Z",
+      "source_detection_latency_seconds": 3985.6,
+      "factual_update": "Georgia mayor Donya Sartor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/14/us-news/georgia-mayor-donya-sartor-escorted-from-jonesboro-city-council-meeting/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/14/us-news/georgia-mayor-donya-sartor-escorted-from-jonesboro-city-council-meeting/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 66.4
     },
     {
       "id": "4ce27926d166",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.57,
+      "urgency_score": 22.98,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.57,
+        "recency": 10.98,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1766,9 +2180,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4a623fec8dd0",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T09:00:41Z",
-      "source_detection_latency_seconds": 3858.0,
+      "source_detection_latency_seconds": 4168.6,
       "factual_update": "Brickbat: Waiting Room",
       "source": "Reason",
       "source_tier": 3,
@@ -1782,17 +2196,17 @@
         "https://reason.com/2026/12/14/brickbat-waiting-room/"
       ],
       "risk_flags": [],
-      "age_minutes": 64.3
+      "age_minutes": 69.5
     },
     {
       "id": "44e25f635bcc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.25,
+      "urgency_score": 22.68,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.25,
+        "recency": 10.68,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1803,9 +2217,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1446347c5ad0",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:57:55Z",
-      "source_detection_latency_seconds": 4024.0,
+      "source_detection_latency_seconds": 4334.6,
       "factual_update": "REVEALED: The Mail on Sunday’s Anti-Farage ‘Reporter’ is a Tory HQ Staffer and Media Nepo Baby Who Reported DIRECTLY to Kevin Hollinrake and Richard Holden.",
       "source": "National Pulse",
       "source_tier": 3,
@@ -1819,54 +2233,17 @@
         "https://thenationalpulse.com/2026/12/14/mail-on-sunday-sack-kassam-reporter-holden-former-aide/"
       ],
       "risk_flags": [],
-      "age_minutes": 67.1
-    },
-    {
-      "id": "f82a80c03ad3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.71,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.71,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "dfa3fc7fe8ff",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T08:53:00Z",
-      "source_detection_latency_seconds": 4319.0,
-      "factual_update": "Russell Brand’s Wife Refutes Claim She’s His ‘Mouthpiece’ From Prison: ‘That is Not True’",
-      "source": "Rolling Stone",
-      "source_tier": 3,
-      "primary_source_link": "https://www.rollingstone.com/tv-movies/tv-movie-news/russell-brand-wife-mouthpiece-from-prison-claim-denial-1235675508/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Rolling Stone"
-      ],
-      "corroborating_links": [
-        "https://www.rollingstone.com/tv-movies/tv-movie-news/russell-brand-wife-mouthpiece-from-prison-claim-denial-1235675508/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 72.0
+      "age_minutes": 72.2
     },
     {
       "id": "f0d93b32d9c8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.61,
+      "urgency_score": 22.43,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.61,
+        "recency": 3.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -1877,9 +2254,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2de9b315860a",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:04:14Z",
-      "source_detection_latency_seconds": 10845.0,
+      "source_detection_latency_seconds": 11155.6,
       "factual_update": "Florida HOA president stole $170K from residents and lost it in dating app scam: authorities",
       "source": "New York Post",
       "source_tier": 3,
@@ -1893,17 +2270,17 @@
         "https://nypost.com/2026/12/14/us-news/florida-hoa-president-stole-170k-from-residents-and-lost-it-in-dating-app-scam/"
       ],
       "risk_flags": [],
-      "age_minutes": 180.8
+      "age_minutes": 185.9
     },
     {
       "id": "4c7efea20a81",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.36,
+      "urgency_score": 22.24,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.36,
+        "recency": 2.24,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1914,9 +2291,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2055c6f630a1",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T06:21:45Z",
-      "source_detection_latency_seconds": 13394.0,
+      "source_detection_latency_seconds": 13704.6,
       "factual_update": "Andy contracted HIV from infected blood aged seven – now he's got weeks to live",
       "source": "BBC News",
       "source_tier": 2,
@@ -1930,17 +2307,54 @@
         "https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 223.2
+      "age_minutes": 228.4
+    },
+    {
+      "id": "f82a80c03ad3",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.17,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 10.17,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "dfa3fc7fe8ff",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T08:53:00Z",
+      "source_detection_latency_seconds": 4629.6,
+      "factual_update": "Russell Brand’s Wife Refutes Claim She’s His ‘Mouthpiece’ From Prison: ‘That is Not True’",
+      "source": "Rolling Stone",
+      "source_tier": 3,
+      "primary_source_link": "https://www.rollingstone.com/tv-movies/tv-movie-news/russell-brand-wife-mouthpiece-from-prison-claim-denial-1235675508/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Rolling Stone"
+      ],
+      "corroborating_links": [
+        "https://www.rollingstone.com/tv-movies/tv-movie-news/russell-brand-wife-mouthpiece-from-prison-claim-denial-1235675508/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 77.2
     },
     {
       "id": "4ce9d1137ebc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.12,
+      "urgency_score": 22.01,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.12,
+        "recency": 2.01,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1951,9 +2365,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "910282415227",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T06:11:01Z",
-      "source_detection_latency_seconds": 14038.0,
+      "source_detection_latency_seconds": 14348.6,
       "factual_update": "Michael Sheen's theatre company has 'no money' to carry on without extra help",
       "source": "BBC Entertainment & Arts",
       "source_tier": 2,
@@ -1967,54 +2381,17 @@
         "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 234.0
-    },
-    {
-      "id": "5cf5cc11158a",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.08,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.08,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "03b40742959a",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T06:09:15Z",
-      "source_detection_latency_seconds": 14144.0,
-      "factual_update": "Customers pay thousands for garden rooms that were never built",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 235.7
+      "age_minutes": 239.1
     },
     {
       "id": "d4d9fe2aaae2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.0,
+      "urgency_score": 19.6,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.0,
+        "recency": 7.6,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2025,9 +2402,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "86e7242d3d73",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:23:53Z",
-      "source_detection_latency_seconds": 6066.0,
+      "source_detection_latency_seconds": 6376.6,
       "factual_update": "Merriam-Webster reveals its 2026 word of the year",
       "source": "New York Post",
       "source_tier": 3,
@@ -2041,17 +2418,17 @@
         "https://nypost.com/2026/12/14/lifestyle/merriam-webster-2026-word-of-the-year-revealed-as-agency/"
       ],
       "risk_flags": [],
-      "age_minutes": 101.1
+      "age_minutes": 106.3
     },
     {
       "id": "c29568a82530",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.77,
+      "urgency_score": 19.37,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.77,
+        "recency": 7.37,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2062,9 +2439,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d888ab3d7240",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:20:51Z",
-      "source_detection_latency_seconds": 6248.0,
+      "source_detection_latency_seconds": 6558.6,
       "factual_update": "Hollywood stars, superheroes and Godzilla draw crowds to Tokyo Comic Con",
       "source": "Stars and Stripes",
       "source_tier": 3,
@@ -2078,17 +2455,17 @@
         "https://www.stripes.com/theaters/asia_pacific/2026-12-14/tokyo-comic-con-chiba-cage-marvel-23754436.html"
       ],
       "risk_flags": [],
-      "age_minutes": 104.1
+      "age_minutes": 109.3
     },
     {
       "id": "a8ec6278cd07",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.55,
+      "urgency_score": 19.17,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.55,
+        "recency": 7.17,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2099,9 +2476,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4872391970f4",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:18:06Z",
-      "source_detection_latency_seconds": 6413.0,
+      "source_detection_latency_seconds": 6723.6,
       "factual_update": "Jake Reiner Denies That Rob and Michelle Reiner Argued With His Brother at Conan O’Brien’s Party",
       "source": "Rolling Stone",
       "source_tier": 3,
@@ -2115,17 +2492,17 @@
         "https://www.rollingstone.com/tv-movies/tv-movie-news/jake-reiner-rob-michelle-reiner-party-argument-interview-1235675503/"
       ],
       "risk_flags": [],
-      "age_minutes": 106.9
+      "age_minutes": 112.1
     },
     {
       "id": "7a147c201c87",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.01,
+      "urgency_score": 18.66,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.01,
+        "recency": 6.66,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2136,9 +2513,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2098cd9731ce",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:10:41Z",
-      "source_detection_latency_seconds": 6858.0,
+      "source_detection_latency_seconds": 7168.6,
       "factual_update": "MCAS Iwakuni welcomes back aircrews after combat deployment against Iran",
       "source": "Stars and Stripes",
       "source_tier": 3,
@@ -2152,17 +2529,17 @@
         "https://www.stripes.com/branches/navy/2026-12-14/iwakuni-carrier-wing-5-george-washington-23754353.html"
       ],
       "risk_flags": [],
-      "age_minutes": 114.3
+      "age_minutes": 119.5
     },
     {
       "id": "de71d1ac7dc2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.82,
+      "urgency_score": 18.48,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.82,
+        "recency": 6.48,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2173,9 +2550,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c18e3fe1abad",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:07:56Z",
-      "source_detection_latency_seconds": 7023.0,
+      "source_detection_latency_seconds": 7333.6,
       "factual_update": "North Korea, Russia threaten Japan with countermoves over missile deployment",
       "source": "Stars and Stripes",
       "source_tier": 3,
@@ -2189,17 +2566,17 @@
         "https://www.stripes.com/theaters/asia_pacific/2026-12-14/japan-type-25-missile-russia-north-korea-23754363.html"
       ],
       "risk_flags": [],
-      "age_minutes": 117.1
+      "age_minutes": 122.2
     },
     {
       "id": "8e0f930cd5b3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.43,
+      "urgency_score": 18.1,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.43,
+        "recency": 6.1,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2210,9 +2587,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "af38bf058257",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:01:54Z",
-      "source_detection_latency_seconds": 7385.0,
+      "source_detection_latency_seconds": 7695.6,
       "factual_update": "Guess The Singer This Cute Kid Turned Into!",
       "source": "TMZ",
       "source_tier": 3,
@@ -2226,17 +2603,54 @@
         "https://www.tmz.com/2026/12/14/charlie-puth-cute-childhood-photo-guessing-game/"
       ],
       "risk_flags": [],
-      "age_minutes": 123.1
+      "age_minutes": 128.3
+    },
+    {
+      "id": "22cf6a9ab606",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 18.01,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 6.01,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T08:00:26Z",
+      "source_detection_latency_seconds": 7783.6,
+      "factual_update": "The English coaches set to battle the Lionesses in Brazil",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 129.7
     },
     {
       "id": "9e4c01bf09f2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.3,
+      "urgency_score": 17.99,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.3,
+        "recency": 5.99,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2247,9 +2661,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9bd69ab99b86",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:00:00Z",
-      "source_detection_latency_seconds": 7499.0,
+      "source_detection_latency_seconds": 7809.6,
       "factual_update": "Open Thread",
       "source": "Reason",
       "source_tier": 3,
@@ -2263,17 +2677,17 @@
         "https://reason.com/volokh/2026/12/14/open-thread-418/"
       ],
       "risk_flags": [],
-      "age_minutes": 125.0
+      "age_minutes": 130.2
     },
     {
       "id": "0ef7da60e1c2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.3,
+      "urgency_score": 17.99,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.3,
+        "recency": 5.99,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2284,9 +2698,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "360c25d00137",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:00:00Z",
-      "source_detection_latency_seconds": 7499.0,
+      "source_detection_latency_seconds": 7809.6,
       "factual_update": "Boots On The Ground In Gaza? | Interview: Ken Pollack",
       "source": "The Dispatch",
       "source_tier": 3,
@@ -2300,17 +2714,17 @@
         "https://thedispatch.com/podcast/remnant/boots-on-the-ground-in-gaza-interview-ken-pollack/"
       ],
       "risk_flags": [],
-      "age_minutes": 125.0
+      "age_minutes": 130.2
     },
     {
       "id": "3a0f576e7ac1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.3,
+      "urgency_score": 17.99,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.3,
+        "recency": 5.99,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2321,9 +2735,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ea107c48c80e",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T08:00:00Z",
-      "source_detection_latency_seconds": 7499.0,
+      "source_detection_latency_seconds": 7809.6,
       "factual_update": "The Biggest Pop Culture Moments of 2026 We’ll Never Get Over",
       "source": "E! News",
       "source_tier": 3,
@@ -2337,17 +2751,17 @@
         "https://www.eonline.com/news/1438777/every-pop-culture-moment-of-2026?cmpid=rss-syndicate-genericrss-us-top_stories"
       ],
       "risk_flags": [],
-      "age_minutes": 125.0
+      "age_minutes": 130.2
     },
     {
       "id": "77632af26a07",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.88,
+      "urgency_score": 17.58,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.88,
+        "recency": 5.58,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2358,9 +2772,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7ec1d80038cc",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:53:02Z",
-      "source_detection_latency_seconds": 7917.0,
+      "source_detection_latency_seconds": 8227.6,
       "factual_update": "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown",
       "source": "Variety",
       "source_tier": 3,
@@ -2374,17 +2788,17 @@
         "https://variety.com/2026/film/box-office/korea-box-office-mystery-thriller-white-blast-crayon-shin-chan-1236973672/"
       ],
       "risk_flags": [],
-      "age_minutes": 132.0
+      "age_minutes": 137.1
     },
     {
       "id": "07f4256d04c6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.7,
+      "urgency_score": 17.42,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.7,
+        "recency": 5.42,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2395,9 +2809,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "928f59883bb2",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:50:00Z",
-      "source_detection_latency_seconds": 8099.0,
+      "source_detection_latency_seconds": 8409.6,
       "factual_update": "Decade Disavowal: Chris Cuomo Says He Should’ve Challenged Those Pushing Russian Collusion Hoax",
       "source": "Twitchy",
       "source_tier": 3,
@@ -2411,17 +2825,17 @@
         "https://twitchy.com/warren-squire/2026/12/14/chris-cuomo-russiagate-n2435365"
       ],
       "risk_flags": [],
-      "age_minutes": 135.0
+      "age_minutes": 140.2
     },
     {
       "id": "d519abcf5eb8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.26,
+      "urgency_score": 16.04,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.26,
+        "recency": 4.04,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2432,9 +2846,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "cb500608c8c1",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:20:44Z",
-      "source_detection_latency_seconds": 9855.0,
+      "source_detection_latency_seconds": 10165.6,
       "factual_update": "BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham",
       "source": "Deadline",
       "source_tier": 3,
@@ -2448,17 +2862,17 @@
         "https://deadline.com/2026/12/bbc-wont-be-funded-by-netflix-tax-andy-burnham-1237249334/"
       ],
       "risk_flags": [],
-      "age_minutes": 164.3
+      "age_minutes": 169.4
     },
     {
       "id": "77e90a02c0de",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.02,
+      "urgency_score": 15.82,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.02,
+        "recency": 3.82,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2469,9 +2883,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9b319bc6a9aa",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:15:00Z",
-      "source_detection_latency_seconds": 10199.0,
+      "source_detection_latency_seconds": 10509.6,
       "factual_update": "NBA’s Portland Trail Blazers Partner With Group Focused on LGBTQ+ Children and Young Adults (WATCH)",
       "source": "Twitchy",
       "source_tier": 3,
@@ -2485,17 +2899,17 @@
         "https://twitchy.com/warren-squire/2026/12/14/portland-trailblazers-lgbtq-video-n2435364"
       ],
       "risk_flags": [],
-      "age_minutes": 170.0
+      "age_minutes": 175.2
     },
     {
       "id": "0ca6bd139cc0",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.67,
+      "urgency_score": 15.49,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.67,
+        "recency": 3.49,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2506,9 +2920,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fd6e798bd38c",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:06:00Z",
-      "source_detection_latency_seconds": 10739.0,
+      "source_detection_latency_seconds": 11049.6,
       "factual_update": "The Morning Briefing: New York, Los Angeles, and the DEI Socialist Race to Ruin",
       "source": "PJ Media",
       "source_tier": 3,
@@ -2522,54 +2936,17 @@
         "https://pjmedia.com/stephen-kruiser/2026/12/14/the-morning-briefing-new-york-los-angeles-and-the-dei-socialist-race-to-ruin-n4960345"
       ],
       "risk_flags": [],
-      "age_minutes": 179.0
-    },
-    {
-      "id": "36ce4304b426",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.51,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 15.51,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": -12
-      },
-      "matched_storyline_id": "f2b1cfd38c36",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
-      "source_published_at": "2026-12-14T09:30:00Z",
-      "source_detection_latency_seconds": 2099.0,
-      "factual_update": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
-      "source": "STAT",
-      "source_tier": 3,
-      "primary_source_link": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "STAT"
-      ],
-      "corroborating_links": [
-        "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 35.0
+      "age_minutes": 184.2
     },
     {
       "id": "46fef227ba6f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.48,
+      "urgency_score": 15.3,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.48,
+        "recency": 3.3,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2580,9 +2957,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "749453b20cc3",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:00:35Z",
-      "source_detection_latency_seconds": 11064.0,
+      "source_detection_latency_seconds": 11374.6,
       "factual_update": "Before Pushing New Taxes, Big Insurance Should Pay Its Own Tab",
       "source": "American Greatness",
       "source_tier": 3,
@@ -2596,17 +2973,17 @@
         "https://amgreatness.com/2026/12/14/before-pushing-new-taxes-big-insurance-should-pay-its-own-tab/"
       ],
       "risk_flags": [],
-      "age_minutes": 184.4
+      "age_minutes": 189.6
     },
     {
       "id": "ad134a7a4856",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.46,
+      "urgency_score": 15.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.46,
+        "recency": 3.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2617,9 +2994,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8ad727c3eda7",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:00:08Z",
-      "source_detection_latency_seconds": 11091.0,
+      "source_detection_latency_seconds": 11401.6,
       "factual_update": "Bye Bye, Mr. American Pie",
       "source": "American Greatness",
       "source_tier": 3,
@@ -2633,17 +3010,17 @@
         "https://amgreatness.com/2026/12/14/bye-bye-mr-american-pie/"
       ],
       "risk_flags": [],
-      "age_minutes": 184.9
+      "age_minutes": 190.0
     },
     {
       "id": "82481f9a1159",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.46,
+      "urgency_score": 15.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.46,
+        "recency": 3.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2654,9 +3031,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ffad77c0caf2",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T07:00:08Z",
-      "source_detection_latency_seconds": 11091.0,
+      "source_detection_latency_seconds": 11401.6,
       "factual_update": "Judges Should Call the Game, Not Play to the Crowd",
       "source": "American Greatness",
       "source_tier": 3,
@@ -2670,17 +3047,17 @@
         "https://amgreatness.com/2026/12/14/judges-should-call-the-game-not-play-to-the-crowd/"
       ],
       "risk_flags": [],
-      "age_minutes": 184.9
+      "age_minutes": 190.0
     },
     {
       "id": "1e4c5407804a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.43,
+      "urgency_score": 15.25,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.43,
+        "recency": 3.25,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2691,9 +3068,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6f6fa41f2f85",
-      "detected_at": "2026-12-14T10:04:59.040660Z",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
       "source_published_at": "2026-12-14T06:59:03Z",
-      "source_detection_latency_seconds": 11156.0,
+      "source_detection_latency_seconds": 11466.6,
       "factual_update": "China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation",
       "source": "Variety",
       "source_tier": 3,
@@ -2707,20 +3084,94 @@
         "https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659/"
       ],
       "risk_flags": [],
-      "age_minutes": 185.9
+      "age_minutes": 191.1
+    },
+    {
+      "id": "36ce4304b426",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.72,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 14.72,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": -12
+      },
+      "matched_storyline_id": "f2b1cfd38c36",
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T09:30:00Z",
+      "source_detection_latency_seconds": 2409.6,
+      "factual_update": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+      "source": "STAT",
+      "source_tier": 3,
+      "primary_source_link": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "STAT"
+      ],
+      "corroborating_links": [
+        "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 40.2
+    },
+    {
+      "id": "4cbf0e26f497",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.72,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 2.72,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-14T10:10:09.578551Z",
+      "source_published_at": "2026-12-14T06:41:16Z",
+      "source_detection_latency_seconds": 12533.6,
+      "factual_update": "'Brain team & the professor' - how Hull City are defying the odds",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 208.9
     }
   ],
   "publication_outcomes": [
+    {
+      "candidate_id": "5f4723e78b5c",
+      "status": "published",
+      "storyline_id": "75796a0b6136"
+    },
     {
       "candidate_id": "17ebb134d264",
       "status": "editorially_suppressed",
       "storyline_id": "be4277647f2b",
       "reason": "insufficient_material_developments,insufficient_independent_sources,insufficient_coverage"
-    },
-    {
-      "candidate_id": "8e3f6a25c762",
-      "status": "published",
-      "storyline_id": "4960e389843d"
     }
   ]
 }

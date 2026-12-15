@@ -15,7 +15,7 @@ if ns!=s:s=ns;changed=True
 for pattern in [r'\n?<link rel="preconnect" href="https://fonts\.googleapis\.com">',r'\n?<link rel="preconnect" href="https://fonts\.gstatic\.com" crossorigin>',r'\n?<link href="https://fonts\.googleapis\.com/css2\?[^\"]+" rel="stylesheet">',r'\n?<style>.*?</style>',r'\n?<div class="utility-bar">.*?</div>',r'\n?<div class="ticker-bar".*?</div></div></div>']:
  ns=re.sub(pattern,'',s,count=1,flags=re.S)
  if ns!=s:s=ns;changed=True
-css='<link rel="stylesheet" href="assets/homepage-v2.css?v=43">';state_js='<script src="assets/timeline-state.js?v=4" defer></script>';js='<script src="assets/homepage-v2.js?v=50" defer></script>'
+css='<link rel="stylesheet" href="assets/homepage-v2.css?v=43">';state_js='<script src="assets/timeline-state.js?v=4" defer></script>';js='<script src="assets/homepage-v2.js?v=51" defer></script>'
 ns=re.sub(r'<link rel="stylesheet" href="assets/homepage-v2\.css(?:\?v=\d+)?">',css,s)
 if ns!=s:s=ns;changed=True
 ns=re.sub(r'<script src="assets/homepage-v2\.js(?:\?v=\d+)?" defer></script>',js,s)
@@ -30,8 +30,17 @@ if js not in s:s=s.replace('</body>',js+'\n</body>',1);changed=True
 if state_js not in s:
  ns=re.sub(r'\n?'+re.escape(js),'\n'+state_js+'\n'+js,s,count=1)
  if ns!=s:s=ns;changed=True
+try:
+ editorial=json.loads((root/'data/timeline_editorial.json').read_text())
+ homepage_exclusions={sid for sid in editorial.get('homepage_exclusions',{}) if re.fullmatch(r'[a-f0-9]{12}',sid)}
+except (OSError,ValueError,TypeError,AttributeError):
+ homepage_exclusions=set()
 rss='<link rel="alternate" type="application/rss+xml" title="Rally Point News — Live Timelines" href="/feed.xml">'
 if rss not in s:s=s.replace('</head>',rss+'\n</head>',1);changed=True
+homepage_config='<script type="application/json" id="homepage-exclusions">'+json.dumps(sorted(homepage_exclusions),separators=(',',':'))+'</script>'
+ns=re.sub(r'<script type="application/json" id="homepage-exclusions">[^<]*</script>\n?','',s)
+if '</head>' in ns:ns=ns.replace('</head>',homepage_config+'\n</head>',1)
+if ns!=s:s=ns;changed=True
 if '<a class="skip-link" href="#main-content">Skip to main content</a>' not in s:s=s.replace('<body>','<body>\n<a class="skip-link" href="#main-content">Skip to main content</a>',1);changed=True
 if '<main>' in s:s=s.replace('<main>','<main id="main-content">',1);changed=True
 footer='<footer><div class="foot-mast">Rally Point News</div><div>Headlines link directly to the original publishers. All reporting © its respective sources.</div><div class="foot-line"><a href="/recent/">Recent Headlines</a> · <a href="/sources/">News Sources</a> · <a href="/about/">About &amp; Editorial Standards</a> · <a href="/privacy/">Privacy</a></div><div class="foot-line">Tips &amp; corrections: <a href="mailto:tmarsee530@me.com">tmarsee530@me.com</a></div></footer>'
@@ -137,7 +146,7 @@ try:
  rows=[];lead_story=None
  for story in stories:
   if len(rows)>=10:break
-  if str(story.get('id')) not in published_ids:continue
+  if str(story.get('id')) not in published_ids or str(story.get('id')) in homepage_exclusions:continue
   authoritative=state_index.get(str(story.get('id')),{})
   labeled=material_developments(story)
   if not labeled:continue
@@ -163,10 +172,12 @@ try:
   summary=str(authoritative.get('currentStatus') or '').strip()
   summary_html=('<p class="lead-summary">'+e(summary)+'</p>') if summary and summary.rstrip('.').lower()!=primary_title.rstrip('.').lower() else ''
   lead_content='<div class="lead-package">'+featured_photo(story.get('id'))+'<div class="lead-copy"><div class="lead-topic">TOP DEVELOPING STORY</div><h1><a href="/stories/'+sid+'/">'+label+'</a></h1>'+summary_html+'<div class="source-tag">'+str(len(authoritative.get('developments') or []))+' distinct developments</div><a class="timeline-link" href="/stories/'+sid+'/">Follow the timeline →</a></div></div>'
-  lead_markup='<section class="lead" id="lead-wrap"><div class="lead-inner"><div id="lead" aria-live="polite">'+lead_content+'</div></div></section>'
-  prior_lead=re.search(r'<section class="lead" id="lead-wrap">.*?</section>',s,re.S)
-  if prior_lead and prior_lead.group()!=lead_markup:
-   s=s[:prior_lead.start()]+lead_markup+s[prior_lead.end():];changed=True
+ else:
+  lead_content='<h1><a href="/stories/">Browse live timelines</a></h1>'
+ lead_markup='<section class="lead" id="lead-wrap"><div class="lead-inner"><div id="lead" aria-live="polite">'+lead_content+'</div></div></section>'
+ prior_lead=re.search(r'<section class="lead" id="lead-wrap">.*?</section>',s,re.S)
+ if prior_lead and prior_lead.group()!=lead_markup:
+  s=s[:prior_lead.start()]+lead_markup+s[prior_lead.end():];changed=True
  block='<!-- RALLY_POINT_SERVER_WIRE_START --><div id="server-wire" aria-label="Current headlines">'+''.join(rows[1:] if lead_story else rows)+'</div><!-- RALLY_POINT_SERVER_WIRE_END -->'
  # The fallback belongs *after* the lead, so the first prominent crawlable
  # headline is the lead event, not a dense list of secondary news.

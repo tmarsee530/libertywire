@@ -51,6 +51,24 @@ class ServerRenderedLeadTests(unittest.TestCase):
             subprocess.run(command, cwd=root, check=True, capture_output=True)
             self.assertEqual(first, (root / "index.html").read_text(encoding="utf-8"))
 
+            # With a hold, the former lead must disappear from the server lead
+            # and fallback, while a clean candidate remains eligible.
+            config = root / "data" / "timeline_editorial.json"
+            config.write_text(json.dumps({"homepage_exclusions": {"bbb123abc123": "reviewed"}}))
+            subprocess.run(command, cwd=root, check=True, capture_output=True)
+            held = (root / "index.html").read_text(encoding="utf-8")
+            self.assertNotIn("/stories/bbb123abc123/", held)
+            self.assertIn('<h1><a href="/stories/ccc123abc123/">Court confirms city election recount</a></h1>', held)
+            self.assertIn('id="homepage-exclusions">["bbb123abc123"]</script>', held)
+            subprocess.run(command, cwd=root, check=True, capture_output=True)
+            self.assertEqual(held, (root / "index.html").read_text(encoding="utf-8"))
+
+            config.write_text(json.dumps({"homepage_exclusions": {"bbb123abc123": "reviewed", "ccc123abc123": "reviewed"}}))
+            subprocess.run(command, cwd=root, check=True, capture_output=True)
+            no_candidates = (root / "index.html").read_text(encoding="utf-8")
+            self.assertIn('Browse live timelines', no_candidates)
+            self.assertNotIn("/stories/ccc123abc123/", no_candidates)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:17:58.237139Z",
+  "generated_at": "2026-12-15T10:23:28.810552Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,20 +7,20 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 100,
+    "reports_evaluated": 101,
     "candidate_events": 87,
-    "fast_path_events": 2,
-    "held_for_normal_path": 85,
-    "duplicate_reports_suppressed": 13,
-    "duplicate_event_rate_pct": 13.0,
-    "median_source_detection_latency_seconds": 580.2,
+    "fast_path_events": 3,
+    "held_for_normal_path": 84,
+    "duplicate_reports_suppressed": 14,
+    "duplicate_event_rate_pct": 13.86,
+    "median_source_detection_latency_seconds": 428.8,
     "high_urgency_capture_pct": 100.0,
-    "published_fast_path_events": 1,
-    "detection_to_publication_latency_seconds": 43.7,
+    "published_fast_path_events": 2,
+    "detection_to_publication_latency_seconds": 50.4,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 1,
+      "published": 2,
       "editorially_suppressed": 1,
       "deferred": 0,
       "missed": 0
@@ -29,15 +29,15 @@
   },
   "candidates": [
     {
-      "id": "11252af19ac6",
+      "id": "5fe55caced47",
       "path": "breaking",
       "eligible": true,
       "reason": "independently_corroborated",
-      "urgency_score": 88.48,
+      "urgency_score": 92.49,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.48,
-        "magnitude": 19,
+        "recency": 17.49,
+        "magnitude": 24,
         "public_safety": 0,
         "institutional_prominence": 3,
         "velocity": 12,
@@ -46,10 +46,10 @@
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "377dc7fbc589",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "matched_storyline_id": "af9ced55ef55",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:00:33Z",
-      "source_detection_latency_seconds": 1045.2,
+      "source_detection_latency_seconds": 1375.8,
       "factual_update": "When Trump and Xi dine, accountability and alliances will be on the menu",
       "source": "Fox News",
       "source_tier": 2,
@@ -63,36 +63,79 @@
         "Defense News",
         "Fox News",
         "Rolling Stone",
-        "The New York Sun",
+        "Washington Examiner",
         "Washington Free Beacon"
       ],
       "corroborating_links": [
         "https://amgreatness.com/2026/12/15/democrats-map-out-first-strike-against-trumps-tariffs-starting-with-canada/",
         "https://freebeacon.com/trump-administration/openai-has-courted-the-trump-administration-its-grants-tell-a-different-story-2/",
-        "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
         "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
         "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
         "https://www.foxnews.com/opinion/trump-xi-dine-accountability-alliances-menu",
         "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal",
-        "https://www.nysun.com/article/putin-springs-ukraine-surprise-on-g20-as-trump-breaks-with-furious-european-allies",
         "https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-donald-trump-marital-tension-melania-1235676183/",
+        "https://www.washingtonexaminer.com/news/world/4833290/eisenkot-trump-support-alliance-survives-netanyahu/",
         "https://www1.cbn.com/cbnnews/israel/2026/december/trump-opens-g20-summit-with-iran-as-top-concern-netanyahu-blasts-eisenkots-oct-7th-commission"
       ],
       "risk_flags": [],
-      "age_minutes": 17.4,
+      "age_minutes": 22.9,
+      "published_storyline_id": "6e68307f9e39",
+      "published_at": "2026-12-15T10:24:19.198383Z",
+      "detection_to_publication_latency_seconds": 50.4
+    },
+    {
+      "id": "ae11a5aa4d24",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 70.48,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.48,
+        "magnitude": 12,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 8,
+        "independent_confirmations": 6,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "377dc7fbc589",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T10:16:20Z",
+      "source_detection_latency_seconds": 428.8,
+      "factual_update": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "source": "NPR News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+      "independent_source_count": 3,
+      "trusted_independent_source_count": 2,
+      "corroborating_sources": [
+        "BBC News",
+        "NPR News",
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+        "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+        "https://www.nysun.com/article/putin-springs-ukraine-surprise-on-g20-as-trump-breaks-with-furious-european-allies"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.1,
       "published_storyline_id": "377dc7fbc589",
-      "published_at": "2026-12-15T10:18:41.979980Z",
-      "detection_to_publication_latency_seconds": 43.7
+      "published_at": "2026-12-15T10:24:19.198383Z",
+      "detection_to_publication_latency_seconds": 50.4
     },
     {
       "id": "17ebb134d264",
       "path": "breaking",
       "eligible": true,
       "reason": "trusted_primary_source",
-      "urgency_score": 69.58,
+      "urgency_score": 69.27,
       "score_components": {
         "source_trust": 15,
-        "recency": 21.58,
+        "recency": 21.27,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -103,9 +146,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T10:16:03Z",
-      "source_detection_latency_seconds": 115.2,
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T10:20:06Z",
+      "source_detection_latency_seconds": 202.8,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -119,17 +162,17 @@
         "https://www.nhc.noaa.gov/"
       ],
       "risk_flags": [],
-      "age_minutes": 1.9
+      "age_minutes": 3.4
     },
     {
       "id": "3d2219950a09",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 57.78,
+      "urgency_score": 56.72,
       "score_components": {
         "source_trust": 10,
-        "recency": 19.78,
+        "recency": 18.72,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 6,
@@ -140,9 +183,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f5f5d58a3bdb",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:07:21Z",
-      "source_detection_latency_seconds": 637.2,
+      "source_detection_latency_seconds": 967.8,
       "factual_update": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
       "source": "BBC News",
       "source_tier": 2,
@@ -160,17 +203,17 @@
         "https://www.theepochtimes.com/article/millions-to-lose-food-stamps-what-to-know-6130633"
       ],
       "risk_flags": [],
-      "age_minutes": 10.6
+      "age_minutes": 16.1
     },
     {
       "id": "cd76f095b7e1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 55.64,
+      "urgency_score": 54.54,
       "score_components": {
         "source_trust": 10,
-        "recency": 20.64,
+        "recency": 19.54,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -181,9 +224,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2fe5533dbce5",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:11:36Z",
-      "source_detection_latency_seconds": 382.2,
+      "source_detection_latency_seconds": 712.8,
       "factual_update": "Iran live updates: Tankers attacked in Strait of Hormuz, UKMTO says",
       "source": "ABC News",
       "source_tier": 2,
@@ -197,17 +240,17 @@
         "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
       ],
       "risk_flags": [],
-      "age_minutes": 6.4
+      "age_minutes": 11.9
     },
     {
       "id": "67ad93da03ee",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 52.91,
+      "urgency_score": 52.38,
       "score_components": {
         "source_trust": 10,
-        "recency": 9.91,
+        "recency": 9.38,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -218,9 +261,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b57251c9e234",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T08:58:13Z",
-      "source_detection_latency_seconds": 4785.2,
+      "source_detection_latency_seconds": 5115.8,
       "factual_update": "People displaced by deadly earthquake in northwest China face freezing temperatures",
       "source": "ABC News",
       "source_tier": 2,
@@ -234,17 +277,17 @@
         "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780"
       ],
       "risk_flags": [],
-      "age_minutes": 79.8
+      "age_minutes": 85.3
     },
     {
       "id": "95afc2c3fea8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 45.52,
+      "urgency_score": 44.53,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.52,
+        "recency": 17.53,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -255,9 +298,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f01b9c1e4b37",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:00:45Z",
-      "source_detection_latency_seconds": 1033.2,
+      "source_detection_latency_seconds": 1363.8,
       "factual_update": "JD Vance is flirting with Big Government policies and risking his GOP future",
       "source": "Fox News",
       "source_tier": 2,
@@ -271,17 +314,17 @@
         "https://www.foxnews.com/opinion/jd-vance-flirting-big-government-policies-risking-gop-future"
       ],
       "risk_flags": [],
-      "age_minutes": 17.2
+      "age_minutes": 22.7
     },
     {
       "id": "693841bd1a05",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 41.09,
+      "urgency_score": 40.55,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.09,
+        "recency": 9.55,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -292,9 +335,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "91888d2389e3",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T08:38:01Z",
-      "source_detection_latency_seconds": 5997.2,
+      "source_detection_latency_seconds": 6327.8,
       "factual_update": "Judge dismisses classified leak case against ex-FBI director James Comey",
       "source": "NPR News",
       "source_tier": 2,
@@ -310,17 +353,17 @@
         "https://www.nysun.com/article/federal-judge-tosses-classified-leak-case-against-james-comey"
       ],
       "risk_flags": [],
-      "age_minutes": 78.0
+      "age_minutes": 83.5
     },
     {
       "id": "a76cf46fcb90",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.76,
+      "urgency_score": 40.02,
       "score_components": {
         "source_trust": 10,
-        "recency": 13.76,
+        "recency": 13.02,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -331,9 +374,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1ffe5c12214b",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:31:02Z",
-      "source_detection_latency_seconds": 2816.2,
+      "source_detection_latency_seconds": 3146.8,
       "factual_update": "UK 2030 electric vehicle sales target to be cut by government",
       "source": "BBC News",
       "source_tier": 2,
@@ -347,17 +390,17 @@
         "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 46.9
+      "age_minutes": 52.4
     },
     {
       "id": "8a2e49303623",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.38,
+      "urgency_score": 39.4,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.38,
+        "recency": 17.4,
         "magnitude": 6,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -368,9 +411,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "bc19cc613243",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:00:00Z",
-      "source_detection_latency_seconds": 1078.2,
+      "source_detection_latency_seconds": 1408.8,
       "factual_update": "Deferred or rejected? What students should do when early college decisions don’t go as planned",
       "source": "New York Post",
       "source_tier": 3,
@@ -384,17 +427,54 @@
         "https://nypost.com/lifestyle/what-to-do-if-you-get-deferred-or-waitlisted/"
       ],
       "risk_flags": [],
-      "age_minutes": 18.0
+      "age_minutes": 23.5
+    },
+    {
+      "id": "d2fda96262f1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 39.39,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 19.39,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "52fd40ce00b1",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T10:10:52Z",
+      "source_detection_latency_seconds": 756.8,
+      "factual_update": "Christa Pike's attorneys fight for mental healthcare access after botched execution",
+      "source": "ABC News",
+      "source_tier": 2,
+      "primary_source_link": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "ABC News"
+      ],
+      "corroborating_links": [
+        "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690"
+      ],
+      "risk_flags": [],
+      "age_minutes": 12.6
     },
     {
       "id": "4abba1298398",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.82,
+      "urgency_score": 37.81,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.82,
+        "recency": 17.81,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -405,9 +485,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "15a087d1f69a",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:02:22Z",
-      "source_detection_latency_seconds": 936.2,
+      "source_detection_latency_seconds": 1266.8,
       "factual_update": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
       "source": "BBC News",
       "source_tier": 2,
@@ -421,17 +501,17 @@
         "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 15.6
+      "age_minutes": 21.1
     },
     {
       "id": "a10aed2a3e1e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.38,
+      "urgency_score": 37.4,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.38,
+        "recency": 17.4,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -442,9 +522,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "476cb3b84c1b",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:00:00Z",
-      "source_detection_latency_seconds": 1078.2,
+      "source_detection_latency_seconds": 1408.8,
       "factual_update": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
       "source": "NPR News",
       "source_tier": 2,
@@ -458,17 +538,17 @@
         "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana"
       ],
       "risk_flags": [],
-      "age_minutes": 18.0
+      "age_minutes": 23.5
     },
     {
       "id": "92bbff822e36",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.38,
+      "urgency_score": 37.4,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.38,
+        "recency": 17.4,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -479,9 +559,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9712a4698778",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:00:00Z",
-      "source_detection_latency_seconds": 1078.2,
+      "source_detection_latency_seconds": 1408.8,
       "factual_update": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
       "source": "NPR News",
       "source_tier": 2,
@@ -495,17 +575,54 @@
         "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion"
       ],
       "risk_flags": [],
-      "age_minutes": 18.0
+      "age_minutes": 23.5
+    },
+    {
+      "id": "0b3b67f45cc4",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 35.84,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 15.84,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "646212e95081",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T09:50:37Z",
+      "source_detection_latency_seconds": 1971.8,
+      "factual_update": "The $1.5 trillion plan to supercharge America and usher in a new golden age",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/opinion/1-5-trillion-plan-supercharge-america-usher-new-golden-age",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/opinion/1-5-trillion-plan-supercharge-america-usher-new-golden-age"
+      ],
+      "risk_flags": [],
+      "age_minutes": 32.9
     },
     {
       "id": "d6e52c3c6cc3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.81,
+      "urgency_score": 35.69,
       "score_components": {
         "source_trust": 2,
-        "recency": 20.81,
+        "recency": 19.69,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -516,9 +633,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2e59096c0979",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:12:24Z",
-      "source_detection_latency_seconds": 334.2,
+      "source_detection_latency_seconds": 664.8,
       "factual_update": "‘Line of Duty’ to End With Season 7",
       "source": "Variety",
       "source_tier": 3,
@@ -534,54 +651,17 @@
         "https://variety.com/2026/tv/global/line-of-duty-end-season-7-1236974992/"
       ],
       "risk_flags": [],
-      "age_minutes": 5.6
-    },
-    {
-      "id": "0b3b67f45cc4",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 36.74,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 16.74,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "646212e95081",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T09:50:37Z",
-      "source_detection_latency_seconds": 1641.2,
-      "factual_update": "The $1.5 trillion plan to supercharge America and usher in a new golden age",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/opinion/1-5-trillion-plan-supercharge-america-usher-new-golden-age",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.foxnews.com/opinion/1-5-trillion-plan-supercharge-america-usher-new-golden-age"
-      ],
-      "risk_flags": [],
-      "age_minutes": 27.4
+      "age_minutes": 11.1
     },
     {
       "id": "cd0688c43c25",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.07,
+      "urgency_score": 35.64,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.07,
+        "recency": 7.64,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -592,9 +672,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9dd8d14dbfdd",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T08:37:40Z",
-      "source_detection_latency_seconds": 6018.2,
+      "source_detection_latency_seconds": 6348.8,
       "factual_update": "North Korea to adopt ‘decisive’ steps toward bolstering its nuclear forces at upcoming meeting",
       "source": "New York Post",
       "source_tier": 3,
@@ -608,17 +688,17 @@
         "https://nypost.com/2026/12/15/world-news/north-korea-to-adopt-decisive-steps-toward-bolstering-its-nuclear-forces-at-upcoming-meeting/"
       ],
       "risk_flags": [],
-      "age_minutes": 100.3
+      "age_minutes": 105.8
     },
     {
       "id": "2c3b667ae371",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 35.59,
+      "urgency_score": 34.75,
       "score_components": {
         "source_trust": 10,
-        "recency": 15.59,
+        "recency": 14.75,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -629,9 +709,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4ba0394655d5",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:43:30Z",
-      "source_detection_latency_seconds": 2068.2,
+      "source_detection_latency_seconds": 2398.8,
       "factual_update": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
       "source": "Defense News",
       "source_tier": 2,
@@ -645,17 +725,17 @@
         "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/"
       ],
       "risk_flags": [],
-      "age_minutes": 34.5
+      "age_minutes": 40.0
     },
     {
       "id": "0e43ae82e891",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 35.52,
+      "urgency_score": 34.69,
       "score_components": {
         "source_trust": 10,
-        "recency": 15.52,
+        "recency": 14.69,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -665,10 +745,10 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "5054f3c03355",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "matched_storyline_id": "c7be98efa6de",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:43:04Z",
-      "source_detection_latency_seconds": 2094.2,
+      "source_detection_latency_seconds": 2424.8,
       "factual_update": "Bradford expect 'world class' Man City opposition",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -682,17 +762,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 34.9
+      "age_minutes": 40.4
     },
     {
       "id": "a653dd222c06",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 34.43,
+      "urgency_score": 34.09,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.43,
+        "recency": 6.09,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -703,9 +783,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c4a7e9c113e6",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T08:14:59Z",
-      "source_detection_latency_seconds": 7379.2,
+      "source_detection_latency_seconds": 7709.8,
       "factual_update": "Marvel Pays Tribute to Patrick Stewart Ahead Of ‘Avengers: Doomsday’ Premiere",
       "source": "Rolling Stone",
       "source_tier": 3,
@@ -719,17 +799,17 @@
         "https://www.rollingstone.com/tv-movies/tv-movie-news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1235676180/"
       ],
       "risk_flags": [],
-      "age_minutes": 123.0
+      "age_minutes": 128.5
     },
     {
       "id": "217af893016e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 34.39,
+      "urgency_score": 33.62,
       "score_components": {
         "source_trust": 10,
-        "recency": 14.39,
+        "recency": 13.62,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -740,9 +820,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "04386ae9c98f",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:35:31Z",
-      "source_detection_latency_seconds": 2547.2,
+      "source_detection_latency_seconds": 2877.8,
       "factual_update": "Players claim £182m in lost earnings from LIV Golf",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -756,17 +836,17 @@
         "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 42.5
+      "age_minutes": 48.0
     },
     {
       "id": "0c2cdd29d67b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 33.19,
+      "urgency_score": 32.48,
       "score_components": {
         "source_trust": 10,
-        "recency": 13.19,
+        "recency": 12.48,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -777,9 +857,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "dde53d9fa9d7",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:26:48Z",
-      "source_detection_latency_seconds": 3070.2,
+      "source_detection_latency_seconds": 3400.8,
       "factual_update": "Police resign after investigation into pepper spray, stun gun used in traffic stop",
       "source": "ABC News",
       "source_tier": 2,
@@ -793,17 +873,17 @@
         "https://abcnews.com/US/entire-oklahoma-police-force-resigns-after-investigation-pepper/story?id=138904502"
       ],
       "risk_flags": [],
-      "age_minutes": 51.2
+      "age_minutes": 56.7
     },
     {
       "id": "1b412ea3a94f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 32.51,
+      "urgency_score": 31.78,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.51,
+        "recency": 12.78,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -814,9 +894,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6ab65eea26c0",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:29:11Z",
-      "source_detection_latency_seconds": 2927.2,
+      "source_detection_latency_seconds": 3257.8,
       "factual_update": "Prince Harry ‘Grateful’ to an Unlikely Ally — Nigel Farage — as Brexiteer Backs Royal on Security Protection",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -830,128 +910,17 @@
         "https://www.nysun.com/article/prince-harry-grateful-to-an-unlikely-ally-nigel-farage-as-brexiteer-backs-royal-on-security-protection"
       ],
       "risk_flags": [],
-      "age_minutes": 48.8
-    },
-    {
-      "id": "d2fda96262f1",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.49,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 20.49,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T10:10:52Z",
-      "source_detection_latency_seconds": 426.2,
-      "factual_update": "Christa Pike's attorneys fight for mental healthcare access after botched execution",
-      "source": "ABC News",
-      "source_tier": 2,
-      "primary_source_link": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "ABC News"
-      ],
-      "corroborating_links": [
-        "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690"
-      ],
-      "risk_flags": [],
-      "age_minutes": 7.1
-    },
-    {
-      "id": "f1434c4ebc50",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.35,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 20.35,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e29893b267df",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T10:10:10Z",
-      "source_detection_latency_seconds": 468.2,
-      "factual_update": "Independent Talent Group Adds Several Agents & Ups Revenue 15% In Year Of Sienna Private Equity Deal",
-      "source": "Deadline",
-      "source_tier": 3,
-      "primary_source_link": "https://deadline.com/2026/12/independent-talent-group-results-sienna-equity-deal-year-1237249478/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Deadline"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/independent-talent-group-results-sienna-equity-deal-year-1237249478/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 7.8
-    },
-    {
-      "id": "e5a2808adb14",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 31.8,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 11.8,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "515d6eceb86d",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T09:15:39Z",
-      "source_detection_latency_seconds": 3739.2,
-      "factual_update": "Hemp industry faces 'apocalyptic existential crisis' as new federal THC cap wipes out shelves",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/culture/federal-hemp-thc-ban-hits-retailers",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.foxnews.com/culture/federal-hemp-thc-ban-hits-retailers"
-      ],
-      "risk_flags": [],
-      "age_minutes": 62.3
+      "age_minutes": 54.3
     },
     {
       "id": "b6aee61971e9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.65,
+      "urgency_score": 31.4,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.65,
+        "recency": 4.4,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -962,9 +931,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "212d920b4064",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T07:42:37Z",
-      "source_detection_latency_seconds": 9321.2,
+      "source_detection_latency_seconds": 9651.8,
       "factual_update": "Cyberattack leaves shelves empty and halts online shopping at Australia’s Woolworths grocery stores",
       "source": "New York Post",
       "source_tier": 3,
@@ -978,17 +947,91 @@
         "https://nypost.com/2026/12/15/world-news/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
       ],
       "risk_flags": [],
-      "age_minutes": 155.4
+      "age_minutes": 160.9
+    },
+    {
+      "id": "f1434c4ebc50",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.26,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 19.26,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e29893b267df",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T10:10:10Z",
+      "source_detection_latency_seconds": 798.8,
+      "factual_update": "Independent Talent Group Adds Several Agents & Ups Revenue 15% In Year Of Sienna Private Equity Deal",
+      "source": "Deadline",
+      "source_tier": 3,
+      "primary_source_link": "https://deadline.com/2026/12/independent-talent-group-results-sienna-equity-deal-year-1237249478/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Deadline"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/independent-talent-group-results-sienna-equity-deal-year-1237249478/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 13.3
+    },
+    {
+      "id": "e5a2808adb14",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.16,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 11.16,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "515d6eceb86d",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T09:15:39Z",
+      "source_detection_latency_seconds": 4069.8,
+      "factual_update": "Hemp industry faces 'apocalyptic existential crisis' as new federal THC cap wipes out shelves",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/culture/federal-hemp-thc-ban-hits-retailers",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/culture/federal-hemp-thc-ban-hits-retailers"
+      ],
+      "risk_flags": [],
+      "age_minutes": 67.8
     },
     {
       "id": "ab8291555eb8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.04,
+      "urgency_score": 30.88,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.04,
+        "recency": 2.88,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -999,9 +1042,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7f18f958d8b2",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T07:00:00Z",
-      "source_detection_latency_seconds": 11878.2,
+      "source_detection_latency_seconds": 12208.8,
       "factual_update": "Tenerife’s Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof",
       "source": "Variety",
       "source_tier": 3,
@@ -1015,17 +1058,17 @@
         "https://variety.com/2026/film/global/quirino-awards-animation-quirino-industria-tenerife-1236973725/"
       ],
       "risk_flags": [],
-      "age_minutes": 198.0
+      "age_minutes": 203.5
     },
     {
       "id": "db2b2f74bd5f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.99,
+      "urgency_score": 30.4,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.99,
+        "recency": 10.4,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1036,9 +1079,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c323c3e8a61e",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:08:35Z",
-      "source_detection_latency_seconds": 4163.2,
+      "source_detection_latency_seconds": 4493.8,
       "factual_update": "Morning news brief",
       "source": "NPR News",
       "source_tier": 2,
@@ -1052,17 +1095,17 @@
         "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief"
       ],
       "risk_flags": [],
-      "age_minutes": 69.4
+      "age_minutes": 74.9
     },
     {
       "id": "dfe586dabf3b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.84,
+      "urgency_score": 29.83,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.84,
+        "recency": 17.83,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1073,9 +1116,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d36d98440720",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:02:27Z",
-      "source_detection_latency_seconds": 931.2,
+      "source_detection_latency_seconds": 1261.8,
       "factual_update": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
       "source": "New York Post",
       "source_tier": 3,
@@ -1089,54 +1132,17 @@
         "https://nypost.com/2026/12/15/us-news/brazil-grabs-russian-diesel-after-tankers-abandon-us-coast-as-trump-putin-deal-crumbles/"
       ],
       "risk_flags": [],
-      "age_minutes": 15.5
-    },
-    {
-      "id": "7b5b0a0fca1b",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.12,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 17.12,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "0a2f392ed76d",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T09:52:53Z",
-      "source_detection_latency_seconds": 1505.2,
-      "factual_update": "‘Emily in Paris’ Says Au Revoir With a Tearful Lily Collins, a Glamorous Runway Show and Darren Star’s Hope to Make Another Series in the City",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/tv/global/emily-in-paris-says-au-revoir-tearful-lily-collins-darren-star-1236974963/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/tv/global/emily-in-paris-says-au-revoir-tearful-lily-collins-darren-star-1236974963/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 25.1
+      "age_minutes": 21.0
     },
     {
       "id": "0a905ee5d114",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.09,
+      "urgency_score": 28.55,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.09,
+        "recency": 9.55,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -1147,9 +1153,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "af1f12bb8dab",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:00:00Z",
-      "source_detection_latency_seconds": 4678.2,
+      "source_detection_latency_seconds": 5008.8,
       "factual_update": "Thune Braces Senators for Pre-Holiday Showdown, Citing Fears Several Key Pentagon Policies Could Lapse for First Time",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -1163,17 +1169,17 @@
         "https://www.nysun.com/article/thune-braces-senators-for-pre-holiday-showdown-citing-fears-several-key-pentagon-policies-could-lapse-for-first-time"
       ],
       "risk_flags": [],
-      "age_minutes": 78.0
+      "age_minutes": 83.5
     },
     {
       "id": "6a156fd60a8a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.93,
+      "urgency_score": 28.45,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.93,
+        "recency": 8.45,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1184,9 +1190,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fa4e9a1c7991",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T08:47:51Z",
-      "source_detection_latency_seconds": 5407.2,
+      "source_detection_latency_seconds": 5737.8,
       "factual_update": "3 injured after 2 aircraft collide at John F. Kennedy airport",
       "source": "CBS News",
       "source_tier": 2,
@@ -1200,17 +1206,54 @@
         "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/"
       ],
       "risk_flags": [],
-      "age_minutes": 90.1
+      "age_minutes": 95.6
+    },
+    {
+      "id": "7b5b0a0fca1b",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 28.2,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 16.2,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "0a2f392ed76d",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T09:52:53Z",
+      "source_detection_latency_seconds": 1835.8,
+      "factual_update": "‘Emily in Paris’ Says Au Revoir With a Tearful Lily Collins, a Glamorous Runway Show and Darren Star’s Hope to Make Another Series in the City",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/tv/global/emily-in-paris-says-au-revoir-tearful-lily-collins-darren-star-1236974963/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/tv/global/emily-in-paris-says-au-revoir-tearful-lily-collins-darren-star-1236974963/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 30.6
     },
     {
       "id": "6cfc852bf291",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.63,
+      "urgency_score": 28.16,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.63,
+        "recency": 8.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1221,9 +1264,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8b3a9ca72a58",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T08:44:20Z",
-      "source_detection_latency_seconds": 5618.2,
+      "source_detection_latency_seconds": 5948.8,
       "factual_update": "Pay growth fails to outstrip price rises for first time in more than three years",
       "source": "BBC News",
       "source_tier": 2,
@@ -1237,17 +1280,17 @@
         "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 93.6
+      "age_minutes": 99.1
     },
     {
       "id": "89dd1f8e36b1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.15,
+      "urgency_score": 27.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 16.15,
+        "recency": 15.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1258,9 +1301,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a6c9dc77d298",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:47:05Z",
-      "source_detection_latency_seconds": 1853.2,
+      "source_detection_latency_seconds": 2183.8,
       "factual_update": "Star Trek chief Alex Kurtzman officially steps down",
       "source": "Engadget",
       "source_tier": 3,
@@ -1274,17 +1317,17 @@
         "https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down/"
       ],
       "risk_flags": [],
-      "age_minutes": 30.9
+      "age_minutes": 36.4
     },
     {
       "id": "98293a0d648c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.51,
+      "urgency_score": 27.21,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.51,
+        "recency": 5.21,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 6,
@@ -1295,9 +1338,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b6ff9c6c6a3d",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T07:59:31Z",
-      "source_detection_latency_seconds": 8307.2,
+      "source_detection_latency_seconds": 8637.8,
       "factual_update": "California Supreme Court Rejects Newsom’s Blanket Death Row Commutations",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1311,17 +1354,17 @@
         "https://amgreatness.com/2026/12/15/california-supreme-court-rejects-newsoms-blanket-death-row-commutations/"
       ],
       "risk_flags": [],
-      "age_minutes": 138.5
+      "age_minutes": 144.0
     },
     {
       "id": "aa76ced89734",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.46,
+      "urgency_score": 27.17,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.46,
+        "recency": 5.17,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 6,
@@ -1332,9 +1375,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0659e2ab77d8",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T07:58:37Z",
-      "source_detection_latency_seconds": 8361.2,
+      "source_detection_latency_seconds": 8691.8,
       "factual_update": "Supreme Court Leaves Texas and Louisiana Ten Commandments Laws Standing",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1348,17 +1391,17 @@
         "https://amgreatness.com/2026/12/15/supreme-court-leaves-texas-and-louisiana-ten-commandments-laws-standing/"
       ],
       "risk_flags": [],
-      "age_minutes": 139.4
+      "age_minutes": 144.9
     },
     {
       "id": "186f37038ef4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.86,
+      "urgency_score": 26.5,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.86,
+        "recency": 6.5,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1369,9 +1412,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "70677fa93e1a",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T08:21:29Z",
-      "source_detection_latency_seconds": 6989.2,
+      "source_detection_latency_seconds": 7319.8,
       "factual_update": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
       "source": "NPR News",
       "source_tier": 2,
@@ -1385,17 +1428,17 @@
         "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds"
       ],
       "risk_flags": [],
-      "age_minutes": 116.5
+      "age_minutes": 122.0
     },
     {
       "id": "25d0e556e0ea",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.48,
+      "urgency_score": 26.13,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.48,
+        "recency": 6.13,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1406,9 +1449,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "69b2a89db64e",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T08:15:45Z",
-      "source_detection_latency_seconds": 7333.2,
+      "source_detection_latency_seconds": 7663.8,
       "factual_update": "Ex-England batter Trott appointed Bangladesh coach",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1422,17 +1465,17 @@
         "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 122.2
+      "age_minutes": 127.7
     },
     {
       "id": "4c372a530902",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.03,
+      "urgency_score": 25.28,
       "score_components": {
         "source_trust": 2,
-        "recency": 14.03,
+        "recency": 13.28,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1443,9 +1486,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b46d8294116d",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:33:00Z",
-      "source_detection_latency_seconds": 2698.2,
+      "source_detection_latency_seconds": 3028.8,
       "factual_update": "New data continue to show excessive smartphone use among teens and a link to poorer sleep",
       "source": "Medical Xpress",
       "source_tier": 3,
@@ -1459,17 +1502,17 @@
         "https://medicalxpress.com/news/2026-12-excessive-smartphone-teens-link-poorer.html"
       ],
       "risk_flags": [],
-      "age_minutes": 45.0
+      "age_minutes": 50.5
     },
     {
       "id": "ed6151effb7c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.07,
+      "urgency_score": 24.8,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.07,
+        "recency": 4.8,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1480,9 +1523,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "73720e0e4b1f",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T07:51:12Z",
-      "source_detection_latency_seconds": 8806.2,
+      "source_detection_latency_seconds": 9136.8,
       "factual_update": "The Irishman thriving in Norway after leaving Liverpool",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1496,17 +1539,129 @@
         "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 146.8
+      "age_minutes": 152.3
+    },
+    {
+      "id": "309f78e1e565",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.43,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 4.43,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "445bcf3823da",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:43:15Z",
+      "source_detection_latency_seconds": 9613.8,
+      "factual_update": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported"
+      ],
+      "risk_flags": [],
+      "age_minutes": 160.2
+    },
+    {
+      "id": "3cce583a8316",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.39,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 4.39,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9d6a578d6da8",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:42:24Z",
+      "source_detection_latency_seconds": 9664.8,
+      "factual_update": "Ex-UFC fighters plead not guilty to match-fixing",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5y4j3ndw3v0o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5y4j3ndw3v0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 161.1
+    },
+    {
+      "id": "df74d567d552",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.18,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 2.18,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 2,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9417c87e4917",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T06:32:28Z",
+      "source_detection_latency_seconds": 13860.8,
+      "factual_update": "The teen sprinter whose unusual running style went viral",
+      "source": "BBC News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC News",
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 231.0
     },
     {
       "id": "8476b702ae7d",
       "path": "normal",
       "eligible": false,
       "reason": "held_unconfirmed",
-      "urgency_score": 24.83,
+      "urgency_score": 23.82,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.83,
+        "recency": 17.82,
         "magnitude": 12,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -1517,9 +1672,9 @@
         "risk_penalty": -35
       },
       "matched_storyline_id": "5de7befbac2a",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T10:02:26Z",
-      "source_detection_latency_seconds": 932.2,
+      "source_detection_latency_seconds": 1262.8,
       "factual_update": "Dangerous AI incident could be weeks away, warns PM",
       "source": "BBC News",
       "source_tier": 2,
@@ -1535,129 +1690,17 @@
       "risk_flags": [
         "unconfirmed_claim"
       ],
-      "age_minutes": 15.5
-    },
-    {
-      "id": "309f78e1e565",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.68,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 4.68,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "445bcf3823da",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:43:15Z",
-      "source_detection_latency_seconds": 9283.2,
-      "factual_update": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported"
-      ],
-      "risk_flags": [],
-      "age_minutes": 154.7
-    },
-    {
-      "id": "3cce583a8316",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.64,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 4.64,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9d6a578d6da8",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:42:24Z",
-      "source_detection_latency_seconds": 9334.2,
-      "factual_update": "Ex-UFC fighters plead not guilty to match-fixing",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5y4j3ndw3v0o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5y4j3ndw3v0o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 155.6
-    },
-    {
-      "id": "df74d567d552",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.31,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.31,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 2,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9417c87e4917",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T06:32:28Z",
-      "source_detection_latency_seconds": 13530.2,
-      "factual_update": "The teen sprinter whose unusual running style went viral",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News",
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 225.5
+      "age_minutes": 21.0
     },
     {
       "id": "4eb24d55e237",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.13,
+      "urgency_score": 23.48,
       "score_components": {
         "source_trust": 2,
-        "recency": 12.13,
+        "recency": 11.48,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1668,9 +1711,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9615e99b00d6",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:18:25Z",
-      "source_detection_latency_seconds": 3573.2,
+      "source_detection_latency_seconds": 3903.8,
       "factual_update": "Mexican influencer Carlos Aguilar León gunned down while livestreaming",
       "source": "New York Post",
       "source_tier": 3,
@@ -1684,17 +1727,17 @@
         "https://nypost.com/2026/12/15/world-news/carlos-aguilar-leon-mexican-tiktok-influencer-gunned-down-while-livestreaming/"
       ],
       "risk_flags": [],
-      "age_minutes": 59.6
+      "age_minutes": 65.1
     },
     {
       "id": "4c18e82abfea",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.58,
+      "urgency_score": 23.38,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.58,
+        "recency": 3.38,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1705,9 +1748,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7e0c606c0903",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T07:16:16Z",
-      "source_detection_latency_seconds": 10902.2,
+      "source_detection_latency_seconds": 11232.8,
       "factual_update": "'A lot of confusion' - why isn't Earps starting for London City?",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1721,54 +1764,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 181.7
-    },
-    {
-      "id": "3e1ba4fdf972",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.32,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.32,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "07d918596801",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T09:11:34Z",
-      "source_detection_latency_seconds": 3984.2,
-      "factual_update": "Inside Santa helpers' training camp",
-      "source": "NPR Culture",
-      "source_tier": 3,
-      "primary_source_link": "https://www.npr.org/2026/12/15/nx-s1-6061888/inside-santa-helpers-training-camp",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "NPR Culture"
-      ],
-      "corroborating_links": [
-        "https://www.npr.org/2026/12/15/nx-s1-6061888/inside-santa-helpers-training-camp"
-      ],
-      "risk_flags": [],
-      "age_minutes": 66.4
+      "age_minutes": 187.2
     },
     {
       "id": "96218babd3b0",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.14,
+      "urgency_score": 22.97,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.14,
+        "recency": 2.97,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1779,9 +1785,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "45a24d9ed597",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T07:03:21Z",
-      "source_detection_latency_seconds": 11677.2,
+      "source_detection_latency_seconds": 12007.8,
       "factual_update": "The weird and wonderful phenomenon of 'positionless' players",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1795,17 +1801,54 @@
         "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 194.6
+      "age_minutes": 200.1
+    },
+    {
+      "id": "3e1ba4fdf972",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.72,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 10.72,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "07d918596801",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T09:11:34Z",
+      "source_detection_latency_seconds": 4314.8,
+      "factual_update": "Inside Santa helpers' training camp",
+      "source": "NPR Culture",
+      "source_tier": 3,
+      "primary_source_link": "https://www.npr.org/2026/12/15/nx-s1-6061888/inside-santa-helpers-training-camp",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "NPR Culture"
+      ],
+      "corroborating_links": [
+        "https://www.npr.org/2026/12/15/nx-s1-6061888/inside-santa-helpers-training-camp"
+      ],
+      "risk_flags": [],
+      "age_minutes": 71.9
     },
     {
       "id": "729168bb6a11",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.12,
+      "urgency_score": 22.52,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.12,
+        "recency": 10.52,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1816,9 +1859,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3dbf275506c5",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:09:43Z",
-      "source_detection_latency_seconds": 4095.2,
+      "source_detection_latency_seconds": 4425.8,
       "factual_update": "Equity Means Someone Loses: HUD Investigates Austin, Texas",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1832,1029 +1875,30 @@
         "https://amgreatness.com/2026/12/15/equity-means-someone-loses-hud-files-suit-against-austin-texas/"
       ],
       "risk_flags": [],
-      "age_minutes": 68.3
-    },
-    {
-      "id": "130c4cbe4c3a",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.34,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.34,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "cf00209c1a8a",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T06:34:04Z",
-      "source_detection_latency_seconds": 13434.2,
-      "factual_update": "Who am I? Plus today's other quizzes",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 223.9
-    },
-    {
-      "id": "386d672d7a22",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.18,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.18,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "8d66b32962d0",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T09:00:52Z",
-      "source_detection_latency_seconds": 4626.2,
-      "factual_update": "Las Vegas Strip Club to Roll Out A.I. Robots For Tech Week",
-      "source": "TMZ",
-      "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/15/larry-flynts-hustler-club-offering-sex-robots/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "TMZ"
-      ],
-      "corroborating_links": [
-        "https://www.tmz.com/2026/12/15/larry-flynts-hustler-club-offering-sex-robots/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 77.1
-    },
-    {
-      "id": "ebf38e6dae28",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.18,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.18,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "d9f53b7bf8ba",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T09:00:52Z",
-      "source_detection_latency_seconds": 4626.2,
-      "factual_update": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
-      "source": "CBS Sports",
-      "source_tier": 3,
-      "primary_source_link": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBS Sports"
-      ],
-      "corroborating_links": [
-        "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 77.1
-    },
-    {
-      "id": "1c5ea9b9ba8d",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.13,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.13,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "cdc4b867ea6a",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T09:00:26Z",
-      "source_detection_latency_seconds": 4652.2,
-      "factual_update": "Brickbat: Late Fees",
-      "source": "Reason",
-      "source_tier": 3,
-      "primary_source_link": "https://reason.com/2026/12/15/brickbat-late-fees/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Reason"
-      ],
-      "corroborating_links": [
-        "https://reason.com/2026/12/15/brickbat-late-fees/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 77.5
-    },
-    {
-      "id": "50a95311770e",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.09,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.09,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "185b723763b6",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T09:00:00Z",
-      "source_detection_latency_seconds": 4678.2,
-      "factual_update": "How many arrests before New York’s revolving door finally shuts?",
-      "source": "The Blaze",
-      "source_tier": 3,
-      "primary_source_link": "https://www.theblaze.com/columns/opinion/how-many-arrests-before-new-yorks-revolving-door-finally-shuts",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Blaze"
-      ],
-      "corroborating_links": [
-        "https://www.theblaze.com/columns/opinion/how-many-arrests-before-new-yorks-revolving-door-finally-shuts"
-      ],
-      "risk_flags": [],
-      "age_minutes": 78.0
-    },
-    {
-      "id": "fad307b03363",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 21.4,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 9.4,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "421a722c30c9",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:52:54Z",
-      "source_detection_latency_seconds": 5104.2,
-      "factual_update": "Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas",
-      "source": "Deadline",
-      "source_tier": 3,
-      "primary_source_link": "https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Deadline"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 85.1
-    },
-    {
-      "id": "6eb990a9b1cf",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 20.98,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 8.98,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "511f8adce28d",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:48:21Z",
-      "source_detection_latency_seconds": 5377.2,
-      "factual_update": "Retired Army general, other experts pitch 5-nation Pacific defense pact amid growing threats",
-      "source": "Stars and Stripes",
-      "source_tier": 3,
-      "primary_source_link": "https://www.stripes.com/branches/army/2026-12-15/pacific-security-asian-nato-23764849.html",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Stars and Stripes"
-      ],
-      "corroborating_links": [
-        "https://www.stripes.com/branches/army/2026-12-15/pacific-security-asian-nato-23764849.html"
-      ],
-      "risk_flags": [],
-      "age_minutes": 89.6
-    },
-    {
-      "id": "adadbf762499",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 20.71,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 8.71,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "90e6c05e7eaa",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:45:21Z",
-      "source_detection_latency_seconds": 5557.2,
-      "factual_update": "Shay Mitchell vs. Carmen Electra Who Wore It Better?!",
-      "source": "TMZ",
-      "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/15/shay-mitchell-and-carmen-electra-hot-pictures/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "TMZ"
-      ],
-      "corroborating_links": [
-        "https://www.tmz.com/2026/12/15/shay-mitchell-and-carmen-electra-hot-pictures/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 92.6
-    },
-    {
-      "id": "ed68e385448e",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 19.68,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 7.68,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "6c2db1829d1d",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:32:46Z",
-      "source_detection_latency_seconds": 6312.2,
-      "factual_update": "ISIS terrorist linked to 2019 Manbij bombing that killed 4 Americans captured in major Syrian raid",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/15/world-news/isis-terrorist-linked-to-2019-manbij-bombing-captured-in-syria/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/15/world-news/isis-terrorist-linked-to-2019-manbij-bombing-captured-in-syria/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 105.2
-    },
-    {
-      "id": "7c8c4524ac1a",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 19.4,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 7.4,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "1a0000789174",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:29:00Z",
-      "source_detection_latency_seconds": 6538.2,
-      "factual_update": "Can Eisenkot Keep His New Job?",
-      "source": "The New York Sun",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nysun.com/article/can-eisenkot-keep-his-new-job",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The New York Sun"
-      ],
-      "corroborating_links": [
-        "https://www.nysun.com/article/can-eisenkot-keep-his-new-job"
-      ],
-      "risk_flags": [],
-      "age_minutes": 109.0
-    },
-    {
-      "id": "361d0aba4e46",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 18.83,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 6.83,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "d7b9ee505149",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:21:00Z",
-      "source_detection_latency_seconds": 7018.2,
-      "factual_update": "The Old Order Changeth: Rising Generation Readies To Seize Power From Aging Baby Boomers",
-      "source": "The New York Sun",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nysun.com/article/the-old-order-changeth-rising-generation-readies-to-seize-power-from-aging-baby-boomers",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The New York Sun"
-      ],
-      "corroborating_links": [
-        "https://www.nysun.com/article/the-old-order-changeth-rising-generation-readies-to-seize-power-from-aging-baby-boomers"
-      ],
-      "risk_flags": [],
-      "age_minutes": 117.0
-    },
-    {
-      "id": "ee5816eb9d92",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 18.18,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 6.18,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "25d86ed3df4d",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:11:04Z",
-      "source_detection_latency_seconds": 7614.2,
-      "factual_update": "‘The Hunger Games: Sunrise on the Reaping’ Leads U.K., Ireland Box Office as ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Loom",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 126.9
-    },
-    {
-      "id": "8f328b91e1e1",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.62,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.62,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "1e9a6ab82bcb",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:01:27Z",
-      "source_detection_latency_seconds": 8191.2,
-      "factual_update": "A-List Models With Shredded Bods -- Guess Who!",
-      "source": "TMZ",
-      "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/15/amelia-gray-hot-abs-picture/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "TMZ"
-      ],
-      "corroborating_links": [
-        "https://www.tmz.com/2026/12/15/amelia-gray-hot-abs-picture/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 136.5
-    },
-    {
-      "id": "be0b3f1e8530",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.54,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.54,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "865b460c2a28",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:00:00Z",
-      "source_detection_latency_seconds": 8278.2,
-      "factual_update": "Dear Abby: I still pay for my 40-year-old son’s phone — but he won’t answer my calls",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/15/lifestyle/dear-abby-i-still-pay-for-my-40-year-old-sons-phone-but-he-wont-answer-my-calls/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/15/lifestyle/dear-abby-i-still-pay-for-my-40-year-old-sons-phone-but-he-wont-answer-my-calls/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 138.0
-    },
-    {
-      "id": "e8b9949d6f48",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.54,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.54,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9bd69ab99b86",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:00:00Z",
-      "source_detection_latency_seconds": 8278.2,
-      "factual_update": "Open Thread",
-      "source": "Reason",
-      "source_tier": 3,
-      "primary_source_link": "https://reason.com/volokh/2026/12/15/open-thread-419/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Reason"
-      ],
-      "corroborating_links": [
-        "https://reason.com/volokh/2026/12/15/open-thread-419/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 138.0
-    },
-    {
-      "id": "edede2eb352d",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.54,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.54,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "d22e58370f20",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:00:00Z",
-      "source_detection_latency_seconds": 8278.2,
-      "factual_update": "Ten Commandments Cases Denied",
-      "source": "The Dispatch",
-      "source_tier": 3,
-      "primary_source_link": "https://thedispatch.com/podcast/advisoryopinions/ten-commandments-cases-denied/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Dispatch"
-      ],
-      "corroborating_links": [
-        "https://thedispatch.com/podcast/advisoryopinions/ten-commandments-cases-denied/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 138.0
-    },
-    {
-      "id": "19aba811d04a",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.54,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.54,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "72ae64cbba2b",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:00:00Z",
-      "source_detection_latency_seconds": 8278.2,
-      "factual_update": "Will Marco Rubio Run in 2028?",
-      "source": "The Dispatch",
-      "source_tier": 3,
-      "primary_source_link": "https://thedispatch.com/podcast/dispatch-podcast/will-marco-rubio-run-in-2028/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Dispatch"
-      ],
-      "corroborating_links": [
-        "https://thedispatch.com/podcast/dispatch-podcast/will-marco-rubio-run-in-2028/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 138.0
-    },
-    {
-      "id": "bf025dec337e",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.13,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.13,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "cf21f5443b82",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:52:21Z",
-      "source_detection_latency_seconds": 8737.2,
-      "factual_update": "NYC esthetician — with celebrity clientele — sentenced to prison after customer gets botulism from bogus Botox injection",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/15/us-news/nyc-esthetician-klara-shuster-sentenced-to-prison-after-customer-gets-botulism-from-bogus-botox-injection/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/15/us-news/nyc-esthetician-klara-shuster-sentenced-to-prison-after-customer-gets-botulism-from-bogus-botox-injection/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 145.6
-    },
-    {
-      "id": "f5ca837a559e",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 16.71,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.71,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "4b6a7a5011d1",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:43:54Z",
-      "source_detection_latency_seconds": 9244.2,
-      "factual_update": "This 2026 U.S. Mint Coin Set Features Five Anniversary Quarters That Won’t Ever Be Produced Again",
-      "source": "Rolling Stone",
-      "source_tier": 3,
-      "primary_source_link": "https://www.rollingstone.com/product-recommendations/lifestyle/buy-2026-us-mint-official-coin-set-america-250-anniversary-1235675213/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Rolling Stone"
-      ],
-      "corroborating_links": [
-        "https://www.rollingstone.com/product-recommendations/lifestyle/buy-2026-us-mint-official-coin-set-america-250-anniversary-1235675213/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 154.1
-    },
-    {
-      "id": "232c8311220f",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 16.18,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.18,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "24c833eb849b",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:31:53Z",
-      "source_detection_latency_seconds": 9965.2,
-      "factual_update": "Delta, El Al passenger planes collide at JFK airport",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/15/us-news/delta-el-al-passenger-planes-collide-at-jfk-airport/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/15/us-news/delta-el-al-passenger-planes-collide-at-jfk-airport/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 166.1
-    },
-    {
-      "id": "2ba532878eb8",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 16.16,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.16,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "29105df991a5",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:31:22Z",
-      "source_detection_latency_seconds": 9996.2,
-      "factual_update": "‘Adolescence’ Creator Jack Thorne Issues Rallying Cry For BBC Amid Funding Chaos: “The Best Intervention In The History Of Television”",
-      "source": "Deadline",
-      "source_tier": 3,
-      "primary_source_link": "https://deadline.com/2026/12/adolescence-jack-thorne-champions-bbc-funding-chaos-1237249766/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Deadline"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/adolescence-jack-thorne-champions-bbc-funding-chaos-1237249766/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 166.6
-    },
-    {
-      "id": "a1a29b220383",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.33,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.33,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "95f9c004e576",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:09:03Z",
-      "source_detection_latency_seconds": 11335.2,
-      "factual_update": "Nick Gehlfuss Talks Bill’s Dark Turn On ‘CIA’; Remembers ‘Chicago Med’ Co-Star Marlyne Barrett",
-      "source": "Deadline",
-      "source_tier": 3,
-      "primary_source_link": "https://deadline.com/2026/12/nick-gehlfuss-cia-season-2-chicago-med-marlyne-barrett-1237250375/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Deadline"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/nick-gehlfuss-cia-season-2-chicago-med-marlyne-barrett-1237250375/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 188.9
-    },
-    {
-      "id": "34ae69a02b06",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.07,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.07,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e04014c091bc",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:00:55Z",
-      "source_detection_latency_seconds": 11823.2,
-      "factual_update": "Who Gave the American Bar Association the Keys to Justice?",
-      "source": "American Greatness",
-      "source_tier": 3,
-      "primary_source_link": "https://amgreatness.com/2026/12/15/who-gave-the-american-bar-association-the-keys-to-justice/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Greatness"
-      ],
-      "corroborating_links": [
-        "https://amgreatness.com/2026/12/15/who-gave-the-american-bar-association-the-keys-to-justice/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 197.1
-    },
-    {
-      "id": "541955adad12",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.06,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.06,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "dcb6b0e41d08",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:00:36Z",
-      "source_detection_latency_seconds": 11842.2,
-      "factual_update": "GROOMING GANGS: Social Worker Attended UK Child’s Illegal Wedding to Her Abuser.",
-      "source": "National Pulse",
-      "source_tier": 3,
-      "primary_source_link": "https://thenationalpulse.com/2026/12/15/grooming-gangs-social-worker-attended-uk-childs-illegal-wedding-to-her-abuser/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "National Pulse"
-      ],
-      "corroborating_links": [
-        "https://thenationalpulse.com/2026/12/15/grooming-gangs-social-worker-attended-uk-childs-illegal-wedding-to-her-abuser/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 197.4
-    },
-    {
-      "id": "ff0b59768e22",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.05,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.05,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "93a6d690fc8f",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:00:31Z",
-      "source_detection_latency_seconds": 11847.2,
-      "factual_update": "Violence in Our Schools Continues Unabated",
-      "source": "American Greatness",
-      "source_tier": 3,
-      "primary_source_link": "https://amgreatness.com/2026/12/15/violence-in-our-schools-continues-unabated/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Greatness"
-      ],
-      "corroborating_links": [
-        "https://amgreatness.com/2026/12/15/violence-in-our-schools-continues-unabated/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 197.5
-    },
-    {
-      "id": "fbff34e3dd4b",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.05,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.05,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "4bf145ec7285",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:00:18Z",
-      "source_detection_latency_seconds": 11860.2,
-      "factual_update": "Don’t Let American Health Care Become Cuban Care",
-      "source": "American Greatness",
-      "source_tier": 3,
-      "primary_source_link": "https://amgreatness.com/2026/12/15/dont-let-american-health-care-become-cuban-care/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Greatness"
-      ],
-      "corroborating_links": [
-        "https://amgreatness.com/2026/12/15/dont-let-american-health-care-become-cuban-care/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 197.7
-    },
-    {
-      "id": "a9f1e24d2b1a",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.05,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.05,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "b00030cfadeb",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T07:00:18Z",
-      "source_detection_latency_seconds": 11860.2,
-      "factual_update": "The Obamas at Last Grow Silent?",
-      "source": "American Greatness",
-      "source_tier": 3,
-      "primary_source_link": "https://amgreatness.com/2026/12/15/the-obamas-at-last-grow-silent/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Greatness"
-      ],
-      "corroborating_links": [
-        "https://amgreatness.com/2026/12/15/the-obamas-at-last-grow-silent/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 197.7
+      "age_minutes": 73.8
     },
     {
       "id": "0fd3adada22b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.03,
+      "urgency_score": 22.44,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.03,
+        "recency": 10.44,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
+        "existing_timeline_interest": 8,
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "matched_storyline_id": "20d296449016",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:08:58Z",
-      "source_detection_latency_seconds": 4140.2,
+      "source_detection_latency_seconds": 4470.8,
       "factual_update": "Looksmaxxing is selling Gen Z self-hatred as self-improvement",
       "source": "The Christian Post",
       "source_tier": 3,
@@ -2868,10 +1912,1009 @@
         "https://www.christianpost.com/voices/looksmaxxing-is-selling-gen-z-self-hatred-as-self-improvement.html"
       ],
       "risk_flags": [],
-      "age_minutes": 69.0
+      "age_minutes": 74.5
     },
     {
-      "id": "548489379fe2",
+      "id": "130c4cbe4c3a",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.22,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 2.22,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "cf00209c1a8a",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T06:34:04Z",
+      "source_detection_latency_seconds": 13764.8,
+      "factual_update": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 229.4
+    },
+    {
+      "id": "386d672d7a22",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 21.63,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 9.63,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "8d66b32962d0",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T09:00:52Z",
+      "source_detection_latency_seconds": 4956.8,
+      "factual_update": "Las Vegas Strip Club to Roll Out A.I. Robots For Tech Week",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/15/larry-flynts-hustler-club-offering-sex-robots/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ"
+      ],
+      "corroborating_links": [
+        "https://www.tmz.com/2026/12/15/larry-flynts-hustler-club-offering-sex-robots/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 82.6
+    },
+    {
+      "id": "ebf38e6dae28",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 21.63,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 9.63,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "d9f53b7bf8ba",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T09:00:52Z",
+      "source_detection_latency_seconds": 4956.8,
+      "factual_update": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
+      "source": "CBS Sports",
+      "source_tier": 3,
+      "primary_source_link": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "CBS Sports"
+      ],
+      "corroborating_links": [
+        "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 82.6
+    },
+    {
+      "id": "1c5ea9b9ba8d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 21.59,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 9.59,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "cdc4b867ea6a",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T09:00:26Z",
+      "source_detection_latency_seconds": 4982.8,
+      "factual_update": "Brickbat: Late Fees",
+      "source": "Reason",
+      "source_tier": 3,
+      "primary_source_link": "https://reason.com/2026/12/15/brickbat-late-fees/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Reason"
+      ],
+      "corroborating_links": [
+        "https://reason.com/2026/12/15/brickbat-late-fees/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 83.0
+    },
+    {
+      "id": "50a95311770e",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 21.55,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 9.55,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "185b723763b6",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T09:00:00Z",
+      "source_detection_latency_seconds": 5008.8,
+      "factual_update": "How many arrests before New York’s revolving door finally shuts?",
+      "source": "The Blaze",
+      "source_tier": 3,
+      "primary_source_link": "https://www.theblaze.com/columns/opinion/how-many-arrests-before-new-yorks-revolving-door-finally-shuts",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Blaze"
+      ],
+      "corroborating_links": [
+        "https://www.theblaze.com/columns/opinion/how-many-arrests-before-new-yorks-revolving-door-finally-shuts"
+      ],
+      "risk_flags": [],
+      "age_minutes": 83.5
+    },
+    {
+      "id": "1a4caf1efd76",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 21.19,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 9.19,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "d3a953718402",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:56:10Z",
+      "source_detection_latency_seconds": 5238.8,
+      "factual_update": "Are there really 9 ranks of angels?",
+      "source": "The Christian Post",
+      "source_tier": 3,
+      "primary_source_link": "https://www.christianpost.com/voices/are-there-really-9-ranks-of-angels.html",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Christian Post"
+      ],
+      "corroborating_links": [
+        "https://www.christianpost.com/voices/are-there-really-9-ranks-of-angels.html"
+      ],
+      "risk_flags": [],
+      "age_minutes": 87.3
+    },
+    {
+      "id": "fad307b03363",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 20.89,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 8.89,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "421a722c30c9",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:52:54Z",
+      "source_detection_latency_seconds": 5434.8,
+      "factual_update": "Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas",
+      "source": "Deadline",
+      "source_tier": 3,
+      "primary_source_link": "https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Deadline"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 90.6
+    },
+    {
+      "id": "6eb990a9b1cf",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 20.5,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 8.5,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "511f8adce28d",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:48:21Z",
+      "source_detection_latency_seconds": 5707.8,
+      "factual_update": "Retired Army general, other experts pitch 5-nation Pacific defense pact amid growing threats",
+      "source": "Stars and Stripes",
+      "source_tier": 3,
+      "primary_source_link": "https://www.stripes.com/branches/army/2026-12-15/pacific-security-asian-nato-23764849.html",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Stars and Stripes"
+      ],
+      "corroborating_links": [
+        "https://www.stripes.com/branches/army/2026-12-15/pacific-security-asian-nato-23764849.html"
+      ],
+      "risk_flags": [],
+      "age_minutes": 95.1
+    },
+    {
+      "id": "adadbf762499",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 20.25,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 8.25,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "90e6c05e7eaa",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:45:21Z",
+      "source_detection_latency_seconds": 5887.8,
+      "factual_update": "Shay Mitchell vs. Carmen Electra Who Wore It Better?!",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/15/shay-mitchell-and-carmen-electra-hot-pictures/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ"
+      ],
+      "corroborating_links": [
+        "https://www.tmz.com/2026/12/15/shay-mitchell-and-carmen-electra-hot-pictures/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 98.1
+    },
+    {
+      "id": "ed68e385448e",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 19.27,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 7.27,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "6c2db1829d1d",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:32:46Z",
+      "source_detection_latency_seconds": 6642.8,
+      "factual_update": "ISIS terrorist linked to 2019 Manbij bombing that killed 4 Americans captured in major Syrian raid",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/15/world-news/isis-terrorist-linked-to-2019-manbij-bombing-captured-in-syria/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/15/world-news/isis-terrorist-linked-to-2019-manbij-bombing-captured-in-syria/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 110.7
+    },
+    {
+      "id": "7c8c4524ac1a",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 19.0,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 7.0,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "1a0000789174",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:29:00Z",
+      "source_detection_latency_seconds": 6868.8,
+      "factual_update": "Can Eisenkot Keep His New Job?",
+      "source": "The New York Sun",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nysun.com/article/can-eisenkot-keep-his-new-job",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.nysun.com/article/can-eisenkot-keep-his-new-job"
+      ],
+      "risk_flags": [],
+      "age_minutes": 114.5
+    },
+    {
+      "id": "361d0aba4e46",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 18.46,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 6.46,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "d7b9ee505149",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:21:00Z",
+      "source_detection_latency_seconds": 7348.8,
+      "factual_update": "The Old Order Changeth: Rising Generation Readies To Seize Power From Aging Baby Boomers",
+      "source": "The New York Sun",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nysun.com/article/the-old-order-changeth-rising-generation-readies-to-seize-power-from-aging-baby-boomers",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.nysun.com/article/the-old-order-changeth-rising-generation-readies-to-seize-power-from-aging-baby-boomers"
+      ],
+      "risk_flags": [],
+      "age_minutes": 122.5
+    },
+    {
+      "id": "ee5816eb9d92",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.85,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.85,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "25d86ed3df4d",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:11:04Z",
+      "source_detection_latency_seconds": 7944.8,
+      "factual_update": "‘The Hunger Games: Sunrise on the Reaping’ Leads U.K., Ireland Box Office as ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Loom",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 132.4
+    },
+    {
+      "id": "5c7e7f7262cf",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.6,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.6,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "f105a7ec7ca3",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:06:39Z",
+      "source_detection_latency_seconds": 8209.8,
+      "factual_update": "Are campus preachers 'weaponizing religion'?",
+      "source": "The Christian Post",
+      "source_tier": 3,
+      "primary_source_link": "https://www.christianpost.com/voices/are-campus-preachers-weaponizing-religion.html",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Christian Post"
+      ],
+      "corroborating_links": [
+        "https://www.christianpost.com/voices/are-campus-preachers-weaponizing-religion.html"
+      ],
+      "risk_flags": [],
+      "age_minutes": 136.8
+    },
+    {
+      "id": "8f328b91e1e1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.32,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.32,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "1e9a6ab82bcb",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:01:27Z",
+      "source_detection_latency_seconds": 8521.8,
+      "factual_update": "A-List Models With Shredded Bods -- Guess Who!",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/15/amelia-gray-hot-abs-picture/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ"
+      ],
+      "corroborating_links": [
+        "https://www.tmz.com/2026/12/15/amelia-gray-hot-abs-picture/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 142.0
+    },
+    {
+      "id": "be0b3f1e8530",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.24,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.24,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "865b460c2a28",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:00:00Z",
+      "source_detection_latency_seconds": 8608.8,
+      "factual_update": "Dear Abby: I still pay for my 40-year-old son’s phone — but he won’t answer my calls",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/15/lifestyle/dear-abby-i-still-pay-for-my-40-year-old-sons-phone-but-he-wont-answer-my-calls/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/15/lifestyle/dear-abby-i-still-pay-for-my-40-year-old-sons-phone-but-he-wont-answer-my-calls/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 143.5
+    },
+    {
+      "id": "e8b9949d6f48",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.24,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.24,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9bd69ab99b86",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:00:00Z",
+      "source_detection_latency_seconds": 8608.8,
+      "factual_update": "Open Thread",
+      "source": "Reason",
+      "source_tier": 3,
+      "primary_source_link": "https://reason.com/volokh/2026/12/15/open-thread-419/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Reason"
+      ],
+      "corroborating_links": [
+        "https://reason.com/volokh/2026/12/15/open-thread-419/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 143.5
+    },
+    {
+      "id": "edede2eb352d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.24,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.24,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "d22e58370f20",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:00:00Z",
+      "source_detection_latency_seconds": 8608.8,
+      "factual_update": "Ten Commandments Cases Denied",
+      "source": "The Dispatch",
+      "source_tier": 3,
+      "primary_source_link": "https://thedispatch.com/podcast/advisoryopinions/ten-commandments-cases-denied/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Dispatch"
+      ],
+      "corroborating_links": [
+        "https://thedispatch.com/podcast/advisoryopinions/ten-commandments-cases-denied/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 143.5
+    },
+    {
+      "id": "19aba811d04a",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.24,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.24,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "72ae64cbba2b",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T08:00:00Z",
+      "source_detection_latency_seconds": 8608.8,
+      "factual_update": "Will Marco Rubio Run in 2028?",
+      "source": "The Dispatch",
+      "source_tier": 3,
+      "primary_source_link": "https://thedispatch.com/podcast/dispatch-podcast/will-marco-rubio-run-in-2028/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Dispatch"
+      ],
+      "corroborating_links": [
+        "https://thedispatch.com/podcast/dispatch-podcast/will-marco-rubio-run-in-2028/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 143.5
+    },
+    {
+      "id": "bf025dec337e",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 16.85,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 4.85,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "cf21f5443b82",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:52:21Z",
+      "source_detection_latency_seconds": 9067.8,
+      "factual_update": "NYC esthetician — with celebrity clientele — sentenced to prison after customer gets botulism from bogus Botox injection",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/15/us-news/nyc-esthetician-klara-shuster-sentenced-to-prison-after-customer-gets-botulism-from-bogus-botox-injection/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/15/us-news/nyc-esthetician-klara-shuster-sentenced-to-prison-after-customer-gets-botulism-from-bogus-botox-injection/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 151.1
+    },
+    {
+      "id": "f5ca837a559e",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 16.46,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 4.46,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "4b6a7a5011d1",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:43:54Z",
+      "source_detection_latency_seconds": 9574.8,
+      "factual_update": "This 2026 U.S. Mint Coin Set Features Five Anniversary Quarters That Won’t Ever Be Produced Again",
+      "source": "Rolling Stone",
+      "source_tier": 3,
+      "primary_source_link": "https://www.rollingstone.com/product-recommendations/lifestyle/buy-2026-us-mint-official-coin-set-america-250-anniversary-1235675213/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Rolling Stone"
+      ],
+      "corroborating_links": [
+        "https://www.rollingstone.com/product-recommendations/lifestyle/buy-2026-us-mint-official-coin-set-america-250-anniversary-1235675213/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 159.6
+    },
+    {
+      "id": "232c8311220f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 15.96,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 3.96,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "24c833eb849b",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:31:53Z",
+      "source_detection_latency_seconds": 10295.8,
+      "factual_update": "Delta, El Al passenger planes collide at JFK airport",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/15/us-news/delta-el-al-passenger-planes-collide-at-jfk-airport/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/15/us-news/delta-el-al-passenger-planes-collide-at-jfk-airport/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 171.6
+    },
+    {
+      "id": "2ba532878eb8",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 15.93,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 3.93,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "29105df991a5",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:31:22Z",
+      "source_detection_latency_seconds": 10326.8,
+      "factual_update": "‘Adolescence’ Creator Jack Thorne Issues Rallying Cry For BBC Amid Funding Chaos: “The Best Intervention In The History Of Television”",
+      "source": "Deadline",
+      "source_tier": 3,
+      "primary_source_link": "https://deadline.com/2026/12/adolescence-jack-thorne-champions-bbc-funding-chaos-1237249766/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Deadline"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/adolescence-jack-thorne-champions-bbc-funding-chaos-1237249766/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 172.1
+    },
+    {
+      "id": "a1a29b220383",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 15.15,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 3.15,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "95f9c004e576",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:09:03Z",
+      "source_detection_latency_seconds": 11665.8,
+      "factual_update": "Nick Gehlfuss Talks Bill’s Dark Turn On ‘CIA’; Remembers ‘Chicago Med’ Co-Star Marlyne Barrett",
+      "source": "Deadline",
+      "source_tier": 3,
+      "primary_source_link": "https://deadline.com/2026/12/nick-gehlfuss-cia-season-2-chicago-med-marlyne-barrett-1237250375/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Deadline"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/nick-gehlfuss-cia-season-2-chicago-med-marlyne-barrett-1237250375/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 194.4
+    },
+    {
+      "id": "34ae69a02b06",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.9,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.9,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e04014c091bc",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:00:55Z",
+      "source_detection_latency_seconds": 12153.8,
+      "factual_update": "Who Gave the American Bar Association the Keys to Justice?",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/15/who-gave-the-american-bar-association-the-keys-to-justice/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/15/who-gave-the-american-bar-association-the-keys-to-justice/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 202.6
+    },
+    {
+      "id": "541955adad12",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.89,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.89,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "dcb6b0e41d08",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:00:36Z",
+      "source_detection_latency_seconds": 12172.8,
+      "factual_update": "GROOMING GANGS: Social Worker Attended UK Child’s Illegal Wedding to Her Abuser.",
+      "source": "National Pulse",
+      "source_tier": 3,
+      "primary_source_link": "https://thenationalpulse.com/2026/12/15/grooming-gangs-social-worker-attended-uk-childs-illegal-wedding-to-her-abuser/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "National Pulse"
+      ],
+      "corroborating_links": [
+        "https://thenationalpulse.com/2026/12/15/grooming-gangs-social-worker-attended-uk-childs-illegal-wedding-to-her-abuser/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 202.9
+    },
+    {
+      "id": "ff0b59768e22",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.89,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.89,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "93a6d690fc8f",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:00:31Z",
+      "source_detection_latency_seconds": 12177.8,
+      "factual_update": "Violence in Our Schools Continues Unabated",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/15/violence-in-our-schools-continues-unabated/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/15/violence-in-our-schools-continues-unabated/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 203.0
+    },
+    {
+      "id": "fbff34e3dd4b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -2888,10 +2931,84 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "4bf145ec7285",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:00:18Z",
+      "source_detection_latency_seconds": 12190.8,
+      "factual_update": "Don’t Let American Health Care Become Cuban Care",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/15/dont-let-american-health-care-become-cuban-care/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/15/dont-let-american-health-care-become-cuban-care/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 203.2
+    },
+    {
+      "id": "a9f1e24d2b1a",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.88,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.88,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "b00030cfadeb",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
+      "source_published_at": "2026-12-15T07:00:18Z",
+      "source_detection_latency_seconds": 12190.8,
+      "factual_update": "The Obamas at Last Grow Silent?",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/15/the-obamas-at-last-grow-silent/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/15/the-obamas-at-last-grow-silent/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 203.2
+    },
+    {
+      "id": "548489379fe2",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.73,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.73,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "dcef10dee2c6",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T06:54:40Z",
-      "source_detection_latency_seconds": 12198.2,
+      "source_detection_latency_seconds": 12528.8,
       "factual_update": "Shah Rukh Khan Unveils Action Packed Trailer for ‘King’",
       "source": "Variety",
       "source_tier": 3,
@@ -2905,17 +3022,17 @@
         "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/"
       ],
       "risk_flags": [],
-      "age_minutes": 203.3
+      "age_minutes": 208.8
     },
     {
       "id": "64afb4c3ff8a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.59,
+      "urgency_score": 14.45,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.59,
+        "recency": 2.45,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2926,9 +3043,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8f9994753e19",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T06:44:05Z",
-      "source_detection_latency_seconds": 12833.2,
+      "source_detection_latency_seconds": 13163.8,
       "factual_update": "Knicks bench Andre Drummond for James Wiseman — and it pays off immediately",
       "source": "New York Post",
       "source_tier": 3,
@@ -2942,17 +3059,17 @@
         "https://nypost.com/2026/12/15/sports/knicks-bench-andre-drummond-for-james-wiseman-against-rockets/"
       ],
       "risk_flags": [],
-      "age_minutes": 213.9
+      "age_minutes": 219.4
     },
     {
       "id": "6adbd478d39d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.48,
+      "urgency_score": 14.35,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.48,
+        "recency": 2.35,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2963,9 +3080,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "db083556c6ee",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T06:39:44Z",
-      "source_detection_latency_seconds": 13094.2,
+      "source_detection_latency_seconds": 13424.8,
       "factual_update": "Hammer-wielding nutjob bashes 2 strangers in the head, including inside NYC subway station: cops",
       "source": "New York Post",
       "source_tier": 3,
@@ -2979,17 +3096,17 @@
         "https://nypost.com/2026/12/15/us-news/hammer-wielding-nutjob-bashes-2-strangers-in-the-head-including-inside-nyc-subway-station-cops/"
       ],
       "risk_flags": [],
-      "age_minutes": 218.2
+      "age_minutes": 223.7
     },
     {
       "id": "dff3e9e93714",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.2,
+      "urgency_score": 14.08,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.2,
+        "recency": 2.08,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3000,9 +3117,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "71019967a422",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T06:27:38Z",
-      "source_detection_latency_seconds": 13820.2,
+      "source_detection_latency_seconds": 14150.8,
       "factual_update": "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall",
       "source": "Rolling Stone",
       "source_tier": 3,
@@ -3016,17 +3133,17 @@
         "https://www.rollingstone.com/music/music-news/alanis-morissette-ex-staffer-denies-airport-drugs-hers-1235676159/"
       ],
       "risk_flags": [],
-      "age_minutes": 230.3
+      "age_minutes": 235.8
     },
     {
       "id": "82498678470d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.19,
+      "urgency_score": 14.07,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.19,
+        "recency": 2.07,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3037,9 +3154,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0904f2b8785e",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T06:27:05Z",
-      "source_detection_latency_seconds": 13853.2,
+      "source_detection_latency_seconds": 14183.8,
       "factual_update": "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom",
       "source": "Variety",
       "source_tier": 3,
@@ -3053,17 +3170,17 @@
         "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/"
       ],
       "risk_flags": [],
-      "age_minutes": 230.9
+      "age_minutes": 236.4
     },
     {
       "id": "0e5297801f0d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.12,
+      "urgency_score": 14.01,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.12,
+        "recency": 2.01,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3074,9 +3191,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a437b9f01e7b",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T06:24:14Z",
-      "source_detection_latency_seconds": 14024.2,
+      "source_detection_latency_seconds": 14354.8,
       "factual_update": "DK Metcalf ‘talking mad s–t’ to Travis Hunter after violent ‘MNF’ tussle in Jaguars-Steelers clash",
       "source": "New York Post",
       "source_tier": 3,
@@ -3090,128 +3207,17 @@
         "https://nypost.com/2026/12/15/sports/dk-metcalf-talking-mad-st-to-travis-hunter-after-violent-mnf-tussle/"
       ],
       "risk_flags": [],
-      "age_minutes": 233.7
-    },
-    {
-      "id": "276e61b49d08",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.0,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.0,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "8e78cdc3c01a",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T06:18:15Z",
-      "source_detection_latency_seconds": 14383.2,
-      "factual_update": "Luka-less Lakers continue eye-opening streak with win over Pelicans",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/15/sports/luka-less-lakers-beat-pelicans-keep-stunning-streak-alive/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/15/sports/luka-less-lakers-beat-pelicans-keep-stunning-streak-alive/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 239.7
-    },
-    {
-      "id": "1a4caf1efd76",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 13.71,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 9.71,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:56:10Z",
-      "source_detection_latency_seconds": 4908.2,
-      "factual_update": "Are there really 9 ranks of angels?",
-      "source": "The Christian Post",
-      "source_tier": 3,
-      "primary_source_link": "https://www.christianpost.com/voices/are-there-really-9-ranks-of-angels.html",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Christian Post"
-      ],
-      "corroborating_links": [
-        "https://www.christianpost.com/voices/are-there-really-9-ranks-of-angels.html"
-      ],
-      "risk_flags": [],
-      "age_minutes": 81.8
-    },
-    {
-      "id": "5c7e7f7262cf",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 9.92,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.92,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-15T10:17:58.237139Z",
-      "source_published_at": "2026-12-15T08:06:39Z",
-      "source_detection_latency_seconds": 7879.2,
-      "factual_update": "Are campus preachers 'weaponizing religion'?",
-      "source": "The Christian Post",
-      "source_tier": 3,
-      "primary_source_link": "https://www.christianpost.com/voices/are-campus-preachers-weaponizing-religion.html",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Christian Post"
-      ],
-      "corroborating_links": [
-        "https://www.christianpost.com/voices/are-campus-preachers-weaponizing-religion.html"
-      ],
-      "risk_flags": [],
-      "age_minutes": 131.3
+      "age_minutes": 239.2
     },
     {
       "id": "ba0beed8c6a8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 7.06,
+      "urgency_score": 6.89,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.06,
+        "recency": 2.89,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3222,9 +3228,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T07:00:40Z",
-      "source_detection_latency_seconds": 11838.2,
+      "source_detection_latency_seconds": 12168.8,
       "factual_update": "Responses to Jacky Liang Shames the Black Community",
       "source": "American Greatness",
       "source_tier": 3,
@@ -3238,7 +3244,7 @@
         "https://amgreatness.com/2026/12/15/responses-to-jacky-liang-shames-the-black-community/"
       ],
       "risk_flags": [],
-      "age_minutes": 197.3
+      "age_minutes": 202.8
     },
     {
       "id": "8c699b8d6fa5",
@@ -3248,7 +3254,7 @@
       "urgency_score": 0,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.06,
+        "recency": 12.36,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -3259,9 +3265,9 @@
         "risk_penalty": -35
       },
       "matched_storyline_id": "935cbaf589db",
-      "detected_at": "2026-12-15T10:17:58.237139Z",
+      "detected_at": "2026-12-15T10:23:28.810552Z",
       "source_published_at": "2026-12-15T09:25:50Z",
-      "source_detection_latency_seconds": 3128.2,
+      "source_detection_latency_seconds": 3458.8,
       "factual_update": "Mike Johnson To Deliver What Could Be Final Speech as Member of Congress on Tuesday",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -3277,12 +3283,17 @@
       "risk_flags": [
         "unconfirmed_claim"
       ],
-      "age_minutes": 52.1
+      "age_minutes": 57.6
     }
   ],
   "publication_outcomes": [
     {
-      "candidate_id": "11252af19ac6",
+      "candidate_id": "5fe55caced47",
+      "status": "published",
+      "storyline_id": "6e68307f9e39"
+    },
+    {
+      "candidate_id": "ae11a5aa4d24",
       "status": "published",
       "storyline_id": "377dc7fbc589"
     },

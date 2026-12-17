@@ -190,6 +190,26 @@ class ReviewedTimelineTests(unittest.TestCase):
         self.assertEqual(len(fixed[0]["coverage"]), 2)
         self.assertEqual(len(decisions), len(unrelated))
 
+    def test_fisa_scope_keeps_section_702_reports_without_migration(self):
+        sid = "c440810f07da"
+        config = load_config()
+        titles = ["Johnson pulls FISA vote amid Freedom Caucus revolt",
+                  "House cancels rule vote on warrantless spying",
+                  "Lawmakers debate Section 702 renewal",
+                  "House Freedom Caucus holds press conference on FISA extension"]
+        valid = [source(title, i) for i, title in enumerate(titles)]
+        unrelated = {**source("Americans Move in Search of Freedom", 4),
+                     "link": config["events"][sid]["exclude_links"][0]}
+        raw = {"id": sid, "current_title": unrelated["title"], "coverage": valid + [unrelated]}
+        before = copy.deepcopy(raw)
+        fixed, decisions = prepare_records([raw], config)
+        self.assertEqual(raw, before)
+        self.assertEqual(fixed[0]["id"], sid)
+        self.assertEqual(fixed[0]["coverage"], valid)
+        self.assertEqual(fixed[0]["current_title"], "House debate over renewing FISA Section 702")
+        self.assertEqual([d["link"] for d in decisions], [unrelated["link"]])
+        self.assertNotIn(sid, config["aliases"])
+
     def test_reviewed_alias_combines_sources_under_one_owner(self):
         config = self.config(); config['aliases'] = {'abcdef123456': SID}
         second = self.record('abcdef123456')

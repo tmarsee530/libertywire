@@ -56,6 +56,24 @@ class ReviewedTimelineTests(unittest.TestCase):
         again, _ = prepare_records(fixed, {"events": {}, "aliases": {}})
         self.assertEqual(fixed, again)
 
+    def test_fisa_scope_preserves_identity_and_raw_history(self):
+        config = load_config()
+        sid = "c440810f07da"
+        event = config["events"][sid]
+        valid = ["House debate over FISA renewal", "Freedom Caucus opposes Section 702",
+                 "House cancels vote on warrantless spying"]
+        rejected = {**source("Americans Move in Search of Freedom", 3),
+                    "link": event["exclude_links"][0]}
+        raw = {"id": sid, "current_title": rejected["title"],
+               "coverage": [source(title, n) for n, title in enumerate(valid)] + [rejected]}
+        before = copy.deepcopy(raw)
+        fixed, decisions = prepare_records([raw], config)
+        self.assertEqual(raw, before)
+        self.assertEqual(fixed[0]["id"], sid)
+        self.assertEqual(fixed[0]["current_title"], event["title"])
+        self.assertEqual(fixed[0]["coverage"], raw["coverage"][:3])
+        self.assertEqual(len(decisions), 1)
+
     def test_liang_scope_keeps_verified_links_and_rejects_adjacent_cases(self):
         config = load_config()
         first = config["events"]["35df0e9dee15"]

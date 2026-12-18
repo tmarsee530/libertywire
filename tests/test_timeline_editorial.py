@@ -210,6 +210,17 @@ class ReviewedTimelineTests(unittest.TestCase):
         self.assertEqual([d["link"] for d in decisions], [unrelated["link"]])
         self.assertNotIn(sid, config["aliases"])
 
+    def test_schools_bbc_review_matches_the_ingested_source_only(self):
+        from scripts.canonical_ownership import has_reviewed_link
+        sid = "cf0c48ecb436"
+        config = load_config()
+        reviewed = config["events"][sid]["retain_reviewed_links"]
+        self.assertNotIn(sid, config["aliases"])
+        rss = "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+        unrelated = "https://www.bbc.co.uk/news/articles/different-report?at_medium=RSS&at_campaign=rss"
+        self.assertTrue(has_reviewed_link({"sources": [{"link": rss}]}, reviewed))
+        self.assertFalse(has_reviewed_link({"sources": [{"link": unrelated}]}, reviewed))
+
     def test_reviewed_alias_combines_sources_under_one_owner(self):
         config = self.config(); config['aliases'] = {'abcdef123456': SID}
         second = self.record('abcdef123456')

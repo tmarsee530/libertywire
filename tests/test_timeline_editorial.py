@@ -221,6 +221,31 @@ class ReviewedTimelineTests(unittest.TestCase):
         self.assertTrue(has_reviewed_link({"sources": [{"link": rss}]}, reviewed))
         self.assertFalse(has_reviewed_link({"sources": [{"link": unrelated}]}, reviewed))
 
+    def test_only_murders_preserves_reviewed_show_updates(self):
+        sid = "8cedf6ee1a31"
+        config = load_config()
+        event = config["events"][sid]
+        titles = [
+            "‘Only Murders in the Building’ changes iconic intro for Season 6: See how",
+            "‘Only Murders in the Building’ boss credits Meryl Streep for Season 6 stars",
+            "Paul Rudd’s brief cameo in ‘Only Murders in the Building’ Season 6 explained",
+            "‘Only Murders in the Building’ Season 6 features cheeky NY Post cover with ‘killer’ Tina Fey",
+        ]
+        anchor = "‘Only Murders in the Building’ Season 6 character guide: Meet the new cast"
+        coverage = [dict(source(title, n), link=link)
+                    for n, (title, link) in enumerate(zip(titles, event["retain_reviewed_links"], strict=True))]
+        raw = {"id": sid, "current_title": anchor, "coverage": coverage + [
+            source(anchor, 4), source("NFL teams prepare for Sunday's games", 5)]}
+        before = copy.deepcopy(raw)
+        fixed, decisions = prepare_records([raw], config)
+        self.assertEqual(raw, before)
+        self.assertEqual([d["source_title"] for d in decisions], ["NFL teams prepare for Sunday's games"])
+        published, _, suppressed = enforce_unique_updates(fixed, set())
+        self.assertFalse(suppressed)
+        self.assertEqual(len(published[0]["updates"]), 5)
+        self.assertEqual(published[0]["id"], sid)
+        self.assertNotIn(sid, config["aliases"])
+
     def test_reviewed_alias_combines_sources_under_one_owner(self):
         config = self.config(); config['aliases'] = {'abcdef123456': SID}
         second = self.record('abcdef123456')

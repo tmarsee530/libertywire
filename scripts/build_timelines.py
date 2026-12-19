@@ -127,6 +127,27 @@ def analytics_tag():
     # Kept outside f-strings so JavaScript braces can never be interpreted by Python.
     return '<script src="/assets/timeline-growth.js?v=1" defer></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-KKT59K667B"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-KKT59K667B");</script><script src="/assets/timeline-state.js?v=4" defer></script><script src="/assets/email-opt-in.js?v=1" defer></script>'
 
+def unique_reports(update):
+    """Collapse feed aliases in cached and newly modeled publication copies."""
+    sources = []
+    seen = set()
+    for report in update.get("sources") or []:
+        link = report.get("link")
+        if not link:
+            continue
+        key = canonical_link(link)
+        if key not in seen:
+            seen.add(key)
+            sources.append(report)
+    if len(sources) == len(update.get("sources") or []):
+        return update
+    families = {family_name(s["source"]) for s in sources
+                if s.get("source") and s.get("independent", True)}
+    count = min(len(families), int(update.get("independent_source_count") or 1))
+    return {**update, "sources": sources, "source_count": len(sources),
+            "independent_source_count": count, "corroborated": count > 1}
+
+
 def source_links(update, compact=False):
     sources=update.get("sources") or [{"source":update.get("source"),"link":update.get("link"),"title":update.get("source_title")}]
     links=[]
@@ -134,8 +155,7 @@ def source_links(update, compact=False):
         link=source.get("link")
         if not link: continue
         name=source.get("source") or source_domain(link)
-        role=source.get("role") or ("primary" if index==0 else "corroborating")
-        prefix="Primary: " if index==0 else ("Confirmed by: " if role=="corroborating" else "Also reported by: ")
+        prefix="Primary: " if index==0 else "Additional coverage: "
         links.append(prefix+f'<a href="{esc(link)}" rel="noopener" target="_blank" title="{esc(source.get("title"))}">{esc(name)} ↗</a>')
     extra=max(0,len(sources)-3)
     more=f'<span>+{extra} more source{"s" if extra!=1 else ""}</span>' if extra else ""
@@ -181,7 +201,7 @@ def page(record, published_records):
         earlier_html=f'''<details class="earlier"><summary><strong>What happened earlier</strong><span>{len(earlier)} earlier development{"s" if len(earlier)!=1 else ""}</span></summary><ol class="timeline timeline-earlier" aria-label="Earlier developments, newest first">{"".join(update_html(update,True) for update in earlier)}</ol></details>'''
     current_source=(f'<a href="{esc(current.get("link"))}" rel="noopener" target="_blank">{esc(current.get("source") or source_domain(current.get("link")))} ↗</a>' if current.get("link") else "")
     current_source_count=int(current.get("independent_source_count",current.get("source_count",0)) or 0)
-    current_corroboration=f' · independently confirmed by {current_source_count} sources' if current_source_count>1 else ''
+    current_corroboration=f' · coverage from {current_source_count} publisher families' if current_source_count>1 else ''
     editorial=record.get('editorial') or {}
     guide=''
     if editorial.get('featured') and updates:
@@ -279,6 +299,7 @@ def main():
     for sid,record in by_id.items():
         if sid in aliases or (record.get("editorial") or {}).get("hold") or not eligible(record,previous_ids): continue
         model=timeline_model(record)
+        model["updates"] = [unique_reports(u) for u in model["updates"]]
         candidates.append({**record,**model})
     records,update_decisions,purity_decisions=enforce_unique_updates(candidates,current_ids)
     records=[x for x in records if x.get("updates")]

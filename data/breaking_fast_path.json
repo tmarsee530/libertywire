@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:01:54.549570Z",
+  "generated_at": "2026-12-20T08:07:46.919328Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,20 +7,20 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 66,
-    "candidate_events": 60,
-    "fast_path_events": 1,
-    "held_for_normal_path": 59,
-    "duplicate_reports_suppressed": 6,
-    "duplicate_event_rate_pct": 9.09,
-    "median_source_detection_latency_seconds": 108.5,
+    "reports_evaluated": 70,
+    "candidate_events": 63,
+    "fast_path_events": 2,
+    "held_for_normal_path": 61,
+    "duplicate_reports_suppressed": 7,
+    "duplicate_event_rate_pct": 10.0,
+    "median_source_detection_latency_seconds": 1460.4,
     "high_urgency_capture_pct": 100.0,
-    "published_fast_path_events": 0,
-    "detection_to_publication_latency_seconds": null,
+    "published_fast_path_events": 1,
+    "detection_to_publication_latency_seconds": 28.6,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 0,
+      "published": 1,
       "editorially_suppressed": 1,
       "deferred": 0,
       "missed": 0
@@ -33,10 +33,10 @@
       "path": "breaking",
       "eligible": true,
       "reason": "trusted_primary_source",
-      "urgency_score": 69.61,
+      "urgency_score": 69.47,
       "score_components": {
         "source_trust": 15,
-        "recency": 21.61,
+        "recency": 21.47,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -47,9 +47,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T08:00:06Z",
-      "source_detection_latency_seconds": 108.5,
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T08:05:20Z",
+      "source_detection_latency_seconds": 146.9,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -63,17 +63,61 @@
         "https://www.nhc.noaa.gov/"
       ],
       "risk_flags": [],
-      "age_minutes": 1.8
+      "age_minutes": 2.4
+    },
+    {
+      "id": "d072df776f0e",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 66.7,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 19.7,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 9,
+        "velocity": 8,
+        "independent_confirmations": 6,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "386a77de5583",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:21:33Z",
+      "source_detection_latency_seconds": 2773.9,
+      "factual_update": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
+      "independent_source_count": 3,
+      "trusted_independent_source_count": 2,
+      "corroborating_sources": [
+        "CBS Sports",
+        "Fox News",
+        "The Hill"
+      ],
+      "corroborating_links": [
+        "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+        "https://www.cbssports.com/college-football/news/congress-protect-college-sports-act-trump-ncaa/",
+        "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature"
+      ],
+      "risk_flags": [],
+      "age_minutes": 11.0,
+      "published_storyline_id": "386a77de5583",
+      "published_at": "2026-12-20T08:08:15.523221Z",
+      "detection_to_publication_latency_seconds": 28.6
     },
     {
       "id": "ed70d46812fb",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 58.6,
+      "urgency_score": 58.17,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.6,
+        "recency": 7.17,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -84,9 +128,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b2ae1f01c224",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:50:09Z",
-      "source_detection_latency_seconds": 7905.5,
+      "source_detection_latency_seconds": 8257.9,
       "factual_update": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
       "source": "Fox News",
       "source_tier": 2,
@@ -104,56 +148,54 @@
         "https://www.foxnews.com/outkick-sports/miami-hurricanes-overcome-controversial-calls-pull-off-dramatic-cfp-win-texas-tech"
       ],
       "risk_flags": [],
-      "age_minutes": 106.3
+      "age_minutes": 112.1
     },
     {
-      "id": "cd48f7889623",
+      "id": "9daa6325a5c1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 49.9,
+      "urgency_score": 48.53,
       "score_components": {
-        "source_trust": 10,
-        "recency": 18.9,
-        "magnitude": 0,
-        "public_safety": 0,
+        "source_trust": 2,
+        "recency": 20.53,
+        "magnitude": 12,
+        "public_safety": 5,
         "institutional_prominence": 3,
-        "velocity": 4,
+        "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
+        "existing_timeline_interest": 0,
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "386a77de5583",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T06:48:14Z",
-      "source_detection_latency_seconds": 4420.5,
-      "factual_update": "Senate passes landmark college sports bill, sending it to Trump",
-      "source": "The Hill",
-      "source_tier": 2,
-      "primary_source_link": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 1,
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T08:00:53Z",
+      "source_detection_latency_seconds": 413.9,
+      "factual_update": "UK Foreign Secretary Blows £95,481 on One-Day VIP Jet Hop, Then Issues Climate Emergency Statement",
+      "source": "National Pulse",
+      "source_tier": 3,
+      "primary_source_link": "https://thenationalpulse.com/2026/12/20/uk-foreign-secretary-blows-95481-on-one-day-vip-jet-hop-then-issues-climate-emergency-statement/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "New York Post",
-        "The Hill"
+        "National Pulse"
       ],
       "corroborating_links": [
-        "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/",
-        "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
+        "https://thenationalpulse.com/2026/12/20/uk-foreign-secretary-blows-95481-on-one-day-vip-jet-hop-then-issues-climate-emergency-statement/"
       ],
       "risk_flags": [],
-      "age_minutes": 15.2
+      "age_minutes": 6.9
     },
     {
       "id": "823266c25807",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 42.53,
+      "urgency_score": 42.16,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.53,
+        "recency": 6.16,
         "magnitude": 12,
         "public_safety": 5,
         "institutional_prominence": 3,
@@ -164,9 +206,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c653779b82d6",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:00:29Z",
-      "source_detection_latency_seconds": 7285.5,
+      "source_detection_latency_seconds": 7637.9,
       "factual_update": "FBI Issues Warning About North Korean Hackers Targeting Tech Employees",
       "source": "The Epoch Times",
       "source_tier": 3,
@@ -180,54 +222,17 @@
         "https://www.theepochtimes.com/us/fbi-issues-warning-about-north-korean-hackers-targeting-tech-employees-6139237"
       ],
       "risk_flags": [],
-      "age_minutes": 121.4
-    },
-    {
-      "id": "92fc22f69cbf",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 41.69,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 14.69,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "0f31f2bcedcd",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T07:21:33Z",
-      "source_detection_latency_seconds": 2421.5,
-      "factual_update": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature"
-      ],
-      "risk_flags": [],
-      "age_minutes": 40.4
+      "age_minutes": 127.3
     },
     {
       "id": "08d5e2cbf10d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 41.19,
+      "urgency_score": 40.9,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.19,
+        "recency": 4.9,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -238,9 +243,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a94c8a02a522",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:37:34Z",
-      "source_detection_latency_seconds": 8660.5,
+      "source_detection_latency_seconds": 9012.9,
       "factual_update": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
       "source": "BBC News",
       "source_tier": 2,
@@ -254,17 +259,17 @@
         "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 144.3
+      "age_minutes": 150.2
     },
     {
       "id": "01395124bedb",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.64,
+      "urgency_score": 38.43,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.64,
+        "recency": 3.43,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -275,9 +280,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "543b482bbb85",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:02:00Z",
-      "source_detection_latency_seconds": 10794.5,
+      "source_detection_latency_seconds": 11146.9,
       "factual_update": "World Vision brings Christmas joy to Venezuelan children displaced by earthquakes",
       "source": "The Christian Post",
       "source_tier": 3,
@@ -291,476 +296,30 @@
         "https://www.christianpost.com/news/world-vision-brings-christmas-joy-to-venezuelan-children.html"
       ],
       "risk_flags": [],
-      "age_minutes": 179.9
-    },
-    {
-      "id": "a3e494638ccf",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 37.04,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.04,
-        "magnitude": 12,
-        "public_safety": 5,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "a1b2e8ff57f6",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T05:12:23Z",
-      "source_detection_latency_seconds": 10171.5,
-      "factual_update": "Rick Pitino sees positive St. John’s signs amid Ian Jackson’s shooting slump",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/sports/rick-pitino-sees-positive-st-johns-signs-amid-ian-jacksons-shooting-slump/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/sports/rick-pitino-sees-positive-st-johns-signs-amid-ian-jacksons-shooting-slump/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 169.5
-    },
-    {
-      "id": "44b6ae3d2218",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 36.45,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 20.45,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 4,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "0636de314842",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T07:54:36Z",
-      "source_detection_latency_seconds": 438.5,
-      "factual_update": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/lifestyle/why-needoh-squishies-have-made-every-month-like-christmas-for-small-toy-stores/",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post",
-        "The Christian Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/lifestyle/why-needoh-squishies-have-made-every-month-like-christmas-for-small-toy-stores/",
-        "https://www.christianpost.com/voices/why-do-we-sing-at-christmas.html"
-      ],
-      "risk_flags": [],
-      "age_minutes": 7.3
-    },
-    {
-      "id": "ec3061e47405",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 35.53,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 8.53,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "dbf4f61c4ad5",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T06:27:11Z",
-      "source_detection_latency_seconds": 5683.5,
-      "factual_update": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "source": "NPR News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "NPR News"
-      ],
-      "corroborating_links": [
-        "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-      ],
-      "risk_flags": [],
-      "age_minutes": 94.7
-    },
-    {
-      "id": "9c095067f278",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 35.43,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.43,
-        "magnitude": 12,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "8d8a39c62bcc",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T05:21:41Z",
-      "source_detection_latency_seconds": 9613.5,
-      "factual_update": "‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is",
-      "source": "Rolling Stone",
-      "source_tier": 3,
-      "primary_source_link": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Rolling Stone"
-      ],
-      "corroborating_links": [
-        "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 160.2
-    },
-    {
-      "id": "97db785a984d",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 34.57,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 14.57,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9cb754799167",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T07:20:44Z",
-      "source_detection_latency_seconds": 2470.5,
-      "factual_update": "Haney targets Garcia unification bout after Paro win",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 41.2
-    },
-    {
-      "id": "0cadfebf1775",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 34.16,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 3.16,
-        "magnitude": 7,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "910a05a58c16",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T04:47:46Z",
-      "source_detection_latency_seconds": 11648.5,
-      "factual_update": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
-      "source": "CBS News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "CBS News"
-      ],
-      "corroborating_links": [
-        "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 194.1
-    },
-    {
-      "id": "e50a62df7837",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.81,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 5.81,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "5fa69d50b049",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T05:48:41Z",
-      "source_detection_latency_seconds": 7993.5,
-      "factual_update": "Dozens injured as Israel anti-government protests turn violent",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 133.2
-    },
-    {
-      "id": "22307fbf0005",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.78,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 13.78,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "ef8c14a721d7",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T07:15:09Z",
-      "source_detection_latency_seconds": 2805.5,
-      "factual_update": "Arizona wife sentenced to death for having ‘secret lover’ kill partner, mother-in-law: ‘Fueled by greed and sex’",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 46.8
-    },
-    {
-      "id": "4707d7e130f4",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.55,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 12.55,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "eef1219a3897",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T07:05:49Z",
-      "source_detection_latency_seconds": 3365.5,
-      "factual_update": "Ancient woodland purchase expands nature reserve",
-      "source": "BBC Science & Environment",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Science & Environment"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 56.1
-    },
-    {
-      "id": "094f5aa89545",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.2,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 12.2,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "cf00209c1a8a",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T07:02:56Z",
-      "source_detection_latency_seconds": 3538.5,
-      "factual_update": "Who am I? Plus today's other quizzes",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 59.0
-    },
-    {
-      "id": "d9410f6a0fe1",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 31.45,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.45,
-        "magnitude": 12,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "b931ba0c587f",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T04:56:43Z",
-      "source_detection_latency_seconds": 11111.5,
-      "factual_update": "Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
-      "source": "Deadline",
-      "source_tier": 3,
-      "primary_source_link": "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Deadline"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 185.2
-    },
-    {
-      "id": "1e2196ad6cdc",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 31.35,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.35,
-        "magnitude": 12,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "fdfc875bfef5",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T04:53:38Z",
-      "source_detection_latency_seconds": 11296.5,
-      "factual_update": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 188.3
+      "age_minutes": 185.8
     },
     {
       "id": "36cfedabc46b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.64,
+      "urgency_score": 37.58,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.64,
+        "recency": 17.58,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
+        "existing_timeline_interest": 8,
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "matched_storyline_id": "67afa42a96c4",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T07:45:20Z",
-      "source_detection_latency_seconds": 994.5,
+      "source_detection_latency_seconds": 1346.9,
       "factual_update": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -774,17 +333,611 @@
         "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 16.6
+      "age_minutes": 22.4
+    },
+    {
+      "id": "15cc1455d5b6",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 36.82,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 17.82,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "386a77de5583",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:46:44Z",
+      "source_detection_latency_seconds": 1262.9,
+      "factual_update": "US Senate sends college sports overhaul to Trump",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 21.0
+    },
+    {
+      "id": "a3e494638ccf",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 36.81,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 3.81,
+        "magnitude": 12,
+        "public_safety": 5,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "a1b2e8ff57f6",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T05:12:23Z",
+      "source_detection_latency_seconds": 10523.9,
+      "factual_update": "Rick Pitino sees positive St. John’s signs amid Ian Jackson’s shooting slump",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/sports/rick-pitino-sees-positive-st-johns-signs-amid-ian-jacksons-shooting-slump/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/sports/rick-pitino-sees-positive-st-johns-signs-amid-ian-jacksons-shooting-slump/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 175.4
+    },
+    {
+      "id": "eb69939af4f6",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 36.62,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.62,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 4,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "426f2af8cc2f",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T08:01:19Z",
+      "source_detection_latency_seconds": 387.9,
+      "factual_update": "Celebrity Christmas Trees 2026 ... Hollywood Gets Merry!",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/20/celebrity-christmas-tree-pictures/",
+      "independent_source_count": 2,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ",
+        "The Christian Post"
+      ],
+      "corroborating_links": [
+        "https://www.christianpost.com/voices/why-do-we-sing-at-christmas.html",
+        "https://www.tmz.com/2026/12/20/celebrity-christmas-tree-pictures/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.5
+    },
+    {
+      "id": "9c095067f278",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 35.18,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 4.18,
+        "magnitude": 12,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "8d8a39c62bcc",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T05:21:41Z",
+      "source_detection_latency_seconds": 9965.9,
+      "factual_update": "‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is",
+      "source": "Rolling Stone",
+      "source_tier": 3,
+      "primary_source_link": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Rolling Stone"
+      ],
+      "corroborating_links": [
+        "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 166.1
+    },
+    {
+      "id": "ec3061e47405",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 35.05,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 8.05,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "dbf4f61c4ad5",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T06:27:11Z",
+      "source_detection_latency_seconds": 6035.9,
+      "factual_update": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "source": "NPR News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "NPR News"
+      ],
+      "corroborating_links": [
+        "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+      ],
+      "risk_flags": [],
+      "age_minutes": 100.6
+    },
+    {
+      "id": "0cadfebf1775",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 33.98,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 2.98,
+        "magnitude": 7,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "910a05a58c16",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T04:47:46Z",
+      "source_detection_latency_seconds": 12000.9,
+      "factual_update": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 200.0
+    },
+    {
+      "id": "97db785a984d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 33.74,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 13.74,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9cb754799167",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:20:44Z",
+      "source_detection_latency_seconds": 2822.9,
+      "factual_update": "Haney targets Garcia unification bout after Paro win",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 47.0
+    },
+    {
+      "id": "e50a62df7837",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.47,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 5.47,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "5fa69d50b049",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T05:48:41Z",
+      "source_detection_latency_seconds": 8345.9,
+      "factual_update": "Dozens injured as Israel anti-government protests turn violent",
+      "source": "BBC News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC News"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 139.1
+    },
+    {
+      "id": "62a9c2af15c3",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.35,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.35,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "ad0bbf1ac134",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T08:00:00Z",
+      "source_detection_latency_seconds": 466.9,
+      "factual_update": "Dear Abby: My parents don’t give me the same support they give my siblings",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/lifestyle/dear-abby-my-parents-dont-give-me-the-same-support-they-give-my-siblings/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/lifestyle/dear-abby-my-parents-dont-give-me-the-same-support-they-give-my-siblings/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.8
+    },
+    {
+      "id": "1686888da262",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.35,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.35,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "8d8a39c62bcc",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T08:00:00Z",
+      "source_detection_latency_seconds": 466.9,
+      "factual_update": "Open Thread",
+      "source": "Reason",
+      "source_tier": 3,
+      "primary_source_link": "https://reason.com/volokh/2026/12/20/open-thread-424/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Reason"
+      ],
+      "corroborating_links": [
+        "https://reason.com/volokh/2026/12/20/open-thread-424/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.8
+    },
+    {
+      "id": "22307fbf0005",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.0,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 13.0,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "ef8c14a721d7",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:15:09Z",
+      "source_detection_latency_seconds": 3157.9,
+      "factual_update": "Arizona wife sentenced to death for having ‘secret lover’ kill partner, mother-in-law: ‘Fueled by greed and sex’",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 52.6
+    },
+    {
+      "id": "4707d7e130f4",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.84,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 11.84,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "eef1219a3897",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:05:49Z",
+      "source_detection_latency_seconds": 3717.9,
+      "factual_update": "Ancient woodland purchase expands nature reserve",
+      "source": "BBC Science & Environment",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Science & Environment"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 62.0
+    },
+    {
+      "id": "094f5aa89545",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.5,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 11.5,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "cf00209c1a8a",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:02:56Z",
+      "source_detection_latency_seconds": 3890.9,
+      "factual_update": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 64.8
+    },
+    {
+      "id": "29689ff29a30",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.28,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 19.28,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "0636de314842",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:54:36Z",
+      "source_detection_latency_seconds": 790.9,
+      "factual_update": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/lifestyle/why-needoh-squishies-have-made-every-month-like-christmas-for-small-toy-stores/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/lifestyle/why-needoh-squishies-have-made-every-month-like-christmas-for-small-toy-stores/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 13.2
+    },
+    {
+      "id": "d9410f6a0fe1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.26,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 3.26,
+        "magnitude": 12,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "b931ba0c587f",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T04:56:43Z",
+      "source_detection_latency_seconds": 11463.9,
+      "factual_update": "Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
+      "source": "Deadline",
+      "source_tier": 3,
+      "primary_source_link": "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Deadline"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 191.1
+    },
+    {
+      "id": "1e2196ad6cdc",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.16,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 3.16,
+        "magnitude": 12,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "fdfc875bfef5",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T04:53:38Z",
+      "source_detection_latency_seconds": 11648.9,
+      "factual_update": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 194.1
     },
     {
       "id": "c5b23b5f7ae7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.17,
+      "urgency_score": 29.13,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.17,
+        "recency": 17.13,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -795,9 +948,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d10cbb37f61e",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T07:42:46Z",
-      "source_detection_latency_seconds": 1148.5,
+      "source_detection_latency_seconds": 1500.9,
       "factual_update": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
       "source": "New York Post",
       "source_tier": 3,
@@ -811,17 +964,17 @@
         "https://nypost.com/2026/12/20/media/charlie-sheen-eyes-escape-from-california-over-rampant-crime-and-soaring-taxes/"
       ],
       "risk_flags": [],
-      "age_minutes": 19.1
+      "age_minutes": 25.0
     },
     {
       "id": "bce401613bbc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.47,
+      "urgency_score": 28.93,
       "score_components": {
         "source_trust": 10,
-        "recency": 9.47,
+        "recency": 8.93,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -832,9 +985,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a7ee94df3b52",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:37:35Z",
-      "source_detection_latency_seconds": 5059.5,
+      "source_detection_latency_seconds": 5411.9,
       "factual_update": "Man Utd's January signings need 'mentality for a relegation battle'",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -848,17 +1001,17 @@
         "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 84.3
+      "age_minutes": 90.2
     },
     {
       "id": "50c195a3e144",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.42,
+      "urgency_score": 28.88,
       "score_components": {
         "source_trust": 10,
-        "recency": 9.42,
+        "recency": 8.88,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -869,9 +1022,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c250c6a3db69",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:37:04Z",
-      "source_detection_latency_seconds": 5090.5,
+      "source_detection_latency_seconds": 5442.9,
       "factual_update": "Serbia seeks international help in explosives blast probe",
       "source": "CBS News",
       "source_tier": 2,
@@ -885,54 +1038,17 @@
         "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
       ],
       "risk_flags": [],
-      "age_minutes": 84.8
-    },
-    {
-      "id": "22a81df1db70",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.32,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 17.32,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "32ffd3d1e1c9",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T07:37:59Z",
-      "source_detection_latency_seconds": 1435.5,
-      "factual_update": "‘SNL’: Timothée Chalamet’s SoundCloud Rapper’s Acting Career Takes Off Disturbingly Quickly",
-      "source": "Rolling Stone",
-      "source_tier": 3,
-      "primary_source_link": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-timothee-chalamet-soundcloud-rapper-acting-pete-davidson-colman-domingo-1235680125/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Rolling Stone"
-      ],
-      "corroborating_links": [
-        "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-timothee-chalamet-soundcloud-rapper-acting-pete-davidson-colman-domingo-1235680125/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 23.9
+      "age_minutes": 90.7
     },
     {
       "id": "eea94a2c58bf",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.75,
+      "urgency_score": 28.54,
       "score_components": {
         "source_trust": 15,
-        "recency": 3.75,
+        "recency": 3.54,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -943,9 +1059,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ffb32ba35c6f",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:05:00Z",
-      "source_detection_latency_seconds": 10614.5,
+      "source_detection_latency_seconds": 10966.9,
       "factual_update": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "source": "NASA News",
       "source_tier": 1,
@@ -959,17 +1075,54 @@
         "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
       ],
       "risk_flags": [],
-      "age_minutes": 176.9
+      "age_minutes": 182.8
+    },
+    {
+      "id": "22a81df1db70",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 28.33,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 16.33,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "32ffd3d1e1c9",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:37:59Z",
+      "source_detection_latency_seconds": 1787.9,
+      "factual_update": "‘SNL’: Timothée Chalamet’s SoundCloud Rapper’s Acting Career Takes Off Disturbingly Quickly",
+      "source": "Rolling Stone",
+      "source_tier": 3,
+      "primary_source_link": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-timothee-chalamet-soundcloud-rapper-acting-pete-davidson-colman-domingo-1235680125/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Rolling Stone"
+      ],
+      "corroborating_links": [
+        "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-timothee-chalamet-soundcloud-rapper-acting-pete-davidson-colman-domingo-1235680125/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 29.8
     },
     {
       "id": "183fa84cf85d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.26,
+      "urgency_score": 27.79,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.26,
+        "recency": 7.79,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -980,9 +1133,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2f34da09d2f9",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:23:59Z",
-      "source_detection_latency_seconds": 5875.5,
+      "source_detection_latency_seconds": 6227.9,
       "factual_update": "The team established on Zoom with play-off dreams",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -996,17 +1149,17 @@
         "https://www.bbc.co.uk/sport/rugby-union/articles/cm4gng7prw11o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 97.9
+      "age_minutes": 103.8
     },
     {
       "id": "b2e10eb49114",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.95,
+      "urgency_score": 27.73,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.95,
+        "recency": 3.73,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1017,9 +1170,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1c1d694dbc7e",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:10:17Z",
-      "source_detection_latency_seconds": 10297.5,
+      "source_detection_latency_seconds": 10649.9,
       "factual_update": "Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot",
       "source": "Fox News",
       "source_tier": 2,
@@ -1035,17 +1188,17 @@
         "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot"
       ],
       "risk_flags": [],
-      "age_minutes": 171.6
+      "age_minutes": 177.5
     },
     {
       "id": "7ffd9b4caf57",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.06,
+      "urgency_score": 26.65,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.06,
+        "recency": 6.65,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1056,9 +1209,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2c7375acb10b",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:08:12Z",
-      "source_detection_latency_seconds": 6822.5,
+      "source_detection_latency_seconds": 7174.9,
       "factual_update": "'I don't bounce any more' - Whitaker still jumping at 71",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1072,17 +1225,17 @@
         "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 113.7
+      "age_minutes": 119.6
     },
     {
       "id": "68bf3e656500",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.36,
+      "urgency_score": 25.55,
       "score_components": {
         "source_trust": 2,
-        "recency": 14.36,
+        "recency": 13.55,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1093,9 +1246,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ab3eed529782",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T07:19:17Z",
-      "source_detection_latency_seconds": 2557.5,
+      "source_detection_latency_seconds": 2909.9,
       "factual_update": "Utah ski town slams parking offenders with steep fines: ‘Need to feel the pain’",
       "source": "New York Post",
       "source_tier": 3,
@@ -1109,128 +1262,17 @@
         "https://nypost.com/2026/12/20/us-news/utah-ski-town-slams-parking-offenders-with-steep-fines/"
       ],
       "risk_flags": [],
-      "age_minutes": 42.6
-    },
-    {
-      "id": "62a9c2af15c3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.58,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.58,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T08:00:00Z",
-      "source_detection_latency_seconds": 114.5,
-      "factual_update": "Dear Abby: My parents don’t give me the same support they give my siblings",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/lifestyle/dear-abby-my-parents-dont-give-me-the-same-support-they-give-my-siblings/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/lifestyle/dear-abby-my-parents-dont-give-me-the-same-support-they-give-my-siblings/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 1.9
-    },
-    {
-      "id": "86857d0c37db",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.94,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.94,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "49c76c2474aa",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T07:00:47Z",
-      "source_detection_latency_seconds": 3667.5,
-      "factual_update": "Non-MAGA GOPers Use the Midterms to Push Amnesty, Mass Immigration",
-      "source": "American Greatness",
-      "source_tier": 3,
-      "primary_source_link": "https://amgreatness.com/2026/12/20/non-maga-gopers-use-the-midterms-to-push-amnesty-mass-immigration/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Greatness"
-      ],
-      "corroborating_links": [
-        "https://amgreatness.com/2026/12/20/non-maga-gopers-use-the-midterms-to-push-amnesty-mass-immigration/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 61.1
-    },
-    {
-      "id": "174c21d17d6c",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.93,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.93,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "2b3cde30e8c1",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T07:00:41Z",
-      "source_detection_latency_seconds": 3673.5,
-      "factual_update": "Saving Democracy From the Voters",
-      "source": "American Greatness",
-      "source_tier": 3,
-      "primary_source_link": "https://amgreatness.com/2026/12/20/saving-democracy-from-the-voters/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Greatness"
-      ],
-      "corroborating_links": [
-        "https://amgreatness.com/2026/12/20/saving-democracy-from-the-voters/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 61.2
+      "age_minutes": 48.5
     },
     {
       "id": "d9c3f00887b9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.65,
+      "urgency_score": 23.45,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.65,
+        "recency": 3.45,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1241,9 +1283,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7b700c7cfd54",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:02:24Z",
-      "source_detection_latency_seconds": 10770.5,
+      "source_detection_latency_seconds": 11122.9,
       "factual_update": "This week on \"Sunday Morning\" (Dec. 20)",
       "source": "CBS News",
       "source_tier": 2,
@@ -1257,17 +1299,91 @@
         "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 179.5
+      "age_minutes": 185.4
+    },
+    {
+      "id": "86857d0c37db",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.26,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.26,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "49c76c2474aa",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:00:47Z",
+      "source_detection_latency_seconds": 4019.9,
+      "factual_update": "Non-MAGA GOPers Use the Midterms to Push Amnesty, Mass Immigration",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/20/non-maga-gopers-use-the-midterms-to-push-amnesty-mass-immigration/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/20/non-maga-gopers-use-the-midterms-to-push-amnesty-mass-immigration/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 67.0
+    },
+    {
+      "id": "174c21d17d6c",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.25,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.25,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2b3cde30e8c1",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T07:00:41Z",
+      "source_detection_latency_seconds": 4025.9,
+      "factual_update": "Saving Democracy From the Voters",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/20/saving-democracy-from-the-voters/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/20/saving-democracy-from-the-voters/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 67.1
     },
     {
       "id": "e5ce6aa45bf2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.75,
+      "urgency_score": 22.54,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.75,
+        "recency": 3.54,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -1278,9 +1394,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4fb2d9507e7c",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:05:00Z",
-      "source_detection_latency_seconds": 10614.5,
+      "source_detection_latency_seconds": 10966.9,
       "factual_update": "Ken Adelman’s Reagan Presidential Library Cakewalk",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -1294,17 +1410,17 @@
         "https://www.theamericanconservative.com/ken-adelmans-reagan-presidential-library-cakewalk/"
       ],
       "risk_flags": [],
-      "age_minutes": 176.9
+      "age_minutes": 182.8
     },
     {
       "id": "254428f786b8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.29,
+      "urgency_score": 22.16,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.29,
+        "recency": 2.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1315,9 +1431,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fb6f8a1a293c",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T04:15:50Z",
-      "source_detection_latency_seconds": 13564.5,
+      "source_detection_latency_seconds": 13916.9,
       "factual_update": "Homan vows ICE will step up arrests next year: ‘You ain’t seen s— yet’",
       "source": "The Hill",
       "source_tier": 2,
@@ -1331,17 +1447,17 @@
         "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/"
       ],
       "risk_flags": [],
-      "age_minutes": 226.1
+      "age_minutes": 231.9
     },
     {
       "id": "41b01f79cffc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.28,
+      "urgency_score": 22.15,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.28,
+        "recency": 2.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1352,9 +1468,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "43d561c26b51",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T04:15:07Z",
-      "source_detection_latency_seconds": 13607.5,
+      "source_detection_latency_seconds": 13959.9,
       "factual_update": "Vance calls out hecklers as he's booed at conservative conference",
       "source": "BBC News",
       "source_tier": 2,
@@ -1368,17 +1484,17 @@
         "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 226.8
+      "age_minutes": 232.7
     },
     {
       "id": "a285b102e124",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.86,
+      "urgency_score": 21.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.86,
+        "recency": 9.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1389,9 +1505,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "448ae4796da5",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:41:37Z",
-      "source_detection_latency_seconds": 4817.5,
+      "source_detection_latency_seconds": 5169.9,
       "factual_update": "Ruben Prey finally has his St. John’s breakout — with a big compliment from DePaul coach",
       "source": "New York Post",
       "source_tier": 3,
@@ -1405,17 +1521,17 @@
         "https://nypost.com/2026/12/20/sports/ruben-prey-finally-has-his-st-johns-breakout-against-depaul/"
       ],
       "risk_flags": [],
-      "age_minutes": 80.3
+      "age_minutes": 86.2
     },
     {
       "id": "d795388a899f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.64,
+      "urgency_score": 20.14,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.64,
+        "recency": 8.14,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1426,9 +1542,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "016a4086e369",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:28:24Z",
-      "source_detection_latency_seconds": 5610.5,
+      "source_detection_latency_seconds": 5962.9,
       "factual_update": "Thomas Castellanos gets yet another controversial call after week of CFP eligibility turmoil",
       "source": "New York Post",
       "source_tier": 3,
@@ -1442,17 +1558,17 @@
         "https://nypost.com/2026/12/20/sports/texas-techs-thomas-castellanos-gets-yet-another-controversial-call-after-cfp-eligibility-turmoil/"
       ],
       "risk_flags": [],
-      "age_minutes": 93.5
+      "age_minutes": 99.4
     },
     {
       "id": "de6349a7dff3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.33,
+      "urgency_score": 19.85,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.33,
+        "recency": 7.85,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1463,9 +1579,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fb88882357af",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:24:45Z",
-      "source_detection_latency_seconds": 5829.5,
+      "source_detection_latency_seconds": 6181.9,
       "factual_update": "SNL’s Tucker Carlson Rages at ‘Anti-Capitalist Person of Color’: The Grinch",
       "source": "Rolling Stone",
       "source_tier": 3,
@@ -1479,17 +1595,17 @@
         "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-tucker-carlson-rages-christmas-grinch-1235680121/"
       ],
       "risk_flags": [],
-      "age_minutes": 97.2
+      "age_minutes": 103.0
     },
     {
       "id": "7f1a8f9074ba",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.06,
+      "urgency_score": 19.83,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.06,
+        "recency": 3.83,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1500,9 +1616,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5b8a985f3157",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:12:52Z",
-      "source_detection_latency_seconds": 10142.5,
+      "source_detection_latency_seconds": 10494.9,
       "factual_update": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
       "source": "Variety",
       "source_tier": 3,
@@ -1518,17 +1634,17 @@
         "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/"
       ],
       "risk_flags": [],
-      "age_minutes": 169.0
+      "age_minutes": 174.9
     },
     {
       "id": "a966284efce1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.79,
+      "urgency_score": 19.35,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.79,
+        "recency": 7.35,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1539,9 +1655,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4fa04cd8a10b",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:18:08Z",
-      "source_detection_latency_seconds": 6226.5,
+      "source_detection_latency_seconds": 6578.9,
       "factual_update": "What's next for Texas Tech after heartbreaking loss? QB pursuit, defensive upgrades headline offseason needs",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1555,17 +1671,17 @@
         "https://www.cbssports.com/college-football/news/texas-tech-heartbreaking-qb-pursuit-defensive-upgrades-offseason-needs/"
       ],
       "risk_flags": [],
-      "age_minutes": 103.8
+      "age_minutes": 109.6
     },
     {
       "id": "759cb2de991f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.3,
+      "urgency_score": 18.89,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.3,
+        "recency": 6.89,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1576,9 +1692,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6d3927cb0b63",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:11:39Z",
-      "source_detection_latency_seconds": 6615.5,
+      "source_detection_latency_seconds": 6967.9,
       "factual_update": "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”",
       "source": "Deadline",
       "source_tier": 3,
@@ -1592,47 +1708,10 @@
         "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/"
       ],
       "risk_flags": [],
-      "age_minutes": 110.3
+      "age_minutes": 116.1
     },
     {
       "id": "fe494926633e",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 19.02,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 7.02,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "5d2d6e5ac026",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
-      "source_published_at": "2026-12-20T06:07:43Z",
-      "source_detection_latency_seconds": 6851.5,
-      "factual_update": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 114.2
-    },
-    {
-      "id": "cb468fe2a6e9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -1649,10 +1728,47 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "5d2d6e5ac026",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
+      "source_published_at": "2026-12-20T06:07:43Z",
+      "source_detection_latency_seconds": 7203.9,
+      "factual_update": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 120.1
+    },
+    {
+      "id": "cb468fe2a6e9",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 18.25,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 6.25,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "d725c2482efa",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:01:53Z",
-      "source_detection_latency_seconds": 7201.5,
+      "source_detection_latency_seconds": 7553.9,
       "factual_update": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1666,17 +1782,17 @@
         "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 120.0
+      "age_minutes": 125.9
     },
     {
       "id": "f06eeaed74a6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.52,
+      "urgency_score": 18.15,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.52,
+        "recency": 6.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1687,9 +1803,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3f4429c89a0d",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:00:17Z",
-      "source_detection_latency_seconds": 7297.5,
+      "source_detection_latency_seconds": 7649.9,
       "factual_update": "Prisco's Week 15 NFL picks: Vikings tackle Lions in NFC North showdown, Rams edge Cowboys",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1703,17 +1819,17 @@
         "https://www.cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions/"
       ],
       "risk_flags": [],
-      "age_minutes": 121.6
+      "age_minutes": 127.5
     },
     {
       "id": "f627a6ca987c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.51,
+      "urgency_score": 18.14,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.51,
+        "recency": 6.14,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1724,9 +1840,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c4b0ce0a03f4",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T06:00:12Z",
-      "source_detection_latency_seconds": 7302.5,
+      "source_detection_latency_seconds": 7654.9,
       "factual_update": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
       "source": "Deadline",
       "source_tier": 3,
@@ -1740,17 +1856,17 @@
         "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/"
       ],
       "risk_flags": [],
-      "age_minutes": 121.7
+      "age_minutes": 127.6
     },
     {
       "id": "9c825614cd89",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.72,
+      "urgency_score": 17.39,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.72,
+        "recency": 5.39,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1761,9 +1877,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "13411554ce37",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:47:11Z",
-      "source_detection_latency_seconds": 8083.5,
+      "source_detection_latency_seconds": 8435.9,
       "factual_update": "Miami overcomes controversial calls to beat Texas Tech in wild College Football Playoff finish",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1777,17 +1893,17 @@
         "https://www.cbssports.com/college-football/news/miami-overcomes-controversial-calls-beat-texas-tech-college-football-playoff/"
       ],
       "risk_flags": [],
-      "age_minutes": 134.7
+      "age_minutes": 140.6
     },
     {
       "id": "d7de14bf34ef",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.53,
+      "urgency_score": 17.21,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.53,
+        "recency": 5.21,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1798,9 +1914,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d2135511fff5",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:43:44Z",
-      "source_detection_latency_seconds": 8290.5,
+      "source_detection_latency_seconds": 8642.9,
       "factual_update": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
       "source": "Variety",
       "source_tier": 3,
@@ -1814,17 +1930,17 @@
         "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/"
       ],
       "risk_flags": [],
-      "age_minutes": 138.2
+      "age_minutes": 144.0
     },
     {
       "id": "e315444c6030",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.87,
+      "urgency_score": 16.59,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.87,
+        "recency": 4.59,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1835,9 +1951,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "77e728a9ceff",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:31:02Z",
-      "source_detection_latency_seconds": 9052.5,
+      "source_detection_latency_seconds": 9404.9,
       "factual_update": "Devin Haney vs. Liam Paro results: American unifies welterweight titles with dominant showing",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1851,17 +1967,17 @@
         "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-results-winner-welterweight-titles/"
       ],
       "risk_flags": [],
-      "age_minutes": 150.9
+      "age_minutes": 156.7
     },
     {
       "id": "8dda08e24d01",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.75,
+      "urgency_score": 16.48,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.75,
+        "recency": 4.48,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1872,9 +1988,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3b0371ff2558",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:28:42Z",
-      "source_detection_latency_seconds": 9192.5,
+      "source_detection_latency_seconds": 9544.9,
       "factual_update": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1888,17 +2004,17 @@
         "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
       ],
       "risk_flags": [],
-      "age_minutes": 153.2
+      "age_minutes": 159.1
     },
     {
       "id": "045c14ae8271",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.58,
+      "urgency_score": 16.32,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.58,
+        "recency": 4.32,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1909,9 +2025,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f4d1ccb5eca7",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:25:00Z",
-      "source_detection_latency_seconds": 9414.5,
+      "source_detection_latency_seconds": 9766.9,
       "factual_update": "Cowboys vs. Rams prediction, best bet: Sean McVay outwits Brian Schottenheimer",
       "source": "New York Post",
       "source_tier": 3,
@@ -1925,17 +2041,17 @@
         "https://nypost.com/2026/12/20/betting/cowboys-vs-rams-prediction-nfl-week-15-odds-picks-best-bets/"
       ],
       "risk_flags": [],
-      "age_minutes": 156.9
+      "age_minutes": 162.8
     },
     {
       "id": "5522b926b663",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.93,
+      "urgency_score": 15.71,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.93,
+        "recency": 3.71,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1946,9 +2062,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:09:47Z",
-      "source_detection_latency_seconds": 10327.5,
+      "source_detection_latency_seconds": 10679.9,
       "factual_update": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
       "source": "Fox News",
       "source_tier": 2,
@@ -1962,17 +2078,17 @@
         "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash"
       ],
       "risk_flags": [],
-      "age_minutes": 172.1
+      "age_minutes": 178.0
     },
     {
       "id": "307a28c30bd9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.7,
+      "urgency_score": 15.49,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.7,
+        "recency": 3.49,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1983,9 +2099,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fbce7766c8da",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:03:46Z",
-      "source_detection_latency_seconds": 10688.5,
+      "source_detection_latency_seconds": 11040.9,
       "factual_update": "Travel: A long weekend in Washington’s Snohomish County",
       "source": "The Christian Post",
       "source_tier": 3,
@@ -1999,17 +2115,17 @@
         "https://www.christianpost.com/news/travel-a-long-weekend-in-washingtons-snohomish-county.html"
       ],
       "risk_flags": [],
-      "age_minutes": 178.1
+      "age_minutes": 184.0
     },
     {
       "id": "f1499972d7dd",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.68,
+      "urgency_score": 15.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.68,
+        "recency": 3.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2020,9 +2136,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ecf8139513f7",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:03:00Z",
-      "source_detection_latency_seconds": 10734.5,
+      "source_detection_latency_seconds": 11086.9,
       "factual_update": "Bankrupt Parenting",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -2036,17 +2152,17 @@
         "https://www.theamericanconservative.com/bankrupt-parenting/"
       ],
       "risk_flags": [],
-      "age_minutes": 178.9
+      "age_minutes": 184.8
     },
     {
       "id": "6b2cbb89c7a5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.61,
+      "urgency_score": 15.41,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.61,
+        "recency": 3.41,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2057,9 +2173,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7704fbcd5b18",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:01:16Z",
-      "source_detection_latency_seconds": 10838.5,
+      "source_detection_latency_seconds": 11190.9,
       "factual_update": "Ukraine's Christmas truce isn't peace. Russia knows it",
       "source": "The Christian Post",
       "source_tier": 3,
@@ -2073,17 +2189,17 @@
         "https://www.christianpost.com/voices/ukraines-christmas-truce-isnt-peace-russia-knows-it.html"
       ],
       "risk_flags": [],
-      "age_minutes": 180.6
+      "age_minutes": 186.5
     },
     {
       "id": "6509643d5a96",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.6,
+      "urgency_score": 15.4,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.6,
+        "recency": 3.4,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2094,9 +2210,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "205b207564d7",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:01:00Z",
-      "source_detection_latency_seconds": 10854.5,
+      "source_detection_latency_seconds": 11206.9,
       "factual_update": "Mearsheimer Shows Realism and Morality Are Not Incompatible",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -2110,17 +2226,17 @@
         "https://www.theamericanconservative.com/mearsheimer-shows-realism-and-morality-are-not-incompatible/"
       ],
       "risk_flags": [],
-      "age_minutes": 180.9
+      "age_minutes": 186.8
     },
     {
       "id": "9f89f8496efe",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.6,
+      "urgency_score": 15.39,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.6,
+        "recency": 3.39,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2131,9 +2247,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2c51efcdd694",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T05:00:47Z",
-      "source_detection_latency_seconds": 10867.5,
+      "source_detection_latency_seconds": 11219.9,
       "factual_update": "NFL Week 15 expert picks, best bets, odds: Will Vikings get revenge vs. Lions? Take Browns over Giants?",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2147,17 +2263,17 @@
         "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/"
       ],
       "risk_flags": [],
-      "age_minutes": 181.1
+      "age_minutes": 187.0
     },
     {
       "id": "b06f1913f7b3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.92,
+      "urgency_score": 14.75,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.92,
+        "recency": 2.75,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2168,9 +2284,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e5bb7c897afa",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T04:40:00Z",
-      "source_detection_latency_seconds": 12114.5,
+      "source_detection_latency_seconds": 12466.9,
       "factual_update": "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
       "source": "Variety",
       "source_tier": 3,
@@ -2184,17 +2300,17 @@
         "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/"
       ],
       "risk_flags": [],
-      "age_minutes": 201.9
+      "age_minutes": 207.8
     },
     {
       "id": "84cf131c6b89",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.48,
+      "urgency_score": 14.34,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.48,
+        "recency": 2.34,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2205,9 +2321,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d2cd8ac7ad30",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T04:23:42Z",
-      "source_detection_latency_seconds": 13092.5,
+      "source_detection_latency_seconds": 13444.9,
       "factual_update": "Jennifer Lopez's Ex Casper Smart Arrested for Alleged Domestic Violence",
       "source": "TMZ",
       "source_tier": 3,
@@ -2221,17 +2337,17 @@
         "https://www.tmz.com/2026/12/19/jennifer-lopez-ex-casper-smart-arrested/"
       ],
       "risk_flags": [],
-      "age_minutes": 218.2
+      "age_minutes": 224.1
     },
     {
       "id": "49fe682fe99a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.3,
+      "urgency_score": 14.17,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.3,
+        "recency": 2.17,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2242,9 +2358,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5ccba633fab5",
-      "detected_at": "2026-12-20T08:01:54.549570Z",
+      "detected_at": "2026-12-20T08:07:46.919328Z",
       "source_published_at": "2026-12-20T04:15:58Z",
-      "source_detection_latency_seconds": 13556.5,
+      "source_detection_latency_seconds": 13908.9,
       "factual_update": "Pete DeBoer says Islanders power-play metrics look good — even if results are only coming now",
       "source": "New York Post",
       "source_tier": 3,
@@ -2258,7 +2374,7 @@
         "https://nypost.com/2026/12/19/sports/pete-deboer-says-islanders-power-play-metrics-look-good-despite-results/"
       ],
       "risk_flags": [],
-      "age_minutes": 225.9
+      "age_minutes": 231.8
     }
   ],
   "publication_outcomes": [
@@ -2267,6 +2383,11 @@
       "status": "editorially_suppressed",
       "storyline_id": "be4277647f2b",
       "reason": "insufficient_material_developments,insufficient_independent_sources,insufficient_coverage"
+    },
+    {
+      "candidate_id": "d072df776f0e",
+      "status": "published",
+      "storyline_id": "386a77de5583"
     }
   ]
 }

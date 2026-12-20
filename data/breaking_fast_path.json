@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:23:10.900082Z",
+  "generated_at": "2026-12-20T09:28:19.287109Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,20 +7,20 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 67,
-    "candidate_events": 59,
-    "fast_path_events": 1,
-    "held_for_normal_path": 58,
-    "duplicate_reports_suppressed": 8,
-    "duplicate_event_rate_pct": 11.94,
-    "median_source_detection_latency_seconds": 176.9,
+    "reports_evaluated": 71,
+    "candidate_events": 61,
+    "fast_path_events": 2,
+    "held_for_normal_path": 59,
+    "duplicate_reports_suppressed": 10,
+    "duplicate_event_rate_pct": 14.08,
+    "median_source_detection_latency_seconds": 1750.8,
     "high_urgency_capture_pct": 100.0,
-    "published_fast_path_events": 0,
-    "detection_to_publication_latency_seconds": null,
+    "published_fast_path_events": 1,
+    "detection_to_publication_latency_seconds": 25.2,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 0,
+      "published": 1,
       "editorially_suppressed": 1,
       "deferred": 0,
       "missed": 0
@@ -33,10 +33,10 @@
       "path": "breaking",
       "eligible": true,
       "reason": "trusted_primary_source",
-      "urgency_score": 69.36,
+      "urgency_score": 68.29,
       "score_components": {
         "source_trust": 15,
-        "recency": 21.36,
+        "recency": 20.29,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -47,9 +47,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T09:20:14Z",
-      "source_detection_latency_seconds": 176.9,
+      "source_detection_latency_seconds": 485.3,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -63,17 +63,17 @@
         "https://www.nhc.noaa.gov/"
       ],
       "risk_flags": [],
-      "age_minutes": 2.9
+      "age_minutes": 8.1
     },
     {
-      "id": "d1c09f688afe",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 59.01,
+      "id": "7c605564d9ed",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 65.77,
       "score_components": {
         "source_trust": 10,
-        "recency": 14.01,
+        "recency": 20.77,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -84,21 +84,23 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "386a77de5583",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T08:38:03Z",
-      "source_detection_latency_seconds": 2707.9,
+      "source_detection_latency_seconds": 3016.3,
       "factual_update": "Senate sinks $1.15 trillion defense bill",
       "source": "The Hill",
       "source_tier": 2,
       "primary_source_link": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
-      "independent_source_count": 3,
+      "independent_source_count": 4,
       "trusted_independent_source_count": 2,
       "corroborating_sources": [
+        "American Greatness",
         "Fox News",
         "New York Post",
         "The Hill"
       ],
       "corroborating_links": [
+        "https://amgreatness.com/2026/12/20/senate-gop-confirms-103-trump-nominees-in-one-vote-before-democrats-take-over/",
         "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/",
         "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
         "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
@@ -107,17 +109,61 @@
         "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature"
       ],
       "risk_flags": [],
-      "age_minutes": 45.1
+      "age_minutes": 5.8,
+      "published_storyline_id": "386a77de5583",
+      "published_at": "2026-12-20T09:28:44.477183Z",
+      "detection_to_publication_latency_seconds": 25.2
+    },
+    {
+      "id": "30fb332704c9",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 64.67,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.67,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 6,
+        "velocity": 8,
+        "independent_confirmations": 6,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "0f31f2bcedcd",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:22:04Z",
+      "source_detection_latency_seconds": 375.3,
+      "factual_update": "Congress approves sweeping overhaul of college sports",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+      "independent_source_count": 3,
+      "trusted_independent_source_count": 2,
+      "corroborating_sources": [
+        "CBS News",
+        "CBS Sports",
+        "NPR News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+        "https://www.cbssports.com/college-football/news/congress-protect-college-sports-act-trump-ncaa/",
+        "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.3
     },
     {
       "id": "ed70d46812fb",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 54.37,
+      "urgency_score": 54.2,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.37,
+        "recency": 3.2,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -128,9 +174,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b2ae1f01c224",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T05:50:09Z",
-      "source_detection_latency_seconds": 12781.9,
+      "source_detection_latency_seconds": 13090.3,
       "factual_update": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
       "source": "Fox News",
       "source_tier": 2,
@@ -148,17 +194,17 @@
         "https://www.foxnews.com/outkick-sports/miami-hurricanes-overcome-controversial-calls-pull-off-dramatic-cfp-win-texas-tech"
       ],
       "risk_flags": [],
-      "age_minutes": 187.5
+      "age_minutes": 192.7
     },
     {
       "id": "3e8ba0b3b212",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 49.65,
+      "urgency_score": 48.92,
       "score_components": {
         "source_trust": 10,
-        "recency": 14.65,
+        "recency": 13.92,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -169,9 +215,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "af9ced55ef55",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T08:42:31Z",
-      "source_detection_latency_seconds": 2439.9,
+      "source_detection_latency_seconds": 2748.3,
       "factual_update": "Romania accuses Russia of attacking its ships, shoots down drone",
       "source": "CBS News",
       "source_tier": 2,
@@ -185,56 +231,54 @@
         "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
       ],
       "risk_flags": [],
-      "age_minutes": 40.7
+      "age_minutes": 45.8
     },
     {
-      "id": "1d14f7a4c492",
+      "id": "e50a62df7837",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 46.56,
+      "urgency_score": 48.17,
       "score_components": {
         "source_trust": 10,
-        "recency": 12.56,
+        "recency": 21.17,
         "magnitude": 0,
         "public_safety": 0,
-        "institutional_prominence": 6,
-        "velocity": 4,
+        "institutional_prominence": 3,
+        "velocity": 0,
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "0f31f2bcedcd",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T08:27:10Z",
-      "source_detection_latency_seconds": 3360.9,
-      "factual_update": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "source": "NPR News",
+      "matched_storyline_id": "5fa69d50b049",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:24:29Z",
+      "source_detection_latency_seconds": 230.3,
+      "factual_update": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "source": "BBC News",
       "source_tier": 2,
-      "primary_source_link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-      "independent_source_count": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
-        "CBS Sports",
-        "NPR News"
+        "BBC News"
       ],
       "corroborating_links": [
-        "https://www.cbssports.com/college-football/news/congress-protect-college-sports-act-trump-ncaa/",
-        "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+        "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 56.0
+      "age_minutes": 3.8
     },
     {
       "id": "9daa6325a5c1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 45.66,
+      "urgency_score": 45.18,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.66,
+        "recency": 9.18,
         "magnitude": 12,
         "public_safety": 5,
         "institutional_prominence": 3,
@@ -245,9 +289,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c6c8c316bfb9",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T08:00:53Z",
-      "source_detection_latency_seconds": 4937.9,
+      "source_detection_latency_seconds": 5246.3,
       "factual_update": "UK Foreign Secretary Blows £95,481 on One-Day VIP Jet Hop, Then Issues Climate Emergency Statement",
       "source": "National Pulse",
       "source_tier": 3,
@@ -261,54 +305,17 @@
         "https://thenationalpulse.com/2026/12/20/uk-foreign-secretary-blows-95481-on-one-day-vip-jet-hop-then-issues-climate-emergency-statement/"
       ],
       "risk_flags": [],
-      "age_minutes": 82.3
+      "age_minutes": 87.4
     },
     {
-      "id": "aa4576b9b719",
+      "id": "56c7987a4db1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.07,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.07,
-        "magnitude": 11,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "ed564afa0e91",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T05:26:43Z",
-      "source_detection_latency_seconds": 14187.9,
-      "factual_update": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 236.5
-    },
-    {
-      "id": "2d1352ddda78",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 39.45,
+      "urgency_score": 42.76,
       "score_components": {
         "source_trust": 2,
-        "recency": 17.45,
+        "recency": 20.76,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 6,
@@ -318,34 +325,108 @@
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "96afe93af00b",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T09:00:00Z",
-      "source_detection_latency_seconds": 1390.9,
-      "factual_update": "Supreme Court Is Likely Destination for Trump’s Opposition to Epstein Transparency Law",
-      "source": "The New York Sun",
+      "matched_storyline_id": "dbe115f87dce",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:22:30Z",
+      "source_detection_latency_seconds": 349.3,
+      "factual_update": "Ohio Supreme Court Upholds Ban on Puberty Blockers and Hormones for Minors",
+      "source": "American Greatness",
       "source_tier": 3,
-      "primary_source_link": "https://www.nysun.com/article/supreme-court-is-likely-destination-for-trumps-opposition-to-epstein-transparency-law",
+      "primary_source_link": "https://amgreatness.com/2026/12/20/ohio-supreme-court-upholds-ban-on-puberty-blockers-and-hormones-for-minors/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "The New York Sun"
+        "American Greatness"
       ],
       "corroborating_links": [
-        "https://www.nysun.com/article/supreme-court-is-likely-destination-for-trumps-opposition-to-epstein-transparency-law"
+        "https://amgreatness.com/2026/12/20/ohio-supreme-court-upholds-ban-on-puberty-blockers-and-hormones-for-minors/"
       ],
       "risk_flags": [],
-      "age_minutes": 23.2
+      "age_minutes": 5.8
+    },
+    {
+      "id": "a6e1aff8bb2b",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 42.74,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.74,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 6,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e50a687d7460",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:22:26Z",
+      "source_detection_latency_seconds": 353.3,
+      "factual_update": "Supreme Court Hires Outside Lawyer, Pushes to Limit DOJ Probe of Dobbs Leak",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/20/supreme-court-hires-outside-lawyer-pushes-to-limit-doj-probe-of-dobbs-leak/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/20/supreme-court-hires-outside-lawyer-pushes-to-limit-doj-probe-of-dobbs-leak/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 5.9
+    },
+    {
+      "id": "3fb450c293e4",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 40.91,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.91,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "facf443de318",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:23:15Z",
+      "source_detection_latency_seconds": 304.3,
+      "factual_update": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "source": "BBC Science & Environment",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Science & Environment"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 5.1
     },
     {
       "id": "823266c25807",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.9,
+      "urgency_score": 38.75,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.9,
+        "recency": 2.75,
         "magnitude": 12,
         "public_safety": 5,
         "institutional_prominence": 3,
@@ -356,9 +437,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c653779b82d6",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:00:29Z",
-      "source_detection_latency_seconds": 12161.9,
+      "source_detection_latency_seconds": 12470.3,
       "factual_update": "FBI Issues Warning About North Korean Hackers Targeting Tech Employees",
       "source": "The Epoch Times",
       "source_tier": 3,
@@ -372,54 +453,91 @@
         "https://www.theepochtimes.com/us/fbi-issues-warning-about-north-korean-hackers-targeting-tech-employees-6139237"
       ],
       "risk_flags": [],
-      "age_minutes": 202.7
+      "age_minutes": 207.8
     },
     {
-      "id": "7991a4b2238f",
+      "id": "08c1a2a7e092",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.42,
+      "urgency_score": 38.73,
       "score_components": {
-        "source_trust": 10,
-        "recency": 18.42,
-        "magnitude": 0,
+        "source_trust": 2,
+        "recency": 20.73,
+        "magnitude": 10,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
+        "existing_timeline_interest": 0,
+        "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "4dd646523d60",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T09:05:24Z",
-      "source_detection_latency_seconds": 1066.9,
-      "factual_update": "New Zealand declare to set up thrilling finish v Australia",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:22:22Z",
+      "source_detection_latency_seconds": 357.3,
+      "factual_update": "Former Dominion Contractor Who Worked Fulton County’s 2020 Election Indicted for Citizenship Fraud",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/20/former-dominion-contractor-who-worked-fulton-countys-2020-election-indicted-for-citizenship-fraud/",
       "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
+      "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "BBC Sport"
+        "American Greatness"
       ],
       "corroborating_links": [
-        "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss"
+        "https://amgreatness.com/2026/12/20/former-dominion-contractor-who-worked-fulton-countys-2020-election-indicted-for-citizenship-fraud/"
       ],
       "risk_flags": [],
-      "age_minutes": 17.8
+      "age_minutes": 6.0
+    },
+    {
+      "id": "2d1352ddda78",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 38.57,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 16.57,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 6,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "96afe93af00b",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:00:00Z",
+      "source_detection_latency_seconds": 1699.3,
+      "factual_update": "Supreme Court Is Likely Destination for Trump’s Opposition to Epstein Transparency Law",
+      "source": "The New York Sun",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nysun.com/article/supreme-court-is-likely-destination-for-trumps-opposition-to-epstein-transparency-law",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.nysun.com/article/supreme-court-is-likely-destination-for-trumps-opposition-to-epstein-transparency-law"
+      ],
+      "risk_flags": [],
+      "age_minutes": 28.3
     },
     {
       "id": "08d5e2cbf10d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.3,
+      "urgency_score": 38.19,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.3,
+        "recency": 2.19,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -430,9 +548,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a94c8a02a522",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T05:37:34Z",
-      "source_detection_latency_seconds": 13536.9,
+      "source_detection_latency_seconds": 13845.3,
       "factual_update": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
       "source": "BBC News",
       "source_tier": 2,
@@ -446,17 +564,54 @@
         "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 225.6
+      "age_minutes": 230.8
+    },
+    {
+      "id": "7991a4b2238f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 37.49,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 17.49,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "4dd646523d60",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:05:24Z",
+      "source_detection_latency_seconds": 1375.3,
+      "factual_update": "New Zealand declare to set up thrilling finish v Australia",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 22.9
     },
     {
       "id": "c295acaeefa8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.11,
+      "urgency_score": 37.2,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.11,
+        "recency": 17.2,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -467,9 +622,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c847bf59cf04",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T09:03:42Z",
-      "source_detection_latency_seconds": 1168.9,
+      "source_detection_latency_seconds": 1477.3,
       "factual_update": "From Achilles rupture to gold - Sawyers' remarkable comeback",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -483,17 +638,17 @@
         "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 19.5
+      "age_minutes": 24.6
     },
     {
       "id": "9fbf6a61cce5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.15,
+      "urgency_score": 35.34,
       "score_components": {
         "source_trust": 10,
-        "recency": 16.15,
+        "recency": 15.34,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -504,9 +659,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fd68a40d3881",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T08:52:15Z",
-      "source_detection_latency_seconds": 1855.9,
+      "source_detection_latency_seconds": 2164.3,
       "factual_update": "Joanna Page says festive film and TV roles means 'I am Christmas'",
       "source": "BBC Entertainment & Arts",
       "source_tier": 2,
@@ -520,17 +675,17 @@
         "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 30.9
+      "age_minutes": 36.1
     },
     {
       "id": "1e87ab684ac3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 33.02,
+      "urgency_score": 32.37,
       "score_components": {
         "source_trust": 10,
-        "recency": 13.02,
+        "recency": 12.37,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -541,9 +696,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "61110f29972a",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T08:30:43Z",
-      "source_detection_latency_seconds": 3147.9,
+      "source_detection_latency_seconds": 3456.3,
       "factual_update": "Wu ends Higgins' home title hopes in last-frame thriller",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -557,17 +712,17 @@
         "https://www.bbc.co.uk/sport/snooker/articles/cqn88lygmlneo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 52.5
+      "age_minutes": 57.6
     },
     {
       "id": "921e3b0baa57",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 32.5,
+      "urgency_score": 31.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 20.5,
+        "recency": 19.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -578,9 +733,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "12ebec11a1ee",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T09:16:07Z",
-      "source_detection_latency_seconds": 423.9,
+      "source_detection_latency_seconds": 732.3,
       "factual_update": "Thief steals Brazilian news reporter Bruna Carvalho’s phone during live TV report",
       "source": "New York Post",
       "source_tier": 3,
@@ -594,511 +749,30 @@
         "https://nypost.com/2026/12/20/world-news/brazilian-news-reporter-bruna-carvalho-has-phone-stolen-during-live-tv-report-on-sbt-rio/"
       ],
       "risk_flags": [],
-      "age_minutes": 7.1
-    },
-    {
-      "id": "ec3061e47405",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 30.79,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 3.79,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "dbf4f61c4ad5",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T06:27:11Z",
-      "source_detection_latency_seconds": 10559.9,
-      "factual_update": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "source": "NPR News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "NPR News"
-      ],
-      "corroborating_links": [
-        "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-      ],
-      "risk_flags": [],
-      "age_minutes": 176.0
-    },
-    {
-      "id": "e50a62df7837",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.58,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.58,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "5fa69d50b049",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T05:48:41Z",
-      "source_detection_latency_seconds": 12869.9,
-      "factual_update": "Dozens injured as Israel anti-government protests turn violent",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 214.5
-    },
-    {
-      "id": "539a7e13bd3d",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.54,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 17.54,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "8fc58427f579",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T09:00:32Z",
-      "source_detection_latency_seconds": 1358.9,
-      "factual_update": "Erika Jayne Settles Divorce From Tom Girardi After His Embezzlement Case, Incarceration",
-      "source": "TMZ",
-      "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/20/erika-jayne-tom-girardi-divorce-finalized/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "TMZ"
-      ],
-      "corroborating_links": [
-        "https://www.tmz.com/2026/12/20/erika-jayne-tom-girardi-divorce-finalized/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 22.6
-    },
-    {
-      "id": "1620b4bfdbe6",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.47,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 17.47,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "dfb2b24b8ade",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T09:00:07Z",
-      "source_detection_latency_seconds": 1383.9,
-      "factual_update": "JoJo Birthday Hot Shots To Slay Her 36th Birthday!",
-      "source": "TMZ",
-      "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/20/jojo-birthday-hot-shots/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "TMZ"
-      ],
-      "corroborating_links": [
-        "https://www.tmz.com/2026/12/20/jojo-birthday-hot-shots/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 23.1
-    },
-    {
-      "id": "e404639ebff9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.45,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 17.45,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "73ed400622b4",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T09:00:00Z",
-      "source_detection_latency_seconds": 1390.9,
-      "factual_update": "Trump at Doral Confronts the Limits of His Approach to Foreign Policy",
-      "source": "The New York Sun",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nysun.com/article/trump-at-doral-confronts-the-limits-of-his-approach-to-foreign-policy",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The New York Sun"
-      ],
-      "corroborating_links": [
-        "https://www.nysun.com/article/trump-at-doral-confronts-the-limits-of-his-approach-to-foreign-policy"
-      ],
-      "risk_flags": [],
-      "age_minutes": 23.2
-    },
-    {
-      "id": "36cfedabc46b",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 28.27,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 8.27,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "67afa42a96c4",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T07:45:20Z",
-      "source_detection_latency_seconds": 5870.9,
-      "factual_update": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 97.8
-    },
-    {
-      "id": "b9f27b0480f1",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 28.17,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 16.17,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "333f49b532fe",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T08:52:23Z",
-      "source_detection_latency_seconds": 1847.9,
-      "factual_update": "Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/us-news/tsa-discovers-28-pounds-of-marijuana-hidden-in-portland-airport-passengers-bag/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/us-news/tsa-discovers-28-pounds-of-marijuana-hidden-in-portland-airport-passengers-bag/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 30.8
-    },
-    {
-      "id": "e483ba81bfc9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 27.06,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 15.06,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "705a2d20231d",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T08:45:18Z",
-      "source_detection_latency_seconds": 2272.9,
-      "factual_update": "Sunday Slay: Kathryn Newton's Hot Shots Are Marvel-ous!",
-      "source": "TMZ",
-      "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/20/kathryn-newton-sexy-pictures/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "TMZ"
-      ],
-      "corroborating_links": [
-        "https://www.tmz.com/2026/12/20/kathryn-newton-sexy-pictures/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 37.9
-    },
-    {
-      "id": "8b396c1e9bd8",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 26.93,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 6.93,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "1cd58c57bd1c",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T07:27:37Z",
-      "source_detection_latency_seconds": 6933.9,
-      "factual_update": "Doctors could have saved my husband's life - but they let him die",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 115.6
-    },
-    {
-      "id": "97db785a984d",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 26.47,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 6.47,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9cb754799167",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T07:20:44Z",
-      "source_detection_latency_seconds": 7346.9,
-      "factual_update": "Haney targets Garcia unification bout after Paro win",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 122.4
-    },
-    {
-      "id": "4707d7e130f4",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.57,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 5.57,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "eef1219a3897",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T07:05:49Z",
-      "source_detection_latency_seconds": 8241.9,
-      "factual_update": "Ancient woodland purchase expands nature reserve",
-      "source": "BBC Science & Environment",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Science & Environment"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 137.4
-    },
-    {
-      "id": "094f5aa89545",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.41,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 5.41,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "cf00209c1a8a",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T07:02:56Z",
-      "source_detection_latency_seconds": 8414.9,
-      "factual_update": "Who am I? Plus today's other quizzes",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 140.2
-    },
-    {
-      "id": "22307fbf0005",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.11,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 6.11,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "ef8c14a721d7",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T07:15:09Z",
-      "source_detection_latency_seconds": 7681.9,
-      "factual_update": "Arizona wife sentenced to death for having ‘secret lover’ kill partner, mother-in-law: ‘Fueled by greed and sex’",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 128.0
+      "age_minutes": 12.2
     },
     {
       "id": "a82cf83c4248",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.27,
+      "urgency_score": 31.26,
       "score_components": {
         "source_trust": 2,
-        "recency": 20.27,
+        "recency": 19.26,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
+        "existing_timeline_interest": 8,
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "matched_storyline_id": "90e515369c62",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T09:15:00Z",
-      "source_detection_latency_seconds": 490.9,
+      "source_detection_latency_seconds": 799.3,
       "factual_update": "Dem Loses Mind Over Video of Men Syncing Their Fired Guns With Phil Collins’s Signature Drum Fill",
       "source": "Twitchy",
       "source_tier": 3,
@@ -1112,17 +786,461 @@
         "https://twitchy.com/warren-squire/2026/12/20/phil-collins-in-the-air-tonight-synchronized-gun-firing-n2435558"
       ],
       "risk_flags": [],
-      "age_minutes": 8.2
+      "age_minutes": 13.3
+    },
+    {
+      "id": "ec3061e47405",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 30.6,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 3.6,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "dbf4f61c4ad5",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T06:27:11Z",
+      "source_detection_latency_seconds": 10868.3,
+      "factual_update": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "source": "NPR News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "NPR News"
+      ],
+      "corroborating_links": [
+        "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+      ],
+      "risk_flags": [],
+      "age_minutes": 181.1
+    },
+    {
+      "id": "539a7e13bd3d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 28.66,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 16.66,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "8fc58427f579",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:00:32Z",
+      "source_detection_latency_seconds": 1667.3,
+      "factual_update": "Erika Jayne Settles Divorce From Tom Girardi After His Embezzlement Case, Incarceration",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/20/erika-jayne-tom-girardi-divorce-finalized/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ"
+      ],
+      "corroborating_links": [
+        "https://www.tmz.com/2026/12/20/erika-jayne-tom-girardi-divorce-finalized/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 27.8
+    },
+    {
+      "id": "1620b4bfdbe6",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 28.59,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 16.59,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "dfb2b24b8ade",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:00:07Z",
+      "source_detection_latency_seconds": 1692.3,
+      "factual_update": "JoJo Birthday Hot Shots To Slay Her 36th Birthday!",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/20/jojo-birthday-hot-shots/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ"
+      ],
+      "corroborating_links": [
+        "https://www.tmz.com/2026/12/20/jojo-birthday-hot-shots/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 28.2
+    },
+    {
+      "id": "e404639ebff9",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 28.57,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 16.57,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "73ed400622b4",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T09:00:00Z",
+      "source_detection_latency_seconds": 1699.3,
+      "factual_update": "Trump at Doral Confronts the Limits of His Approach to Foreign Policy",
+      "source": "The New York Sun",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nysun.com/article/trump-at-doral-confronts-the-limits-of-his-approach-to-foreign-policy",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.nysun.com/article/trump-at-doral-confronts-the-limits-of-his-approach-to-foreign-policy"
+      ],
+      "risk_flags": [],
+      "age_minutes": 28.3
+    },
+    {
+      "id": "36cfedabc46b",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 27.86,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 7.86,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "67afa42a96c4",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T07:45:20Z",
+      "source_detection_latency_seconds": 6179.3,
+      "factual_update": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 103.0
+    },
+    {
+      "id": "b9f27b0480f1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 27.36,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 15.36,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "333f49b532fe",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T08:52:23Z",
+      "source_detection_latency_seconds": 2156.3,
+      "factual_update": "Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/us-news/tsa-discovers-28-pounds-of-marijuana-hidden-in-portland-airport-passengers-bag/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/us-news/tsa-discovers-28-pounds-of-marijuana-hidden-in-portland-airport-passengers-bag/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 35.9
+    },
+    {
+      "id": "8b396c1e9bd8",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 26.58,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 6.58,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "1cd58c57bd1c",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T07:27:37Z",
+      "source_detection_latency_seconds": 7242.3,
+      "factual_update": "Doctors could have saved my husband's life - but they let him die",
+      "source": "BBC News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC News"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 120.7
+    },
+    {
+      "id": "e483ba81bfc9",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 26.31,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 14.31,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "705a2d20231d",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T08:45:18Z",
+      "source_detection_latency_seconds": 2581.3,
+      "factual_update": "Sunday Slay: Kathryn Newton's Hot Shots Are Marvel-ous!",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/20/kathryn-newton-sexy-pictures/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ"
+      ],
+      "corroborating_links": [
+        "https://www.tmz.com/2026/12/20/kathryn-newton-sexy-pictures/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 43.0
+    },
+    {
+      "id": "97db785a984d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 26.14,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 6.14,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9cb754799167",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T07:20:44Z",
+      "source_detection_latency_seconds": 7655.3,
+      "factual_update": "Haney targets Garcia unification bout after Paro win",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 127.6
+    },
+    {
+      "id": "4707d7e130f4",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.29,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 5.29,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "eef1219a3897",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T07:05:49Z",
+      "source_detection_latency_seconds": 8550.3,
+      "factual_update": "Ancient woodland purchase expands nature reserve",
+      "source": "BBC Science & Environment",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Science & Environment"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 142.5
+    },
+    {
+      "id": "094f5aa89545",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.14,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 5.14,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "cf00209c1a8a",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T07:02:56Z",
+      "source_detection_latency_seconds": 8723.3,
+      "factual_update": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 145.4
+    },
+    {
+      "id": "22307fbf0005",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.81,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.81,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "ef8c14a721d7",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T07:15:09Z",
+      "source_detection_latency_seconds": 7990.3,
+      "factual_update": "Arizona wife sentenced to death for having ‘secret lover’ kill partner, mother-in-law: ‘Fueled by greed and sex’",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 133.2
     },
     {
       "id": "bce401613bbc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.2,
+      "urgency_score": 23.99,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.2,
+        "recency": 3.99,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1133,9 +1251,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a7ee94df3b52",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:37:35Z",
-      "source_detection_latency_seconds": 9935.9,
+      "source_detection_latency_seconds": 10244.3,
       "factual_update": "Man Utd's January signings need 'mentality for a relegation battle'",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1149,17 +1267,17 @@
         "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 165.6
+      "age_minutes": 170.7
     },
     {
       "id": "50c195a3e144",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.18,
+      "urgency_score": 23.97,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.18,
+        "recency": 3.97,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1170,9 +1288,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c250c6a3db69",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:37:04Z",
-      "source_detection_latency_seconds": 9966.9,
+      "source_detection_latency_seconds": 10275.3,
       "factual_update": "Serbia seeks international help in explosives blast probe",
       "source": "CBS News",
       "source_tier": 2,
@@ -1186,54 +1304,17 @@
         "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
       ],
       "risk_flags": [],
-      "age_minutes": 166.1
-    },
-    {
-      "id": "ded740e298e0",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.73,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.73,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "b2ff78c2189e",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T08:20:19Z",
-      "source_detection_latency_seconds": 3771.9,
-      "factual_update": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 62.9
+      "age_minutes": 171.3
     },
     {
       "id": "183fa84cf85d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.67,
+      "urgency_score": 23.48,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.67,
+        "recency": 3.48,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1244,9 +1325,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2f34da09d2f9",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:23:59Z",
-      "source_detection_latency_seconds": 10751.9,
+      "source_detection_latency_seconds": 11060.3,
       "factual_update": "The team established on Zoom with play-off dreams",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1260,17 +1341,17 @@
         "https://www.bbc.co.uk/sport/rugby-union/articles/cm4gng7prw11o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 179.2
+      "age_minutes": 184.3
     },
     {
-      "id": "00c140bbcae7",
+      "id": "ded740e298e0",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.38,
+      "urgency_score": 23.15,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.38,
+        "recency": 11.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1280,34 +1361,34 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "2b0338ee9696",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T08:17:17Z",
-      "source_detection_latency_seconds": 3953.9,
-      "factual_update": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
-      "source": "Rolling Stone",
+      "matched_storyline_id": "b2ff78c2189e",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T08:20:19Z",
+      "source_detection_latency_seconds": 4080.3,
+      "factual_update": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
+      "source": "New York Post",
       "source_tier": 3,
-      "primary_source_link": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
+      "primary_source_link": "https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "Rolling Stone"
+        "New York Post"
       ],
       "corroborating_links": [
-        "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/"
+        "https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/"
       ],
       "risk_flags": [],
-      "age_minutes": 65.9
+      "age_minutes": 68.0
     },
     {
       "id": "7ffd9b4caf57",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.13,
+      "urgency_score": 22.97,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.13,
+        "recency": 2.97,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1318,9 +1399,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2c7375acb10b",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:08:12Z",
-      "source_detection_latency_seconds": 11698.9,
+      "source_detection_latency_seconds": 12007.3,
       "factual_update": "'I don't bounce any more' - Whitaker still jumping at 71",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1334,17 +1415,54 @@
         "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 195.0
+      "age_minutes": 200.1
+    },
+    {
+      "id": "00c140bbcae7",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.81,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 10.81,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2b0338ee9696",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T08:17:17Z",
+      "source_detection_latency_seconds": 4262.3,
+      "factual_update": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
+      "source": "Rolling Stone",
+      "source_tier": 3,
+      "primary_source_link": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Rolling Stone"
+      ],
+      "corroborating_links": [
+        "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 71.0
     },
     {
       "id": "9f201ac0bb84",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.7,
+      "urgency_score": 21.22,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.7,
+        "recency": 9.22,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1355,9 +1473,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d3166a361aef",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T08:01:19Z",
-      "source_detection_latency_seconds": 4911.9,
+      "source_detection_latency_seconds": 5220.3,
       "factual_update": "Celebrity Christmas Trees 2026 ... Hollywood Gets Merry!",
       "source": "TMZ",
       "source_tier": 3,
@@ -1371,17 +1489,17 @@
         "https://www.tmz.com/2026/12/20/celebrity-christmas-tree-pictures/"
       ],
       "risk_flags": [],
-      "age_minutes": 81.9
+      "age_minutes": 87.0
     },
     {
       "id": "62a9c2af15c3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.58,
+      "urgency_score": 21.1,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.58,
+        "recency": 9.1,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1392,9 +1510,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ad0bbf1ac134",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T08:00:00Z",
-      "source_detection_latency_seconds": 4990.9,
+      "source_detection_latency_seconds": 5299.3,
       "factual_update": "Dear Abby: My parents don’t give me the same support they give my siblings",
       "source": "New York Post",
       "source_tier": 3,
@@ -1408,17 +1526,17 @@
         "https://nypost.com/2026/12/20/lifestyle/dear-abby-my-parents-dont-give-me-the-same-support-they-give-my-siblings/"
       ],
       "risk_flags": [],
-      "age_minutes": 83.2
+      "age_minutes": 88.3
     },
     {
       "id": "1686888da262",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.58,
+      "urgency_score": 21.1,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.58,
+        "recency": 9.1,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1429,9 +1547,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9bd69ab99b86",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T08:00:00Z",
-      "source_detection_latency_seconds": 4990.9,
+      "source_detection_latency_seconds": 5299.3,
       "factual_update": "Open Thread",
       "source": "Reason",
       "source_tier": 3,
@@ -1445,17 +1563,17 @@
         "https://reason.com/volokh/2026/12/20/open-thread-424/"
       ],
       "risk_flags": [],
-      "age_minutes": 83.2
+      "age_minutes": 88.3
     },
     {
       "id": "29689ff29a30",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.07,
+      "urgency_score": 20.62,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.07,
+        "recency": 8.62,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1466,9 +1584,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0636de314842",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T07:54:36Z",
-      "source_detection_latency_seconds": 5314.9,
+      "source_detection_latency_seconds": 5623.3,
       "factual_update": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores",
       "source": "New York Post",
       "source_tier": 3,
@@ -1482,17 +1600,17 @@
         "https://nypost.com/2026/12/20/lifestyle/why-needoh-squishies-have-made-every-month-like-christmas-for-small-toy-stores/"
       ],
       "risk_flags": [],
-      "age_minutes": 88.6
+      "age_minutes": 93.7
     },
     {
       "id": "c5b23b5f7ae7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.06,
+      "urgency_score": 19.66,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.06,
+        "recency": 7.66,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1503,9 +1621,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d10cbb37f61e",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T07:42:46Z",
-      "source_detection_latency_seconds": 6024.9,
+      "source_detection_latency_seconds": 6333.3,
       "factual_update": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
       "source": "New York Post",
       "source_tier": 3,
@@ -1519,17 +1637,17 @@
         "https://nypost.com/2026/12/20/media/charlie-sheen-eyes-escape-from-california-over-rampant-crime-and-soaring-taxes/"
       ],
       "risk_flags": [],
-      "age_minutes": 100.4
+      "age_minutes": 105.6
     },
     {
       "id": "22a81df1db70",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.68,
+      "urgency_score": 19.3,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.68,
+        "recency": 7.3,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1540,9 +1658,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "32ffd3d1e1c9",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T07:37:59Z",
-      "source_detection_latency_seconds": 6311.9,
+      "source_detection_latency_seconds": 6620.3,
       "factual_update": "‘SNL’: Timothée Chalamet’s SoundCloud Rapper’s Acting Career Takes Off Disturbingly Quickly",
       "source": "Rolling Stone",
       "source_tier": 3,
@@ -1556,17 +1674,17 @@
         "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-timothee-chalamet-soundcloud-rapper-acting-pete-davidson-colman-domingo-1235680125/"
       ],
       "risk_flags": [],
-      "age_minutes": 105.2
+      "age_minutes": 110.3
     },
     {
       "id": "68bf3e656500",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.37,
+      "urgency_score": 18.05,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.37,
+        "recency": 6.05,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1577,9 +1695,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ab3eed529782",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T07:19:17Z",
-      "source_detection_latency_seconds": 7433.9,
+      "source_detection_latency_seconds": 7742.3,
       "factual_update": "Utah ski town slams parking offenders with steep fines: ‘Need to feel the pain’",
       "source": "New York Post",
       "source_tier": 3,
@@ -1593,17 +1711,17 @@
         "https://nypost.com/2026/12/20/us-news/utah-ski-town-slams-parking-offenders-with-steep-fines/"
       ],
       "risk_flags": [],
-      "age_minutes": 123.9
+      "age_minutes": 129.0
     },
     {
       "id": "86857d0c37db",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.3,
+      "urgency_score": 17.03,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.3,
+        "recency": 5.03,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1614,9 +1732,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "49c76c2474aa",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T07:00:47Z",
-      "source_detection_latency_seconds": 8543.9,
+      "source_detection_latency_seconds": 8852.3,
       "factual_update": "Non-MAGA GOPers Use the Midterms to Push Amnesty, Mass Immigration",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1630,17 +1748,17 @@
         "https://amgreatness.com/2026/12/20/non-maga-gopers-use-the-midterms-to-push-amnesty-mass-immigration/"
       ],
       "risk_flags": [],
-      "age_minutes": 142.4
+      "age_minutes": 147.5
     },
     {
       "id": "174c21d17d6c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.29,
+      "urgency_score": 17.03,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.29,
+        "recency": 5.03,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1651,9 +1769,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2b3cde30e8c1",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T07:00:41Z",
-      "source_detection_latency_seconds": 8549.9,
+      "source_detection_latency_seconds": 8858.3,
       "factual_update": "Saving Democracy From the Voters",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1667,17 +1785,17 @@
         "https://amgreatness.com/2026/12/20/saving-democracy-from-the-voters/"
       ],
       "risk_flags": [],
-      "age_minutes": 142.5
+      "age_minutes": 147.6
     },
     {
       "id": "a285b102e124",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.37,
+      "urgency_score": 16.15,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.37,
+        "recency": 4.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1688,9 +1806,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "448ae4796da5",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:41:37Z",
-      "source_detection_latency_seconds": 9693.9,
+      "source_detection_latency_seconds": 10002.3,
       "factual_update": "Ruben Prey finally has his St. John’s breakout — with a big compliment from DePaul coach",
       "source": "New York Post",
       "source_tier": 3,
@@ -1704,17 +1822,17 @@
         "https://nypost.com/2026/12/20/sports/ruben-prey-finally-has-his-st-johns-breakout-against-depaul/"
       ],
       "risk_flags": [],
-      "age_minutes": 161.6
+      "age_minutes": 166.7
     },
     {
       "id": "d795388a899f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.83,
+      "urgency_score": 15.64,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.83,
+        "recency": 3.64,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1725,9 +1843,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "016a4086e369",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:28:24Z",
-      "source_detection_latency_seconds": 10486.9,
+      "source_detection_latency_seconds": 10795.3,
       "factual_update": "Thomas Castellanos gets yet another controversial call after week of CFP eligibility turmoil",
       "source": "New York Post",
       "source_tier": 3,
@@ -1741,17 +1859,17 @@
         "https://nypost.com/2026/12/20/sports/texas-techs-thomas-castellanos-gets-yet-another-controversial-call-after-cfp-eligibility-turmoil/"
       ],
       "risk_flags": [],
-      "age_minutes": 174.8
+      "age_minutes": 179.9
     },
     {
       "id": "de6349a7dff3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.69,
+      "urgency_score": 15.51,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.69,
+        "recency": 3.51,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1762,9 +1880,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fb88882357af",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:24:45Z",
-      "source_detection_latency_seconds": 10705.9,
+      "source_detection_latency_seconds": 11014.3,
       "factual_update": "SNL’s Tucker Carlson Rages at ‘Anti-Capitalist Person of Color’: The Grinch",
       "source": "Rolling Stone",
       "source_tier": 3,
@@ -1778,17 +1896,17 @@
         "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-tucker-carlson-rages-christmas-grinch-1235680121/"
       ],
       "risk_flags": [],
-      "age_minutes": 178.4
+      "age_minutes": 183.6
     },
     {
       "id": "a966284efce1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.46,
+      "urgency_score": 15.28,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.46,
+        "recency": 3.28,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1799,9 +1917,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4fa04cd8a10b",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:18:08Z",
-      "source_detection_latency_seconds": 11102.9,
+      "source_detection_latency_seconds": 11411.3,
       "factual_update": "What's next for Texas Tech after heartbreaking loss? QB pursuit, defensive upgrades headline offseason needs",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1815,17 +1933,17 @@
         "https://www.cbssports.com/college-football/news/texas-tech-heartbreaking-qb-pursuit-defensive-upgrades-offseason-needs/"
       ],
       "risk_flags": [],
-      "age_minutes": 185.0
+      "age_minutes": 190.2
     },
     {
       "id": "759cb2de991f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.24,
+      "urgency_score": 15.08,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.24,
+        "recency": 3.08,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1836,9 +1954,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6d3927cb0b63",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:11:39Z",
-      "source_detection_latency_seconds": 11491.9,
+      "source_detection_latency_seconds": 11800.3,
       "factual_update": "Timothée Chalamet Uses ‘SNL’ Curtain Call To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”",
       "source": "Deadline",
       "source_tier": 3,
@@ -1852,17 +1970,17 @@
         "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/"
       ],
       "risk_flags": [],
-      "age_minutes": 191.5
+      "age_minutes": 196.7
     },
     {
       "id": "fe494926633e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.12,
+      "urgency_score": 14.96,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.12,
+        "recency": 2.96,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1873,9 +1991,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5d2d6e5ac026",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:07:43Z",
-      "source_detection_latency_seconds": 11727.9,
+      "source_detection_latency_seconds": 12036.3,
       "factual_update": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
       "source": "Variety",
       "source_tier": 3,
@@ -1889,54 +2007,17 @@
         "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/"
       ],
       "risk_flags": [],
-      "age_minutes": 195.5
-    },
-    {
-      "id": "3c67f7749295",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.02,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 15.02,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": -12
-      },
-      "matched_storyline_id": "969e58aca918",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T08:45:00Z",
-      "source_detection_latency_seconds": 2290.9,
-      "factual_update": "Billy Bushwhacked! Podcaster Pushes Clearly Fake Audio of Trump Raging About Epstein Files",
-      "source": "Twitchy",
-      "source_tier": 3,
-      "primary_source_link": "https://twitchy.com/warren-squire/2026/12/20/billy-bush-gets-duped-by-fake-ai-audio-of-trump-raging-at-us-officials-to-block-epstein-files-n2435564",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Twitchy"
-      ],
-      "corroborating_links": [
-        "https://twitchy.com/warren-squire/2026/12/20/billy-bush-gets-duped-by-fake-ai-audio-of-trump-raging-at-us-officials-to-block-epstein-files-n2435564"
-      ],
-      "risk_flags": [],
-      "age_minutes": 38.2
+      "age_minutes": 200.6
     },
     {
       "id": "cb468fe2a6e9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.94,
+      "urgency_score": 14.79,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.94,
+        "recency": 2.79,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1947,9 +2028,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d725c2482efa",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:01:53Z",
-      "source_detection_latency_seconds": 12077.9,
+      "source_detection_latency_seconds": 12386.3,
       "factual_update": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1963,17 +2044,17 @@
         "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 201.3
+      "age_minutes": 206.4
     },
     {
       "id": "f06eeaed74a6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.89,
+      "urgency_score": 14.75,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.89,
+        "recency": 2.75,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1984,9 +2065,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3f4429c89a0d",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:00:17Z",
-      "source_detection_latency_seconds": 12173.9,
+      "source_detection_latency_seconds": 12482.3,
       "factual_update": "Prisco's Week 15 NFL picks: Vikings tackle Lions in NFC North showdown, Rams edge Cowboys",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2000,17 +2081,17 @@
         "https://www.cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions/"
       ],
       "risk_flags": [],
-      "age_minutes": 202.9
+      "age_minutes": 208.0
     },
     {
       "id": "f627a6ca987c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.89,
+      "urgency_score": 14.75,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.89,
+        "recency": 2.75,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2021,9 +2102,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c4b0ce0a03f4",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T06:00:12Z",
-      "source_detection_latency_seconds": 12178.9,
+      "source_detection_latency_seconds": 12487.3,
       "factual_update": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
       "source": "Deadline",
       "source_tier": 3,
@@ -2037,17 +2118,17 @@
         "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/"
       ],
       "risk_flags": [],
-      "age_minutes": 203.0
+      "age_minutes": 208.1
     },
     {
       "id": "9c825614cd89",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.54,
+      "urgency_score": 14.41,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.54,
+        "recency": 2.41,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2058,9 +2139,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "13411554ce37",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T05:47:11Z",
-      "source_detection_latency_seconds": 12959.9,
+      "source_detection_latency_seconds": 13268.3,
       "factual_update": "Miami overcomes controversial calls to beat Texas Tech in wild College Football Playoff finish",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2074,17 +2155,17 @@
         "https://www.cbssports.com/college-football/news/miami-overcomes-controversial-calls-beat-texas-tech-college-football-playoff/"
       ],
       "risk_flags": [],
-      "age_minutes": 216.0
+      "age_minutes": 221.1
     },
     {
       "id": "d7de14bf34ef",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.45,
+      "urgency_score": 14.33,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.45,
+        "recency": 2.33,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2095,9 +2176,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d2135511fff5",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T05:43:44Z",
-      "source_detection_latency_seconds": 13166.9,
+      "source_detection_latency_seconds": 13475.3,
       "factual_update": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
       "source": "Variety",
       "source_tier": 3,
@@ -2111,17 +2192,54 @@
         "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/"
       ],
       "risk_flags": [],
-      "age_minutes": 219.4
+      "age_minutes": 224.6
+    },
+    {
+      "id": "3c67f7749295",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.27,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 14.27,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": -12
+      },
+      "matched_storyline_id": "969e58aca918",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
+      "source_published_at": "2026-12-20T08:45:00Z",
+      "source_detection_latency_seconds": 2599.3,
+      "factual_update": "Billy Bushwhacked! Podcaster Pushes Clearly Fake Audio of Trump Raging About Epstein Files",
+      "source": "Twitchy",
+      "source_tier": 3,
+      "primary_source_link": "https://twitchy.com/warren-squire/2026/12/20/billy-bush-gets-duped-by-fake-ai-audio-of-trump-raging-at-us-officials-to-block-epstein-files-n2435564",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Twitchy"
+      ],
+      "corroborating_links": [
+        "https://twitchy.com/warren-squire/2026/12/20/billy-bush-gets-duped-by-fake-ai-audio-of-trump-raging-at-us-officials-to-block-epstein-files-n2435564"
+      ],
+      "risk_flags": [],
+      "age_minutes": 43.3
     },
     {
       "id": "e315444c6030",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.16,
+      "urgency_score": 14.05,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.16,
+        "recency": 2.05,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2132,9 +2250,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "77e728a9ceff",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T05:31:02Z",
-      "source_detection_latency_seconds": 13928.9,
+      "source_detection_latency_seconds": 14237.3,
       "factual_update": "Devin Haney vs. Liam Paro results: American unifies welterweight titles with dominant showing",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2148,17 +2266,17 @@
         "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-results-winner-welterweight-titles/"
       ],
       "risk_flags": [],
-      "age_minutes": 232.1
+      "age_minutes": 237.3
     },
     {
       "id": "8dda08e24d01",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.11,
+      "urgency_score": 14.0,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.11,
+        "recency": 2.0,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2169,9 +2287,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3b0371ff2558",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
+      "detected_at": "2026-12-20T09:28:19.287109Z",
       "source_published_at": "2026-12-20T05:28:42Z",
-      "source_detection_latency_seconds": 14068.9,
+      "source_detection_latency_seconds": 14377.3,
       "factual_update": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2185,44 +2303,7 @@
         "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
       ],
       "risk_flags": [],
-      "age_minutes": 234.5
-    },
-    {
-      "id": "045c14ae8271",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.03,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.03,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "f4d1ccb5eca7",
-      "detected_at": "2026-12-20T09:23:10.900082Z",
-      "source_published_at": "2026-12-20T05:25:00Z",
-      "source_detection_latency_seconds": 14290.9,
-      "factual_update": "Cowboys vs. Rams prediction, best bet: Sean McVay outwits Brian Schottenheimer",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/betting/cowboys-vs-rams-prediction-nfl-week-15-odds-picks-best-bets/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/betting/cowboys-vs-rams-prediction-nfl-week-15-odds-picks-best-bets/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 238.2
+      "age_minutes": 239.6
     }
   ],
   "publication_outcomes": [
@@ -2231,6 +2312,11 @@
       "status": "editorially_suppressed",
       "storyline_id": "be4277647f2b",
       "reason": "insufficient_material_developments,insufficient_independent_sources,insufficient_coverage"
+    },
+    {
+      "candidate_id": "7c605564d9ed",
+      "status": "published",
+      "storyline_id": "386a77de5583"
     }
   ]
 }

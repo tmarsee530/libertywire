@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:19:21.996048Z",
+  "generated_at": "2026-12-21T04:24:39.996524Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,13 +7,13 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 132,
-    "candidate_events": 100,
-    "fast_path_events": 1,
-    "held_for_normal_path": 99,
-    "duplicate_reports_suppressed": 32,
-    "duplicate_event_rate_pct": 24.24,
-    "median_source_detection_latency_seconds": 795.0,
+    "reports_evaluated": 127,
+    "candidate_events": 99,
+    "fast_path_events": 2,
+    "held_for_normal_path": 97,
+    "duplicate_reports_suppressed": 28,
+    "duplicate_event_rate_pct": 22.05,
+    "median_source_detection_latency_seconds": 5811.5,
     "high_urgency_capture_pct": 100.0,
     "published_fast_path_events": 0,
     "detection_to_publication_latency_seconds": null,
@@ -21,7 +21,7 @@
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
       "published": 0,
-      "editorially_suppressed": 1,
+      "editorially_suppressed": 2,
       "deferred": 0,
       "missed": 0
     },
@@ -29,14 +29,56 @@
   },
   "candidates": [
     {
+      "id": "fde4cbc63527",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 78.62,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 21.62,
+        "magnitude": 17,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 10,
+        "independent_confirmations": 6,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "258c311835de",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T01:29:30Z",
+      "source_detection_latency_seconds": 10510.0,
+      "factual_update": "Giants' Cam Skattebo earns praise from Ivanka Trump for late-game decision to seal win: 'Love this smart play'",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/outkick-sports/giants-cam-skattebo-earns-praise-ivanka-trump-late-game-decision-seal-win-love-smart-play",
+      "independent_source_count": 3,
+      "trusted_independent_source_count": 2,
+      "corroborating_sources": [
+        "CBS News",
+        "Fox News",
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/sports/deion-sanders-doesnt-hold-back-on-son-shedeurs-struggles-vs-giants/",
+        "https://nypost.com/2026/12/20/sports/giants-rushing-attack-takes-over-after-coordinator-heeds-players-plea-to-run-it-more/",
+        "https://www.cbsnews.com/news/name-change-marriage-online-tool/",
+        "https://www.foxnews.com/outkick-sports/giants-cam-skattebo-earns-praise-ivanka-trump-late-game-decision-seal-win-love-smart-play"
+      ],
+      "risk_flags": [],
+      "age_minutes": 1.7
+    },
+    {
       "id": "17ebb134d264",
       "path": "breaking",
       "eligible": true,
       "reason": "trusted_primary_source",
-      "urgency_score": 67.27,
+      "urgency_score": 66.28,
       "score_components": {
         "source_trust": 15,
-        "recency": 19.27,
+        "recency": 18.28,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -47,9 +89,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T04:06:07Z",
-      "source_detection_latency_seconds": 795.0,
+      "source_detection_latency_seconds": 1113.0,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -63,57 +105,17 @@
         "https://www.nhc.noaa.gov/"
       ],
       "risk_flags": [],
-      "age_minutes": 13.2
+      "age_minutes": 18.5
     },
     {
-      "id": "07a5daeabe51",
+      "id": "01b29bb92711",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 61.93,
+      "urgency_score": 55.51,
       "score_components": {
         "source_trust": 10,
-        "recency": 14.93,
-        "magnitude": 17,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 6,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "258c311835de",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T01:29:30Z",
-      "source_detection_latency_seconds": 10192.0,
-      "factual_update": "Giants' Cam Skattebo earns praise from Ivanka Trump for late-game decision to seal win: 'Love this smart play'",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/outkick-sports/giants-cam-skattebo-earns-praise-ivanka-trump-late-game-decision-seal-win-love-smart-play",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News",
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/sports/giants-rushing-attack-takes-over-after-coordinator-heeds-players-plea-to-run-it-more/",
-        "https://nypost.com/2026/12/20/sports/resilient-giants-effort-has-them-on-doorstep-of-nfc-east-crown/",
-        "https://www.foxnews.com/outkick-sports/giants-cam-skattebo-earns-praise-ivanka-trump-late-game-decision-seal-win-love-smart-play"
-      ],
-      "risk_flags": [],
-      "age_minutes": 38.8
-    },
-    {
-      "id": "ecad25062352",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 56.13,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 12.13,
+        "recency": 11.51,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -124,9 +126,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a5959e20c898",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:09:25Z",
-      "source_detection_latency_seconds": 7797.0,
+      "source_detection_latency_seconds": 8115.0,
       "factual_update": "US braces for storm that could bring Christmas travel disruption",
       "source": "BBC Science & Environment",
       "source_tier": 2,
@@ -146,60 +148,20 @@
         "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
         "https://www.bbc.co.uk/news/articles/cr1ew4y994ylo?at_medium=RSS&at_campaign=rss",
         "https://www.cbsnews.com/video/family-uses-ai-powered-christmas-decorations-tech-halls/",
-        "https://www.foxnews.com/us/norad-puts-santa-claus-its-radar-beloved-christmas-eve-military-tradition-enters-its-71st-year",
         "https://www.foxnews.com/us/young-cop-killed-suspected-dui-driver-while-responding-another-dui-days-before-christmas-police"
       ],
       "risk_flags": [],
-      "age_minutes": 59.5
-    },
-    {
-      "id": "b345667e2095",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 47.61,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 17.61,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 4,
-        "independent_confirmations": 6,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "4647c09a5ab2",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:57:05Z",
-      "source_detection_latency_seconds": 1337.0,
-      "factual_update": "Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’",
-      "source": "The Hill",
-      "source_tier": 2,
-      "primary_source_link": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 2,
-      "corroborating_sources": [
-        "CBS News",
-        "The Hill"
-      ],
-      "corroborating_links": [
-        "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
-        "https://www.cbsnews.com/news/name-change-marriage-online-tool/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 22.3
+      "age_minutes": 64.8
     },
     {
       "id": "7d8943daae26",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 45.1,
+      "urgency_score": 44.01,
       "score_components": {
         "source_trust": 2,
-        "recency": 21.1,
+        "recency": 20.01,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -210,9 +172,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d45be1c4e8f6",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T04:15:10Z",
-      "source_detection_latency_seconds": 252.0,
+      "source_detection_latency_seconds": 570.0,
       "factual_update": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
       "source": "Variety",
       "source_tier": 3,
@@ -232,56 +194,17 @@
         "https://www.tmz.com/2026/12/20/frankie-valli-dead/"
       ],
       "risk_flags": [],
-      "age_minutes": 4.2
-    },
-    {
-      "id": "a9d63f61d366",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 44.44,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 7.44,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 4,
-        "independent_confirmations": 6,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "d4b98142a386",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T02:30:57Z",
-      "source_detection_latency_seconds": 6505.0,
-      "factual_update": "Senate unanimously approves rule banning senator-staffer relationships",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 2,
-      "corroborating_sources": [
-        "CBS News",
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
-        "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships"
-      ],
-      "risk_flags": [],
-      "age_minutes": 108.4
+      "age_minutes": 9.5
     },
     {
       "id": "96dc2f2f5a5e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 42.02,
+      "urgency_score": 41.3,
       "score_components": {
         "source_trust": 2,
-        "recency": 14.02,
+        "recency": 13.3,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -292,9 +215,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d350e8ff2017",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:34:19Z",
-      "source_detection_latency_seconds": 2703.0,
+      "source_detection_latency_seconds": 3021.0,
       "factual_update": "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline",
       "source": "Deadline",
       "source_tier": 3,
@@ -308,17 +231,17 @@
         "https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/"
       ],
       "risk_flags": [],
-      "age_minutes": 45.0
+      "age_minutes": 50.3
     },
     {
       "id": "0cd771ba37f2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.13,
+      "urgency_score": 39.51,
       "score_components": {
         "source_trust": 2,
-        "recency": 12.13,
+        "recency": 11.51,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -329,9 +252,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a8cc216daf33",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:19:52Z",
-      "source_detection_latency_seconds": 3570.0,
+      "source_detection_latency_seconds": 3888.0,
       "factual_update": "Trump’s Iran War Is Losing Its Way",
       "source": "American Spectator",
       "source_tier": 3,
@@ -345,17 +268,17 @@
         "https://spectator.org/trumps-iran-war-is-losing-its-way/"
       ],
       "risk_flags": [],
-      "age_minutes": 59.5
+      "age_minutes": 64.8
     },
     {
       "id": "2adcded9f9a3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.13,
+      "urgency_score": 39.51,
       "score_components": {
         "source_trust": 2,
-        "recency": 12.13,
+        "recency": 11.51,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -366,9 +289,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "56991d1c4a62",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:19:52Z",
-      "source_detection_latency_seconds": 3570.0,
+      "source_detection_latency_seconds": 3888.0,
       "factual_update": "Jimmy Stewart’s Wonderful Life of Courage and Sacrifice",
       "source": "American Spectator",
       "source_tier": 3,
@@ -382,17 +305,17 @@
         "https://spectator.org/jimmy-stewarts-wonderful-life-of-courage-and-sacrifice/"
       ],
       "risk_flags": [],
-      "age_minutes": 59.5
+      "age_minutes": 64.8
     },
     {
       "id": "6043ac56d058",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 39.03,
+      "urgency_score": 38.56,
       "score_components": {
         "source_trust": 10,
-        "recency": 9.03,
+        "recency": 8.56,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -403,9 +326,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a3d0fba7f438",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:50:18Z",
-      "source_detection_latency_seconds": 5344.0,
+      "source_detection_latency_seconds": 5662.0,
       "factual_update": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding",
       "source": "ABC News",
       "source_tier": 2,
@@ -421,17 +344,17 @@
         "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
       ],
       "risk_flags": [],
-      "age_minutes": 89.1
+      "age_minutes": 94.4
     },
     {
       "id": "00ecab07cee7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.49,
+      "urgency_score": 37.54,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.49,
+        "recency": 17.54,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -442,9 +365,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "154feaea9ab4",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T04:01:59Z",
-      "source_detection_latency_seconds": 1043.0,
+      "source_detection_latency_seconds": 1361.0,
       "factual_update": "The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'",
       "source": "BBC News",
       "source_tier": 2,
@@ -458,17 +381,17 @@
         "https://www.bbc.co.uk/news/articles/c699904zmj8vo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 17.4
+      "age_minutes": 22.7
     },
     {
       "id": "130357c6ebab",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.13,
+      "urgency_score": 37.19,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.13,
+        "recency": 17.19,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -479,9 +402,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "42e114db738e",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T04:00:00Z",
-      "source_detection_latency_seconds": 1162.0,
+      "source_detection_latency_seconds": 1480.0,
       "factual_update": "Olivia Rodrigo on writing 250 songs for her new album and feeling pressure after \"SOUR\"",
       "source": "CBS News",
       "source_tier": 2,
@@ -495,17 +418,17 @@
         "https://www.cbsnews.com/video/olivia-rodrigo-extended-interview-60-minutes/"
       ],
       "risk_flags": [],
-      "age_minutes": 19.4
+      "age_minutes": 24.7
     },
     {
       "id": "3e8ba0b3b212",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 37.25,
+      "urgency_score": 37.14,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.25,
+        "recency": 2.14,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -516,9 +439,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "af9ced55ef55",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:31:33Z",
-      "source_detection_latency_seconds": 13669.0,
+      "source_detection_latency_seconds": 13987.0,
       "factual_update": "Romania accuses Russia of attacking its ships, shoots down drone",
       "source": "CBS News",
       "source_tier": 2,
@@ -532,17 +455,17 @@
         "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
       ],
       "risk_flags": [],
-      "age_minutes": 227.8
+      "age_minutes": 233.1
     },
     {
-      "id": "9e19eb3ba08a",
+      "id": "f06d53fecb5b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.27,
+      "urgency_score": 36.7,
       "score_components": {
         "source_trust": 10,
-        "recency": 16.27,
+        "recency": 16.7,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -552,34 +475,34 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "9f0642742677",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:49:12Z",
-      "source_detection_latency_seconds": 1810.0,
-      "factual_update": "Doctor fired for allegedly giving meds to pregnant patients without disclosing risks",
-      "source": "ABC News",
+      "matched_storyline_id": "782ae4843b42",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:57:05Z",
+      "source_detection_latency_seconds": 1655.0,
+      "factual_update": "Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’",
+      "source": "The Hill",
       "source_tier": 2,
-      "primary_source_link": "https://abcnews.com/Health/new-york-doctor-fired-amid-allegations-prescribing-medications/story?id=139076452",
+      "primary_source_link": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
-        "ABC News"
+        "The Hill"
       ],
       "corroborating_links": [
-        "https://abcnews.com/Health/new-york-doctor-fired-amid-allegations-prescribing-medications/story?id=139076452"
+        "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/"
       ],
       "risk_flags": [],
-      "age_minutes": 30.2
+      "age_minutes": 27.6
     },
     {
       "id": "6c1ca681d347",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.25,
+      "urgency_score": 35.98,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.25,
+        "recency": 4.98,
         "magnitude": 10,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -590,9 +513,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "485db22f1fd1",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:56:01Z",
-      "source_detection_latency_seconds": 8601.0,
+      "source_detection_latency_seconds": 8919.0,
       "factual_update": "Kat Dennings Recalls Studio Executive Sat In On Her Fitting “To Make Sure I Didn’t Look Too Fat”",
       "source": "Deadline",
       "source_tier": 3,
@@ -606,17 +529,54 @@
         "https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381/"
       ],
       "risk_flags": [],
-      "age_minutes": 143.3
+      "age_minutes": 148.6
+    },
+    {
+      "id": "9e19eb3ba08a",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 35.43,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 15.43,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9f0642742677",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:49:12Z",
+      "source_detection_latency_seconds": 2128.0,
+      "factual_update": "Doctor fired for allegedly giving meds to pregnant patients without disclosing risks",
+      "source": "ABC News",
+      "source_tier": 2,
+      "primary_source_link": "https://abcnews.com/Health/new-york-doctor-fired-amid-allegations-prescribing-medications/story?id=139076452",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "ABC News"
+      ],
+      "corroborating_links": [
+        "https://abcnews.com/Health/new-york-doctor-fired-amid-allegations-prescribing-medications/story?id=139076452"
+      ],
+      "risk_flags": [],
+      "age_minutes": 35.5
     },
     {
       "id": "b28999457a7b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 35.44,
+      "urgency_score": 34.64,
       "score_components": {
         "source_trust": 10,
-        "recency": 15.44,
+        "recency": 14.64,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -627,9 +587,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a1b660ff83ea",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:43:57Z",
-      "source_detection_latency_seconds": 2125.0,
+      "source_detection_latency_seconds": 2443.0,
       "factual_update": "Dan Quinn belongs on the hot seat after Commanders blow another game they had no business losing",
       "source": "Fox News",
       "source_tier": 2,
@@ -643,17 +603,17 @@
         "https://www.foxnews.com/outkick-sports/dan-quinn-belongs-hot-seat-commanders-blow-another-game-no-business-losing"
       ],
       "risk_flags": [],
-      "age_minutes": 35.4
+      "age_minutes": 40.7
     },
     {
       "id": "277f466e5fa1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 34.96,
+      "urgency_score": 34.19,
       "score_components": {
         "source_trust": 10,
-        "recency": 14.96,
+        "recency": 14.19,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -664,9 +624,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "365d2fcff92b",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:40:50Z",
-      "source_detection_latency_seconds": 2312.0,
+      "source_detection_latency_seconds": 2630.0,
       "factual_update": "Micah Parsons asked if Caleb Williams is best QB he's faced, gives blunt answer that'll fuel Bears vs Packers",
       "source": "Fox News",
       "source_tier": 2,
@@ -680,130 +640,54 @@
         "https://www.foxnews.com/outkick-sports/micah-parsons-asked-if-caleb-williams-best-qb-hes-faced-gives-blunt-answer-fuel-bears-vs-packers"
       ],
       "risk_flags": [],
-      "age_minutes": 38.5
+      "age_minutes": 43.8
     },
     {
-      "id": "476e6a07e729",
+      "id": "430a1c0eecd2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 34.73,
+      "urgency_score": 34.06,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.73,
+        "recency": 7.06,
         "magnitude": 0,
         "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 4,
+        "institutional_prominence": 3,
+        "velocity": 0,
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
-        "material_change": 2,
+        "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "93abe8da51de",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:07:32Z",
-      "source_detection_latency_seconds": 4310.0,
-      "factual_update": "California mayoral hopeful who touted election safeguards jailed after lying about where she lived",
+      "matched_storyline_id": "d4b98142a386",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T02:30:57Z",
+      "source_detection_latency_seconds": 6823.0,
+      "factual_update": "Senate unanimously approves rule banning senator-staffer relationships",
       "source": "Fox News",
       "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/us/california-mayoral-hopeful-who-touted-election-safeguards-jailed-after-lying-about-where-she-lived",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News",
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/us-news/shocking-new-details-emerge-after-30-runners-fell-violently-ill-at-santa-barbara-half-marathon/",
-        "https://www.foxnews.com/us/california-mayoral-hopeful-who-touted-election-safeguards-jailed-after-lying-about-where-she-lived"
-      ],
-      "risk_flags": [],
-      "age_minutes": 71.8
-    },
-    {
-      "id": "a7f8b8f84ae9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.66,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 20.66,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "68c191a01f3d",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T04:13:04Z",
-      "source_detection_latency_seconds": 378.0,
-      "factual_update": "Mike Tomlin crushes Mike McCarthy’s handling of Steelers’ final possession in disheartening tie",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/sports/mike-tomlin-crushes-mike-mccarthys-handling-of-steelers-final-possession-in-tie/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/sports/mike-tomlin-crushes-mike-mccarthys-handling-of-steelers-final-possession-in-tie/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 6.3
-    },
-    {
-      "id": "0f99f101285d",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 32.23,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 12.23,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9330157fb290",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:20:39Z",
-      "source_detection_latency_seconds": 3523.0,
-      "factual_update": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "primary_source_link": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
       "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
-        "BBC News"
+        "Fox News"
       ],
       "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships"
       ],
       "risk_flags": [],
-      "age_minutes": 58.7
+      "age_minutes": 113.7
     },
     {
       "id": "64e33e7f5c02",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.97,
+      "urgency_score": 31.76,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.97,
+        "recency": 3.76,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -814,9 +698,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f311b1362d8e",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:28:03Z",
-      "source_detection_latency_seconds": 10279.0,
+      "source_detection_latency_seconds": 10597.0,
       "factual_update": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -830,17 +714,91 @@
         "https://www.cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy/"
       ],
       "risk_flags": [],
-      "age_minutes": 171.3
+      "age_minutes": 176.6
+    },
+    {
+      "id": "0f99f101285d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.6,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 11.6,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9330157fb290",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:20:39Z",
+      "source_detection_latency_seconds": 3841.0,
+      "factual_update": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "source": "BBC News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC News"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 64.0
+    },
+    {
+      "id": "a7f8b8f84ae9",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.59,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 19.59,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "68c191a01f3d",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T04:13:04Z",
+      "source_detection_latency_seconds": 696.0,
+      "factual_update": "Mike Tomlin crushes Mike McCarthy’s handling of Steelers’ final possession in disheartening tie",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/sports/mike-tomlin-crushes-mike-mccarthys-handling-of-steelers-final-possession-in-tie/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/sports/mike-tomlin-crushes-mike-mccarthys-handling-of-steelers-final-possession-in-tie/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 11.6
     },
     {
       "id": "b5e31d842961",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.27,
+      "urgency_score": 31.16,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.27,
+        "recency": 2.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -851,9 +809,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "62dbcca1128f",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:32:27Z",
-      "source_detection_latency_seconds": 13615.0,
+      "source_detection_latency_seconds": 13933.0,
       "factual_update": "Former FDA head says federal government caved to vaping industry",
       "source": "CBS News",
       "source_tier": 2,
@@ -868,91 +826,17 @@
         "https://www.cbsnews.com/video/fda-flavored-vapes-60-minutes-video-2026-12-20/"
       ],
       "risk_flags": [],
-      "age_minutes": 226.9
-    },
-    {
-      "id": "c2cf9fa10987",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 31.2,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 19.2,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "760095ccccdf",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T04:05:46Z",
-      "source_detection_latency_seconds": 816.0,
-      "factual_update": "Ashton Jeanty joins Christian McCaffrey in remarkably exclusive NFL company",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/sports/raiders-ashton-jeanty-joins-christian-mccaffrey-in-rare-nfl-company/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/sports/raiders-ashton-jeanty-joins-christian-mccaffrey-in-rare-nfl-company/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 13.6
-    },
-    {
-      "id": "4e5ebf574c48",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 31.15,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 19.15,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "415e2b3b20af",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T04:05:30Z",
-      "source_detection_latency_seconds": 832.0,
-      "factual_update": "Raiders rookie CB lookin’ like Revis Island despite Broncos loss",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/sports/raiders-rookie-cb-lookin-like-revis-island-despite-broncos-loss/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/sports/raiders-rookie-cb-lookin-like-revis-island-despite-broncos-loss/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 13.9
+      "age_minutes": 232.2
     },
     {
       "id": "d29a66ed381d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.86,
+      "urgency_score": 30.3,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.86,
+        "recency": 10.3,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -963,9 +847,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "20dba565c3db",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:08:48Z",
-      "source_detection_latency_seconds": 4234.0,
+      "source_detection_latency_seconds": 4552.0,
       "factual_update": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
       "source": "Fox News",
       "source_tier": 2,
@@ -979,17 +863,128 @@
         "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"
       ],
       "risk_flags": [],
-      "age_minutes": 70.6
+      "age_minutes": 75.9
+    },
+    {
+      "id": "c2cf9fa10987",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 30.21,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 18.21,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "760095ccccdf",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T04:05:46Z",
+      "source_detection_latency_seconds": 1134.0,
+      "factual_update": "Ashton Jeanty joins Christian McCaffrey in remarkably exclusive NFL company",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/sports/raiders-ashton-jeanty-joins-christian-mccaffrey-in-rare-nfl-company/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/sports/raiders-ashton-jeanty-joins-christian-mccaffrey-in-rare-nfl-company/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 18.9
+    },
+    {
+      "id": "83e7d25beccc",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 30.17,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 10.17,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "93abe8da51de",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:07:32Z",
+      "source_detection_latency_seconds": 4628.0,
+      "factual_update": "California mayoral hopeful who touted election safeguards jailed after lying about where she lived",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/us/california-mayoral-hopeful-who-touted-election-safeguards-jailed-after-lying-about-where-she-lived",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/us/california-mayoral-hopeful-who-touted-election-safeguards-jailed-after-lying-about-where-she-lived"
+      ],
+      "risk_flags": [],
+      "age_minutes": 77.1
+    },
+    {
+      "id": "4e5ebf574c48",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 30.16,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 18.16,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "415e2b3b20af",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T04:05:30Z",
+      "source_detection_latency_seconds": 1150.0,
+      "factual_update": "Raiders rookie CB lookin’ like Revis Island despite Broncos loss",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/sports/raiders-rookie-cb-lookin-like-revis-island-despite-broncos-loss/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/sports/raiders-rookie-cb-lookin-like-revis-island-despite-broncos-loss/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 19.2
     },
     {
       "id": "7b3a546d19dc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.74,
+      "urgency_score": 29.77,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.74,
+        "recency": 17.77,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1000,9 +995,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d9d5b832bce3",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T04:03:19Z",
-      "source_detection_latency_seconds": 963.0,
+      "source_detection_latency_seconds": 1281.0,
       "factual_update": "Jets takeaways, report card from NFL Week 15 win over Cardinals",
       "source": "New York Post",
       "source_tier": 3,
@@ -1016,17 +1011,17 @@
         "https://nypost.com/2026/12/20/sports/jets-takeaways-report-card-from-nfl-week-15-win-over-cardinals/"
       ],
       "risk_flags": [],
-      "age_minutes": 16.0
+      "age_minutes": 21.3
     },
     {
       "id": "a8960d62bdce",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.87,
+      "urgency_score": 29.16,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.87,
+        "recency": 13.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1037,9 +1032,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a3746ca59baa",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:33:15Z",
-      "source_detection_latency_seconds": 2767.0,
+      "source_detection_latency_seconds": 3085.0,
       "factual_update": "Culture of ‘diss’: We need to stop black youths from killing over even the hint of disrespect",
       "source": "New York Post",
       "source_tier": 3,
@@ -1055,17 +1050,54 @@
         "https://spectator.org/the-unhappy-marriage-of-therapy-culture-and-progressive-politics/"
       ],
       "risk_flags": [],
-      "age_minutes": 46.1
+      "age_minutes": 51.4
+    },
+    {
+      "id": "03f24a5414e6",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 28.65,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 6.65,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 6,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e8e352d4faaa",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T02:24:58Z",
+      "source_detection_latency_seconds": 7182.0,
+      "factual_update": "Ohio Supreme Court Upholds Ban on Puberty-Blockers and Cross-Sex Hormones for Minors",
+      "source": "The Epoch Times",
+      "source_tier": 3,
+      "primary_source_link": "https://www.theepochtimes.com/us/ohio-supreme-court-upholds-ban-on-puberty-blockers-and-cross-sex-hormones-for-minors-6139384",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Epoch Times"
+      ],
+      "corroborating_links": [
+        "https://www.theepochtimes.com/us/ohio-supreme-court-upholds-ban-on-puberty-blockers-and-cross-sex-hormones-for-minors-6139384"
+      ],
+      "risk_flags": [],
+      "age_minutes": 119.7
     },
     {
       "id": "fd08368cab34",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.31,
+      "urgency_score": 28.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.31,
+        "recency": 12.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1076,9 +1108,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e74aab6ad6f8",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:29:09Z",
-      "source_detection_latency_seconds": 3013.0,
+      "source_detection_latency_seconds": 3331.0,
       "factual_update": "Republican Populism After Trump",
       "source": "RealClearPolitics",
       "source_tier": 3,
@@ -1094,91 +1126,17 @@
         "https://www.washingtonexaminer.com/news/white-house/4841020/trump-lauds-legislative-record-knocks-republican-defectors/"
       ],
       "risk_flags": [],
-      "age_minutes": 50.2
-    },
-    {
-      "id": "d3e894f18efd",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.06,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.06,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "0f31f2bcedcd",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T00:22:19Z",
-      "source_detection_latency_seconds": 14223.0,
-      "factual_update": "Congress approves sweeping overhaul of college sports",
-      "source": "CBS News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "CBS News"
-      ],
-      "corroborating_links": [
-        "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 237.0
-    },
-    {
-      "id": "03f24a5414e6",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.01,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 7.01,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 6,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e8e352d4faaa",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T02:24:58Z",
-      "source_detection_latency_seconds": 6864.0,
-      "factual_update": "Ohio Supreme Court Upholds Ban on Puberty-Blockers and Cross-Sex Hormones for Minors",
-      "source": "The Epoch Times",
-      "source_tier": 3,
-      "primary_source_link": "https://www.theepochtimes.com/us/ohio-supreme-court-upholds-ban-on-puberty-blockers-and-cross-sex-hormones-for-minors-6139384",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Epoch Times"
-      ],
-      "corroborating_links": [
-        "https://www.theepochtimes.com/us/ohio-supreme-court-upholds-ban-on-puberty-blockers-and-cross-sex-hormones-for-minors-6139384"
-      ],
-      "risk_flags": [],
-      "age_minutes": 114.4
+      "age_minutes": 55.5
     },
     {
       "id": "ddca3d90a04e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.89,
+      "urgency_score": 28.43,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.89,
+        "recency": 8.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1189,9 +1147,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3726fdadcc4a",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:48:47Z",
-      "source_detection_latency_seconds": 5435.0,
+      "source_detection_latency_seconds": 5753.0,
       "factual_update": "Stanford student charged with rape is back in class - many on campus want to know why",
       "source": "BBC News",
       "source_tier": 2,
@@ -1205,17 +1163,17 @@
         "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 90.6
+      "age_minutes": 95.9
     },
     {
       "id": "3a13ab449a22",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.4,
+      "urgency_score": 27.97,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.4,
+        "recency": 7.97,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1226,9 +1184,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ccc65c3b2831",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:43:05Z",
-      "source_detection_latency_seconds": 5777.0,
+      "source_detection_latency_seconds": 6095.0,
       "factual_update": "Cross-country storm threatens holiday travel ahead of Christmas",
       "source": "CBS News",
       "source_tier": 2,
@@ -1242,17 +1200,17 @@
         "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
       ],
       "risk_flags": [],
-      "age_minutes": 96.3
+      "age_minutes": 101.6
     },
     {
       "id": "9ffa3a3a6603",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.34,
+      "urgency_score": 27.91,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.34,
+        "recency": 7.91,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1263,9 +1221,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "822dd71a3d11",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:42:21Z",
-      "source_detection_latency_seconds": 5821.0,
+      "source_detection_latency_seconds": 6139.0,
       "factual_update": "GOP rep on potential US operations in Cuba: ‘I’ll leave that to Marco Rubio’",
       "source": "The Hill",
       "source_tier": 2,
@@ -1279,17 +1237,54 @@
         "https://thehill.com/homenews/house/6293911-mike-haridopolos-cuba-marco-rubio/"
       ],
       "risk_flags": [],
-      "age_minutes": 97.0
+      "age_minutes": 102.3
+    },
+    {
+      "id": "7c0b9f1c6f4b",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 27.39,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 15.39,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "fab22b3ce77a",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:48:57Z",
+      "source_detection_latency_seconds": 2143.0,
+      "factual_update": "Spencer Pratt says GOP lost messaging edge: ‘The Republican brand sucks’",
+      "source": "Washington Examiner",
+      "source_tier": 3,
+      "primary_source_link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841042/spencer-pratt-says-gop-lost-messaging-edge/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Washington Examiner"
+      ],
+      "corroborating_links": [
+        "https://www.washingtonexaminer.com/news/campaigns/presidential/4841042/spencer-pratt-says-gop-lost-messaging-edge/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 35.7
     },
     {
       "id": "8ba398472284",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.86,
+      "urgency_score": 27.25,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.86,
+        "recency": 11.25,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1300,9 +1295,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1c87cb44af9d",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:17:35Z",
-      "source_detection_latency_seconds": 3707.0,
+      "source_detection_latency_seconds": 4025.0,
       "factual_update": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
       "source": "Deadline",
       "source_tier": 3,
@@ -1318,17 +1313,17 @@
         "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/"
       ],
       "risk_flags": [],
-      "age_minutes": 61.8
+      "age_minutes": 67.1
     },
     {
       "id": "a51e3aa29379",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.71,
+      "urgency_score": 27.1,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.71,
+        "recency": 11.1,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1339,9 +1334,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9b154d426a1a",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:16:16Z",
-      "source_detection_latency_seconds": 3786.0,
+      "source_detection_latency_seconds": 4104.0,
       "factual_update": "Rams stars relish crushing playoff dreams of team they idolized",
       "source": "New York Post",
       "source_tier": 3,
@@ -1357,17 +1352,17 @@
         "https://nypost.com/2026/12/20/sports/why-rams-cowboys-win-meant-more-to-stafford-garrett/"
       ],
       "risk_flags": [],
-      "age_minutes": 63.1
+      "age_minutes": 68.4
     },
     {
       "id": "327d4a591dbd",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.22,
+      "urgency_score": 26.44,
       "score_components": {
         "source_trust": 2,
-        "recency": 15.22,
+        "recency": 14.44,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1378,9 +1373,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "39bd2b59be0b",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:42:32Z",
-      "source_detection_latency_seconds": 2210.0,
+      "source_detection_latency_seconds": 2528.0,
       "factual_update": "Myles Garrett reveals how he baited Cowboys lineman into costly meltdown",
       "source": "New York Post",
       "source_tier": 3,
@@ -1394,17 +1389,17 @@
         "https://nypost.com/2026/12/20/sports/myles-garrett-reveals-how-he-baited-cowboys-terence-steele/"
       ],
       "risk_flags": [],
-      "age_minutes": 36.8
+      "age_minutes": 42.1
     },
     {
       "id": "a970f81a95df",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.1,
+      "urgency_score": 26.32,
       "score_components": {
         "source_trust": 2,
-        "recency": 15.1,
+        "recency": 14.32,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1415,9 +1410,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "184c871a1cba",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:41:42Z",
-      "source_detection_latency_seconds": 2260.0,
+      "source_detection_latency_seconds": 2578.0,
       "factual_update": "Miranda Devine: Michelle Obama’s latest sex toy confession is just another public emasculation of Barack",
       "source": "New York Post",
       "source_tier": 3,
@@ -1431,54 +1426,17 @@
         "https://nypost.com/2026/12/20/opinion/miranda-devine-michelle-obamas-latest-sex-toy-confession-is-just-another-public-emasculation-of-barack/"
       ],
       "risk_flags": [],
-      "age_minutes": 37.7
-    },
-    {
-      "id": "ad7d45901fad",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 26.28,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 14.28,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "5dfb1f1204ba",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:36:09Z",
-      "source_detection_latency_seconds": 2593.0,
-      "factual_update": "Young Americans Are Right to Be Frustrated",
-      "source": "RealClearPolitics",
-      "source_tier": 3,
-      "primary_source_link": "https://www.realclearpolitics.com/markets/links/young-americans-are-right-to-be-frustrated-2026-12-20",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "RealClearPolitics"
-      ],
-      "corroborating_links": [
-        "https://www.realclearpolitics.com/markets/links/young-americans-are-right-to-be-frustrated-2026-12-20"
-      ],
-      "risk_flags": [],
-      "age_minutes": 43.2
+      "age_minutes": 43.0
     },
     {
       "id": "3813cb723064",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.28,
+      "urgency_score": 26.16,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.28,
+        "recency": 2.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1489,9 +1447,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3c6a926e5f78",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:32:33Z",
-      "source_detection_latency_seconds": 13609.0,
+      "source_detection_latency_seconds": 13927.0,
       "factual_update": "60 Minutes Transcript: Olivia Rodrigo on songwriting, performing",
       "source": "CBS News",
       "source_tier": 2,
@@ -1507,17 +1465,17 @@
         "https://www.cbsnews.com/video/olivia-rodrigo-60-minutes-video-2026-12-20/"
       ],
       "risk_flags": [],
-      "age_minutes": 226.8
+      "age_minutes": 232.1
     },
     {
       "id": "c36b6755d48d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.28,
+      "urgency_score": 26.16,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.28,
+        "recency": 2.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1528,9 +1486,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "79406ab3280b",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:32:31Z",
-      "source_detection_latency_seconds": 13611.0,
+      "source_detection_latency_seconds": 13929.0,
       "factual_update": "Singapore prepared to change its laws to protect U.S. chips",
       "source": "CBS News",
       "source_tier": 2,
@@ -1546,17 +1504,17 @@
         "https://www.cbsnews.com/video/singapore-megaspeed-investigation-60-minutes-video-2026-12-20/"
       ],
       "risk_flags": [],
-      "age_minutes": 226.8
+      "age_minutes": 232.1
     },
     {
       "id": "4c929f39b4f5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.1,
+      "urgency_score": 25.78,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.1,
+        "recency": 5.78,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1567,9 +1525,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c27236283fc0",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:11:02Z",
-      "source_detection_latency_seconds": 7700.0,
+      "source_detection_latency_seconds": 8018.0,
       "factual_update": "Jerry Jones should make Mike Tomlin an offer he can’t refuse after another wasted Cowboys season",
       "source": "Fox News",
       "source_tier": 2,
@@ -1583,17 +1541,17 @@
         "https://www.foxnews.com/outkick-sports/jerry-jones-make-mike-tomlin-offer-cant-refuse-wasted-cowboys-season"
       ],
       "risk_flags": [],
-      "age_minutes": 128.3
+      "age_minutes": 133.6
     },
     {
       "id": "133f4f7fe269",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.07,
+      "urgency_score": 25.75,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.07,
+        "recency": 5.75,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1604,9 +1562,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1f16e34c087f",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:10:32Z",
-      "source_detection_latency_seconds": 7730.0,
+      "source_detection_latency_seconds": 8048.0,
       "factual_update": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
       "source": "BBC News",
       "source_tier": 2,
@@ -1620,17 +1578,91 @@
         "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 128.8
+      "age_minutes": 134.1
+    },
+    {
+      "id": "ad7d45901fad",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.54,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 13.54,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "5dfb1f1204ba",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:36:09Z",
+      "source_detection_latency_seconds": 2911.0,
+      "factual_update": "Young Americans Are Right to Be Frustrated",
+      "source": "RealClearPolitics",
+      "source_tier": 3,
+      "primary_source_link": "https://www.realclearpolitics.com/markets/links/young-americans-are-right-to-be-frustrated-2026-12-20",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "RealClearPolitics"
+      ],
+      "corroborating_links": [
+        "https://www.realclearpolitics.com/markets/links/young-americans-are-right-to-be-frustrated-2026-12-20"
+      ],
+      "risk_flags": [],
+      "age_minutes": 48.5
+    },
+    {
+      "id": "9e78401e8e18",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.47,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 21.47,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T04:22:13Z",
+      "source_detection_latency_seconds": 147.0,
+      "factual_update": "Former high school state wrestling champion, 20, killed in Miami car crash",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/us-news/former-high-school-state-wrestling-champion-20-killed-in-miami-car-crash/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/us-news/former-high-school-state-wrestling-champion-20-killed-in-miami-car-crash/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 2.4
     },
     {
       "id": "4a1a5c9fa993",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.95,
+      "urgency_score": 25.43,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.95,
+        "recency": 9.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1641,9 +1673,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b54710a4affd",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:00:00Z",
-      "source_detection_latency_seconds": 4762.0,
+      "source_detection_latency_seconds": 5080.0,
       "factual_update": "‘The Gilded Age’ season 4 episode 8 recap: Liberty biberty",
       "source": "New York Post",
       "source_tier": 3,
@@ -1659,17 +1691,54 @@
         "https://decider.com/2026/12/20/the-gilded-age-season-4-episode-8-recap-liberty-biberty/"
       ],
       "risk_flags": [],
-      "age_minutes": 79.4
+      "age_minutes": 84.7
+    },
+    {
+      "id": "61e726eaa4b3",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.75,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 4.75,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9ee7e8d7e94e",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T01:51:23Z",
+      "source_detection_latency_seconds": 9197.0,
+      "factual_update": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims"
+      ],
+      "risk_flags": [],
+      "age_minutes": 153.3
     },
     {
       "id": "b2d38dd69888",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.43,
+      "urgency_score": 24.74,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.43,
+        "recency": 12.74,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1680,9 +1749,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "aa0f70b326d8",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:30:00Z",
-      "source_detection_latency_seconds": 2962.0,
+      "source_detection_latency_seconds": 3280.0,
       "factual_update": "Randeep Hooda Makes South Indian Debut With Kannada Film ‘Paraak’ Opposite Sriimurali (EXCLUSIVE)",
       "source": "Variety",
       "source_tier": 3,
@@ -1696,17 +1765,17 @@
         "https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/"
       ],
       "risk_flags": [],
-      "age_minutes": 49.4
+      "age_minutes": 54.7
     },
     {
       "id": "b57ffc8a8428",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.32,
+      "urgency_score": 24.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.32,
+        "recency": 12.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1717,9 +1786,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8332524ebead",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:29:10Z",
-      "source_detection_latency_seconds": 3012.0,
+      "source_detection_latency_seconds": 3330.0,
       "factual_update": "Who Granted AI Billionaires the Right to Play God?",
       "source": "RealClearPolitics",
       "source_tier": 3,
@@ -1733,17 +1802,17 @@
         "https://www.realclearpolitics.com/technology/links/who-granted-ai-billionaires-the-right-to-play-god-2026-12-20"
       ],
       "risk_flags": [],
-      "age_minutes": 50.2
+      "age_minutes": 55.5
     },
     {
       "id": "e90cfda96bf6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.32,
+      "urgency_score": 24.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.32,
+        "recency": 12.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1754,9 +1823,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "baaf9dfa1887",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:29:10Z",
-      "source_detection_latency_seconds": 3012.0,
+      "source_detection_latency_seconds": 3330.0,
       "factual_update": "What Next for American Conservatism?",
       "source": "RealClearPolitics",
       "source_tier": 3,
@@ -1770,17 +1839,17 @@
         "https://www.realclearpolitics.com/republican-party/links/what-next-for-american-conservatism-2026-12-20"
       ],
       "risk_flags": [],
-      "age_minutes": 50.2
+      "age_minutes": 55.5
     },
     {
       "id": "572c24e1d52b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.31,
+      "urgency_score": 24.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.31,
+        "recency": 12.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1791,9 +1860,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d05a68d8bf80",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:29:09Z",
-      "source_detection_latency_seconds": 3013.0,
+      "source_detection_latency_seconds": 3331.0,
       "factual_update": "Republican Trifecta Ends In Embarrassing Fashion",
       "source": "RealClearPolitics",
       "source_tier": 3,
@@ -1807,17 +1876,17 @@
         "https://www.realclearpolitics.com/congress/links/republican-trifecta-ends-in-embarrassing-fashion-2026-12-20"
       ],
       "risk_flags": [],
-      "age_minutes": 50.2
+      "age_minutes": 55.5
     },
     {
       "id": "768d55dfb4a9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.31,
+      "urgency_score": 24.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.31,
+        "recency": 12.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1828,9 +1897,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "dbb65df53f14",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:29:09Z",
-      "source_detection_latency_seconds": 3013.0,
+      "source_detection_latency_seconds": 3331.0,
       "factual_update": "Vance Is Wrong, Globalism Is Alive and Well",
       "source": "RealClearPolitics",
       "source_tier": 3,
@@ -1844,17 +1913,17 @@
         "https://www.realclearpolitics.com/trade/links/vance-is-wrong-globalism-is-alive-and-well-2026-12-20"
       ],
       "risk_flags": [],
-      "age_minutes": 50.2
+      "age_minutes": 55.5
     },
     {
       "id": "bdf698d03772",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.31,
+      "urgency_score": 24.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.31,
+        "recency": 12.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1865,9 +1934,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5dbbe26bae77",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:29:09Z",
-      "source_detection_latency_seconds": 3013.0,
+      "source_detection_latency_seconds": 3331.0,
       "factual_update": "Will Vance Ever Choose a Lane?",
       "source": "RealClearPolitics",
       "source_tier": 3,
@@ -1881,17 +1950,17 @@
         "https://www.realclearpolitics.com/presidential/links/will-vance-ever-choose-a-lane-2026-12-20"
       ],
       "risk_flags": [],
-      "age_minutes": 50.2
+      "age_minutes": 55.5
     },
     {
       "id": "fe5a459115f0",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.31,
+      "urgency_score": 24.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.31,
+        "recency": 12.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1902,9 +1971,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2ca199f56d69",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:29:09Z",
-      "source_detection_latency_seconds": 3013.0,
+      "source_detection_latency_seconds": 3331.0,
       "factual_update": "The Trump Movement Was Always About Sovereignty",
       "source": "RealClearPolitics",
       "source_tier": 3,
@@ -1918,17 +1987,17 @@
         "https://www.realclearpolitics.com/republican-party/links/the-trump-movement-was-always-about-sovereignty-2026-12-20"
       ],
       "risk_flags": [],
-      "age_minutes": 50.2
+      "age_minutes": 55.5
     },
     {
       "id": "8325cf8d34ad",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.31,
+      "urgency_score": 24.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.31,
+        "recency": 12.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1939,9 +2008,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "77a242dbc472",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:29:09Z",
-      "source_detection_latency_seconds": 3013.0,
+      "source_detection_latency_seconds": 3331.0,
       "factual_update": "\"A Generational Wrecking of the GOP\"",
       "source": "RealClearPolitics",
       "source_tier": 3,
@@ -1955,30 +2024,289 @@
         "https://www.realclearpolitics.com/congress/links/a-generational-wrecking-of-the-gop-2026-12-20"
       ],
       "risk_flags": [],
-      "age_minutes": 50.2
+      "age_minutes": 55.5
     },
     {
-      "id": "d8a24adcaf8a",
+      "id": "c617916a9bc8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.02,
+      "urgency_score": 23.93,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.02,
+        "recency": 11.93,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
-        "velocity": 10,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "75c3ecab36e5",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:23:27Z",
+      "source_detection_latency_seconds": 3673.0,
+      "factual_update": "Islanders’ thrilling OT win over Rangers comes with major Ilya Sorokin worry",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/sports/islanders-ot-win-over-rangers-comes-with-ilya-sorokin-injury-worry/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/sports/islanders-ot-win-over-rangers-comes-with-ilya-sorokin-injury-worry/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 61.2
+    },
+    {
+      "id": "7f447fcad64b",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.86,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.86,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "cfe660a6f1cd",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:22:52Z",
+      "source_detection_latency_seconds": 3708.0,
+      "factual_update": "The Politics of Erasing Jesus’ Jewish Identity",
+      "source": "American Spectator",
+      "source_tier": 3,
+      "primary_source_link": "https://spectator.org/the-politics-of-erasing-jesus-jewish-identity/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Spectator"
+      ],
+      "corroborating_links": [
+        "https://spectator.org/the-politics-of-erasing-jesus-jewish-identity/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 61.8
+    },
+    {
+      "id": "a214a06d6c9d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.72,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.72,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "008762483c27",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:21:43Z",
+      "source_detection_latency_seconds": 3777.0,
+      "factual_update": "Tomorrow's Top 25 Today: Virginia jumps after win over UConn, Kentucky set to enter AP poll",
+      "source": "CBS Sports",
+      "source_tier": 3,
+      "primary_source_link": "https://www.cbssports.com/college-basketball/news/ap-top-25-poll-prediction-ncaa-rankings-virginia-uconn-kentucky/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "CBS Sports"
+      ],
+      "corroborating_links": [
+        "https://www.cbssports.com/college-basketball/news/ap-top-25-poll-prediction-ncaa-rankings-virginia-uconn-kentucky/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 62.9
+    },
+    {
+      "id": "39a6fb44c8aa",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.17,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.17,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "7c8cdb4e2113",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:16:51Z",
+      "source_detection_latency_seconds": 4069.0,
+      "factual_update": "The Butler Assassination Conspiracy and the Fate of the Republic",
+      "source": "American Spectator",
+      "source_tier": 3,
+      "primary_source_link": "https://spectator.org/the-butler-assassination-conspiracy-and-the-fate-of-the-republic/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Spectator"
+      ],
+      "corroborating_links": [
+        "https://spectator.org/the-butler-assassination-conspiracy-and-the-fate-of-the-republic/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 67.8
+    },
+    {
+      "id": "20644944df2f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.08,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 11.08,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "c466863d8463",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:16:07Z",
+      "source_detection_latency_seconds": 4113.0,
+      "factual_update": "Miranda Devine: Thune leads marathon final session, including health care bill exposing frauds, overcharging",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/20/opinion/miranda-devine-thune-leads-marathon-final-session-including-health-care-bill-exposing-frauds-overcharging/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/20/opinion/miranda-devine-thune-leads-marathon-final-session-including-health-care-bill-exposing-frauds-overcharging/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 68.5
+    },
+    {
+      "id": "70071eee1495",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 23.01,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 3.01,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "932427c3a8c8",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T01:05:39Z",
+      "source_detection_latency_seconds": 11941.0,
+      "factual_update": "\"Dunesday\" blockbuster showdown officially has a winner",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/video/dunesday-blockbuster-showdown-officially-winner/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/video/dunesday-blockbuster-showdown-officially-winner/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 199.0
+    },
+    {
+      "id": "ebb89095b5c7",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.94,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 2.94,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "01d488ba1df9",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T01:03:20Z",
+      "source_detection_latency_seconds": 12080.0,
+      "factual_update": "CJ Stroud takes the blame while DeMeco Ryans spreads it, and Texans players notice amid season's struggles",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/outkick-sports/cj-stroud-takes-blame-demeco-ryans-spreads-texans-players-notice-season-struggles",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/outkick-sports/cj-stroud-takes-blame-demeco-ryans-spreads-texans-players-notice-season-struggles"
+      ],
+      "risk_flags": [],
+      "age_minutes": 201.3
+    },
+    {
+      "id": "ee4c8971b26e",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.87,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.87,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 8,
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
         "material_change": 2,
         "risk_penalty": 0
       },
       "matched_storyline_id": "c6f35966547c",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:00:54Z",
-      "source_detection_latency_seconds": 11908.0,
+      "source_detection_latency_seconds": 12226.0,
       "factual_update": "Lions vs. Vikings prediction, odds, time: NFL Week 15 'Sunday Night Football' picks from proven model",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1993,317 +2321,20 @@
         "https://www.cbssports.com/betting/news/lions-vikings-prediction-odds-spread-time-nfl-week-15-sunday-night-football-picks-snf-best-bets/",
         "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-vikings-lions-sunday-night-football-nfl-betting/",
         "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-lions-vikings-sunday-night-football-nfl-betting/",
-        "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-vikings-lions-sunday-night-football/",
         "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-55-bonus/"
       ],
       "risk_flags": [],
-      "age_minutes": 198.5
-    },
-    {
-      "id": "61e726eaa4b3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.01,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 5.01,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9ee7e8d7e94e",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T01:51:23Z",
-      "source_detection_latency_seconds": 8879.0,
-      "factual_update": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims"
-      ],
-      "risk_flags": [],
-      "age_minutes": 148.0
-    },
-    {
-      "id": "c617916a9bc8",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.58,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 12.58,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "75c3ecab36e5",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:23:27Z",
-      "source_detection_latency_seconds": 3355.0,
-      "factual_update": "Islanders’ thrilling OT win over Rangers comes with major Ilya Sorokin worry",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/sports/islanders-ot-win-over-rangers-comes-with-ilya-sorokin-injury-worry/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/sports/islanders-ot-win-over-rangers-comes-with-ilya-sorokin-injury-worry/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 55.9
-    },
-    {
-      "id": "7f447fcad64b",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.5,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 12.5,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "cfe660a6f1cd",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:22:52Z",
-      "source_detection_latency_seconds": 3390.0,
-      "factual_update": "The Politics of Erasing Jesus’ Jewish Identity",
-      "source": "American Spectator",
-      "source_tier": 3,
-      "primary_source_link": "https://spectator.org/the-politics-of-erasing-jesus-jewish-identity/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Spectator"
-      ],
-      "corroborating_links": [
-        "https://spectator.org/the-politics-of-erasing-jesus-jewish-identity/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 56.5
-    },
-    {
-      "id": "a214a06d6c9d",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.36,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 12.36,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "008762483c27",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:21:43Z",
-      "source_detection_latency_seconds": 3459.0,
-      "factual_update": "Tomorrow's Top 25 Today: Virginia jumps after win over UConn, Kentucky set to enter AP poll",
-      "source": "CBS Sports",
-      "source_tier": 3,
-      "primary_source_link": "https://www.cbssports.com/college-basketball/news/ap-top-25-poll-prediction-ncaa-rankings-virginia-uconn-kentucky/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBS Sports"
-      ],
-      "corroborating_links": [
-        "https://www.cbssports.com/college-basketball/news/ap-top-25-poll-prediction-ncaa-rankings-virginia-uconn-kentucky/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 57.6
-    },
-    {
-      "id": "39a6fb44c8aa",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.77,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.77,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "7c8cdb4e2113",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:16:51Z",
-      "source_detection_latency_seconds": 3751.0,
-      "factual_update": "The Butler Assassination Conspiracy and the Fate of the Republic",
-      "source": "American Spectator",
-      "source_tier": 3,
-      "primary_source_link": "https://spectator.org/the-butler-assassination-conspiracy-and-the-fate-of-the-republic/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Spectator"
-      ],
-      "corroborating_links": [
-        "https://spectator.org/the-butler-assassination-conspiracy-and-the-fate-of-the-republic/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 62.5
-    },
-    {
-      "id": "20644944df2f",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.69,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.69,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "c466863d8463",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:16:07Z",
-      "source_detection_latency_seconds": 3795.0,
-      "factual_update": "Miranda Devine: Thune leads marathon final session, including health care bill exposing frauds, overcharging",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/20/opinion/miranda-devine-thune-leads-marathon-final-session-including-health-care-bill-exposing-frauds-overcharging/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/20/opinion/miranda-devine-thune-leads-marathon-final-session-including-health-care-bill-exposing-frauds-overcharging/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 63.2
-    },
-    {
-      "id": "70071eee1495",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.17,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 3.17,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "932427c3a8c8",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T01:05:39Z",
-      "source_detection_latency_seconds": 11623.0,
-      "factual_update": "\"Dunesday\" blockbuster showdown officially has a winner",
-      "source": "CBS News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/video/dunesday-blockbuster-showdown-officially-winner/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "CBS News"
-      ],
-      "corroborating_links": [
-        "https://www.cbsnews.com/video/dunesday-blockbuster-showdown-officially-winner/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 193.7
-    },
-    {
-      "id": "ebb89095b5c7",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.1,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 3.1,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "01d488ba1df9",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T01:03:20Z",
-      "source_detection_latency_seconds": 11762.0,
-      "factual_update": "CJ Stroud takes the blame while DeMeco Ryans spreads it, and Texans players notice amid season's struggles",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/outkick-sports/cj-stroud-takes-blame-demeco-ryans-spreads-texans-players-notice-season-struggles",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.foxnews.com/outkick-sports/cj-stroud-takes-blame-demeco-ryans-spreads-texans-players-notice-season-struggles"
-      ],
-      "risk_flags": [],
-      "age_minutes": 196.0
+      "age_minutes": 203.8
     },
     {
       "id": "c17bdc97edb6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.04,
+      "urgency_score": 22.84,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.04,
+        "recency": 3.84,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -2314,9 +2345,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fdeddd3afcc4",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:30:00Z",
-      "source_detection_latency_seconds": 10162.0,
+      "source_detection_latency_seconds": 10480.0,
       "factual_update": "5 important Microsoft 365 security settings you should set up",
       "source": "Engadget",
       "source_tier": 3,
@@ -2330,54 +2361,17 @@
         "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/"
       ],
       "risk_flags": [],
-      "age_minutes": 169.4
-    },
-    {
-      "id": "aa61fd70a4dc",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.01,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 4.01,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "22b0cee40823",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T01:29:05Z",
-      "source_detection_latency_seconds": 10217.0,
-      "factual_update": "White House Counsel Will Scharf Defends Trump’s Ill-Fated Epstein Files Bill Veto",
-      "source": "Daily Caller",
-      "source_tier": 3,
-      "primary_source_link": "https://dailycaller.com/2026/12/20/white-house-counsel-william-scharf-defends-donald-trump-jeffrey-epstein-files-bill-veto-fox-news-sunday-gillian-turner",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Daily Caller"
-      ],
-      "corroborating_links": [
-        "https://dailycaller.com/2026/12/20/white-house-counsel-william-scharf-defends-donald-trump-jeffrey-epstein-files-bill-veto-fox-news-sunday-gillian-turner"
-      ],
-      "risk_flags": [],
-      "age_minutes": 170.3
+      "age_minutes": 174.7
     },
     {
       "id": "53b50c02e22b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.0,
+      "urgency_score": 22.84,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.0,
+        "recency": 2.84,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2388,9 +2382,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9e862a705f2b",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:00:00Z",
-      "source_detection_latency_seconds": 11962.0,
+      "source_detection_latency_seconds": 12280.0,
       "factual_update": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "source": "TechCrunch",
       "source_tier": 2,
@@ -2404,54 +2398,54 @@
         "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
       ],
       "risk_flags": [],
-      "age_minutes": 199.4
+      "age_minutes": 204.7
     },
     {
-      "id": "537e8abe9dfb",
+      "id": "aa61fd70a4dc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.93,
+      "urgency_score": 22.8,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.93,
+        "recency": 3.8,
         "magnitude": 0,
         "public_safety": 0,
-        "institutional_prominence": 0,
+        "institutional_prominence": 3,
         "velocity": 0,
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
-        "material_change": 2,
+        "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "6e9a0cd6dc41",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:09:25Z",
-      "source_detection_latency_seconds": 4197.0,
-      "factual_update": "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexuality",
-      "source": "Deadline",
+      "matched_storyline_id": "22b0cee40823",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T01:29:05Z",
+      "source_detection_latency_seconds": 10535.0,
+      "factual_update": "White House Counsel Will Scharf Defends Trump’s Ill-Fated Epstein Files Bill Veto",
+      "source": "Daily Caller",
       "source_tier": 3,
-      "primary_source_link": "https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/",
+      "primary_source_link": "https://dailycaller.com/2026/12/20/white-house-counsel-william-scharf-defends-donald-trump-jeffrey-epstein-files-bill-veto-fox-news-sunday-gillian-turner",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "Deadline"
+        "Daily Caller"
       ],
       "corroborating_links": [
-        "https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/"
+        "https://dailycaller.com/2026/12/20/white-house-counsel-william-scharf-defends-donald-trump-jeffrey-epstein-files-bill-veto-fox-news-sunday-gillian-turner"
       ],
       "risk_flags": [],
-      "age_minutes": 69.9
+      "age_minutes": 175.6
     },
     {
       "id": "e59d5cf392f8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.88,
+      "urgency_score": 22.73,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.88,
+        "recency": 2.73,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2462,9 +2456,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "86f9f1fcc5e5",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:56:00Z",
-      "source_detection_latency_seconds": 12202.0,
+      "source_detection_latency_seconds": 12520.0,
       "factual_update": "Prospective homeowners finding \"huge gamechanger\" workarounds amid high mortgage rates",
       "source": "CBS News",
       "source_tier": 2,
@@ -2478,17 +2472,17 @@
         "https://www.cbsnews.com/video/prospective-homeowners-finding-huge-gamechanger-workarounds-amid-high-mortgage-rates/"
       ],
       "risk_flags": [],
-      "age_minutes": 203.4
+      "age_minutes": 208.7
     },
     {
-      "id": "b1eef83fb337",
+      "id": "537e8abe9dfb",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.71,
+      "urgency_score": 22.37,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.71,
+        "recency": 10.37,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2498,34 +2492,34 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "5be48dcbb8e5",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:07:23Z",
-      "source_detection_latency_seconds": 4319.0,
-      "factual_update": "'Love & Hip Hop' Star Bobby Lytes Arrested in Miami",
-      "source": "TMZ",
+      "matched_storyline_id": "6e9a0cd6dc41",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:09:25Z",
+      "source_detection_latency_seconds": 4515.0,
+      "factual_update": "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexuality",
+      "source": "Deadline",
       "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/20/bobby-lytes-arrested/",
+      "primary_source_link": "https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "TMZ"
+        "Deadline"
       ],
       "corroborating_links": [
-        "https://www.tmz.com/2026/12/20/bobby-lytes-arrested/"
+        "https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/"
       ],
       "risk_flags": [],
-      "age_minutes": 72.0
+      "age_minutes": 75.2
     },
     {
       "id": "a1df4e832086",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.49,
+      "urgency_score": 22.36,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.49,
+        "recency": 2.36,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2536,9 +2530,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c9362c8fdbbb",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:41:33Z",
-      "source_detection_latency_seconds": 13069.0,
+      "source_detection_latency_seconds": 13387.0,
       "factual_update": "Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them",
       "source": "BBC News",
       "source_tier": 2,
@@ -2552,17 +2546,17 @@
         "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 217.8
+      "age_minutes": 223.1
     },
     {
       "id": "0bc47a262310",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.35,
+      "urgency_score": 22.23,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.35,
+        "recency": 2.23,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2573,9 +2567,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fd00b50be998",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:35:48Z",
-      "source_detection_latency_seconds": 13414.0,
+      "source_detection_latency_seconds": 13732.0,
       "factual_update": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
       "source": "Fox News",
       "source_tier": 2,
@@ -2589,17 +2583,54 @@
         "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video"
       ],
       "risk_flags": [],
-      "age_minutes": 223.6
+      "age_minutes": 228.9
+    },
+    {
+      "id": "b1eef83fb337",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.16,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 10.16,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "5be48dcbb8e5",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:07:23Z",
+      "source_detection_latency_seconds": 4637.0,
+      "factual_update": "'Love & Hip Hop' Star Bobby Lytes Arrested in Miami",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/20/bobby-lytes-arrested/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ"
+      ],
+      "corroborating_links": [
+        "https://www.tmz.com/2026/12/20/bobby-lytes-arrested/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 77.3
     },
     {
       "id": "d99b15b3deec",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.27,
+      "urgency_score": 22.16,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.27,
+        "recency": 2.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2610,9 +2641,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3c6a926e5f78",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:32:25Z",
-      "source_detection_latency_seconds": 13617.0,
+      "source_detection_latency_seconds": 13935.0,
       "factual_update": "60 Minutes Transcript: The FDA's stance change on flavored vapes",
       "source": "CBS News",
       "source_tier": 2,
@@ -2626,17 +2657,17 @@
         "https://www.cbsnews.com/news/investigating-fdas-sharp-reversal-on-flavored-vape-restrictions-60-minutes-transcript/"
       ],
       "risk_flags": [],
-      "age_minutes": 226.9
+      "age_minutes": 232.2
     },
     {
       "id": "4e232a31b781",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.24,
+      "urgency_score": 22.13,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.24,
+        "recency": 2.13,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2647,9 +2678,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "aeca3aaaa5f8",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:31:00Z",
-      "source_detection_latency_seconds": 13702.0,
+      "source_detection_latency_seconds": 14020.0,
       "factual_update": "Bipartisan group of state attorneys general sue Anthropic, other major AI companies | 60 Minutes",
       "source": "CBS News",
       "source_tier": 2,
@@ -2663,17 +2694,17 @@
         "https://www.cbsnews.com/video/ai-lawsuit-60-minutes-video-2026-12-20/"
       ],
       "risk_flags": [],
-      "age_minutes": 228.4
+      "age_minutes": 233.7
     },
     {
       "id": "47aab0577976",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.22,
+      "urgency_score": 22.11,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.22,
+        "recency": 2.11,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2684,9 +2715,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e20881218a30",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:30:00Z",
-      "source_detection_latency_seconds": 13762.0,
+      "source_detection_latency_seconds": 14080.0,
       "factual_update": "Russian drones bombard Ukrainian cities as Ukraine targets landmark Russian bridge",
       "source": "CBS News",
       "source_tier": 2,
@@ -2700,17 +2731,17 @@
         "https://www.cbsnews.com/video/russian-drones-bombard-ukrainian-cities-ukraine-targets-landmark-russian-bridge/"
       ],
       "risk_flags": [],
-      "age_minutes": 229.4
+      "age_minutes": 234.7
     },
     {
       "id": "64e9ddc0463a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.15,
+      "urgency_score": 22.04,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.15,
+        "recency": 2.04,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2721,9 +2752,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "61eecb2fb92b",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:26:48Z",
-      "source_detection_latency_seconds": 13954.0,
+      "source_detection_latency_seconds": 14272.0,
       "factual_update": "Fernando Mendoza's 'miracle' touchdown run should give Raiders fans faith in the team's future",
       "source": "Fox News",
       "source_tier": 2,
@@ -2737,17 +2768,17 @@
         "https://www.foxnews.com/outkick-sports/fernando-mendoza-miracle-touchdown-run-should-give-raiders-fans-faith-teams-future"
       ],
       "risk_flags": [],
-      "age_minutes": 232.6
+      "age_minutes": 237.9
     },
     {
       "id": "5783078f7109",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.95,
+      "urgency_score": 21.43,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.95,
+        "recency": 9.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2758,9 +2789,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ac3ed5779d4f",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:00:00Z",
-      "source_detection_latency_seconds": 4762.0,
+      "source_detection_latency_seconds": 5080.0,
       "factual_update": "‘Gilded Age’ Season 4 finale introduces shocking celeb love interest for Aunt Agnes",
       "source": "New York Post",
       "source_tier": 3,
@@ -2774,17 +2805,17 @@
         "https://decider.com/2026/12/20/gilded-age-season-4-finale-introduces-peter-gallagher-as-james-willoughby/"
       ],
       "risk_flags": [],
-      "age_minutes": 79.4
+      "age_minutes": 84.7
     },
     {
       "id": "084c6578231b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.95,
+      "urgency_score": 21.43,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.95,
+        "recency": 9.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2795,9 +2826,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a9cfffec16b0",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:00:00Z",
-      "source_detection_latency_seconds": 4762.0,
+      "source_detection_latency_seconds": 5080.0,
       "factual_update": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
       "source": "Variety",
       "source_tier": 3,
@@ -2811,17 +2842,17 @@
         "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/"
       ],
       "risk_flags": [],
-      "age_minutes": 79.4
+      "age_minutes": 84.7
     },
     {
       "id": "a189b17dca82",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.95,
+      "urgency_score": 21.43,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.95,
+        "recency": 9.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2832,9 +2863,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "14ee74734511",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:00:00Z",
-      "source_detection_latency_seconds": 4762.0,
+      "source_detection_latency_seconds": 5080.0,
       "factual_update": "Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia Nixon",
       "source": "Deadline",
       "source_tier": 3,
@@ -2848,17 +2879,17 @@
         "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/"
       ],
       "risk_flags": [],
-      "age_minutes": 79.4
+      "age_minutes": 84.7
     },
     {
       "id": "8a5f0c544e36",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.29,
+      "urgency_score": 20.81,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.29,
+        "recency": 8.81,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2869,9 +2900,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "68c1f3572fe4",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:53:12Z",
-      "source_detection_latency_seconds": 5170.0,
+      "source_detection_latency_seconds": 5488.0,
       "factual_update": "What the Protect College Sports Act really changes in chaotic NCAA landscape",
       "source": "New York Post",
       "source_tier": 3,
@@ -2885,17 +2916,17 @@
         "https://nypost.com/2026/12/20/sports/protect-college-sports-act-explained-nil-transfers-international-players/"
       ],
       "risk_flags": [],
-      "age_minutes": 86.2
+      "age_minutes": 91.5
     },
     {
-      "id": "7c0b9f1c6f4b",
+      "id": "f03503d6d82d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.23,
+      "urgency_score": 19.21,
       "score_components": {
         "source_trust": 2,
-        "recency": 16.23,
+        "recency": 15.21,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2906,33 +2937,33 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T03:48:57Z",
-      "source_detection_latency_seconds": 1825.0,
-      "factual_update": "Spencer Pratt says GOP lost messaging edge: ‘The Republican brand sucks’",
-      "source": "Washington Examiner",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T03:47:44Z",
+      "source_detection_latency_seconds": 2216.0,
+      "factual_update": "Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings",
+      "source": "CBS Sports",
       "source_tier": 3,
-      "primary_source_link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841042/spencer-pratt-says-gop-lost-messaging-edge/",
+      "primary_source_link": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "Washington Examiner"
+        "CBS Sports"
       ],
       "corroborating_links": [
-        "https://www.washingtonexaminer.com/news/campaigns/presidential/4841042/spencer-pratt-says-gop-lost-messaging-edge/"
+        "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/"
       ],
       "risk_flags": [],
-      "age_minutes": 30.4
+      "age_minutes": 36.9
     },
     {
       "id": "7db7108b429d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.56,
+      "urgency_score": 19.17,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.56,
+        "recency": 7.17,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2943,9 +2974,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "086e2023fe3b",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:32:30Z",
-      "source_detection_latency_seconds": 6412.0,
+      "source_detection_latency_seconds": 6730.0,
       "factual_update": "Who’s Disadvantaged?",
       "source": "Power Line",
       "source_tier": 3,
@@ -2959,17 +2990,17 @@
         "https://www.powerlineblog.com/archives/2026/12/whos-disadvantaged.php"
       ],
       "risk_flags": [],
-      "age_minutes": 106.9
+      "age_minutes": 112.2
     },
     {
       "id": "2b140e43ca33",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.08,
+      "urgency_score": 17.77,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.08,
+        "recency": 5.77,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2980,9 +3011,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "67e04316b6c5",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T02:10:46Z",
-      "source_detection_latency_seconds": 7716.0,
+      "source_detection_latency_seconds": 8034.0,
       "factual_update": "Week 15 overreactions: Aaron Rodgers was right? Bears, Bengals aren't Super Bowl caliber team?",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2996,84 +3027,10 @@
         "https://www.cbssports.com/nfl/news/nfl-week-15-overreactions-nfc-east-commanders-giants-bengals-bears/"
       ],
       "risk_flags": [],
-      "age_minutes": 128.6
+      "age_minutes": 133.9
     },
     {
       "id": "35456fd409a9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.5,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.5,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "4647c09a5ab2",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T02:00:42Z",
-      "source_detection_latency_seconds": 8320.0,
-      "factual_update": "NBC News’s Kristen Welker Forces Rep Massie To Admit Accusation Of Melania Trump Connection To Epstein Files Is Just Speculation",
-      "source": "Daily Caller",
-      "source_tier": 3,
-      "primary_source_link": "https://dailycaller.com/2026/12/20/nbc-news-meet-press-kristen-welker-presses-thomas-massie-melania-trump-jeffrey-epstein-claims-apology-speculation",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Daily Caller"
-      ],
-      "corroborating_links": [
-        "https://dailycaller.com/2026/12/20/nbc-news-meet-press-kristen-welker-presses-thomas-massie-melania-trump-jeffrey-epstein-claims-apology-speculation"
-      ],
-      "risk_flags": [],
-      "age_minutes": 138.7
-    },
-    {
-      "id": "4a6bce263c68",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.49,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.49,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "fe1fd87cfa9e",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T02:00:37Z",
-      "source_detection_latency_seconds": 8325.0,
-      "factual_update": "Campus Turmoil as U. Louisville Reforms Discriminatory Scholarships After Equal Protection Project Complaint",
-      "source": "Legal Insurrection",
-      "source_tier": 3,
-      "primary_source_link": "https://legalinsurrection.com/2026/12/campus-turmoil-as-u-louisville-reforms-discriminatory-scholarships-after-equal-protection-project-complaint/?utm_source=rss&utm_medium=rss&utm_campaign=campus-turmoil-as-u-louisville-reforms-discriminatory-scholarships-after-equal-protection-project-complaint",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Legal Insurrection"
-      ],
-      "corroborating_links": [
-        "https://legalinsurrection.com/2026/12/campus-turmoil-as-u-louisville-reforms-discriminatory-scholarships-after-equal-protection-project-complaint/?utm_source=rss&utm_medium=rss&utm_campaign=campus-turmoil-as-u-louisville-reforms-discriminatory-scholarships-after-equal-protection-project-complaint"
-      ],
-      "risk_flags": [],
-      "age_minutes": 138.7
-    },
-    {
-      "id": "b7ddad34dfe1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -3090,10 +3047,84 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "4647c09a5ab2",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T02:00:42Z",
+      "source_detection_latency_seconds": 8638.0,
+      "factual_update": "NBC News’s Kristen Welker Forces Rep Massie To Admit Accusation Of Melania Trump Connection To Epstein Files Is Just Speculation",
+      "source": "Daily Caller",
+      "source_tier": 3,
+      "primary_source_link": "https://dailycaller.com/2026/12/20/nbc-news-meet-press-kristen-welker-presses-thomas-massie-melania-trump-jeffrey-epstein-claims-apology-speculation",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Daily Caller"
+      ],
+      "corroborating_links": [
+        "https://dailycaller.com/2026/12/20/nbc-news-meet-press-kristen-welker-presses-thomas-massie-melania-trump-jeffrey-epstein-claims-apology-speculation"
+      ],
+      "risk_flags": [],
+      "age_minutes": 144.0
+    },
+    {
+      "id": "4a6bce263c68",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.21,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.21,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "fe1fd87cfa9e",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T02:00:37Z",
+      "source_detection_latency_seconds": 8643.0,
+      "factual_update": "Campus Turmoil as U. Louisville Reforms Discriminatory Scholarships After Equal Protection Project Complaint",
+      "source": "Legal Insurrection",
+      "source_tier": 3,
+      "primary_source_link": "https://legalinsurrection.com/2026/12/campus-turmoil-as-u-louisville-reforms-discriminatory-scholarships-after-equal-protection-project-complaint/?utm_source=rss&utm_medium=rss&utm_campaign=campus-turmoil-as-u-louisville-reforms-discriminatory-scholarships-after-equal-protection-project-complaint",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Legal Insurrection"
+      ],
+      "corroborating_links": [
+        "https://legalinsurrection.com/2026/12/campus-turmoil-as-u-louisville-reforms-discriminatory-scholarships-after-equal-protection-project-complaint/?utm_source=rss&utm_medium=rss&utm_campaign=campus-turmoil-as-u-louisville-reforms-discriminatory-scholarships-after-equal-protection-project-complaint"
+      ],
+      "risk_flags": [],
+      "age_minutes": 144.0
+    },
+    {
+      "id": "b7ddad34dfe1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 16.94,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 4.94,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "f4b3ebea6373",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:55:21Z",
-      "source_detection_latency_seconds": 8641.0,
+      "source_detection_latency_seconds": 8959.0,
       "factual_update": "Ha! Democrats Know They're Going to Choke As the Majority.",
       "source": "PJ Media",
       "source_tier": 3,
@@ -3107,54 +3138,17 @@
         "https://pjmedia.com/matt-margolis/2026/12/20/ha-democrats-know-theyre-gonna-choke-as-the-majority-n4960623"
       ],
       "risk_flags": [],
-      "age_minutes": 144.0
-    },
-    {
-      "id": "646c15e88909",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 17.07,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.07,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "63213cadc161",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T01:52:32Z",
-      "source_detection_latency_seconds": 8810.0,
-      "factual_update": "Former Hollywood pastor to the stars Carl Lentz admits ‘I lied to God, I lied to myself’ while preaching during affair",
-      "source": "Page Six",
-      "source_tier": 3,
-      "primary_source_link": "https://pagesix.com/2026/12/20/celebrity-news/former-hollywood-pastor-to-the-stars-carl-lentz-admits-i-lied-to-god-i-lied-to-myself-while-preaching-during-affair/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Page Six"
-      ],
-      "corroborating_links": [
-        "https://pagesix.com/2026/12/20/celebrity-news/former-hollywood-pastor-to-the-stars-carl-lentz-admits-i-lied-to-god-i-lied-to-myself-while-preaching-during-affair/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 146.8
+      "age_minutes": 149.3
     },
     {
       "id": "b370b08941b8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.0,
+      "urgency_score": 16.84,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.0,
+        "recency": 2.84,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3165,9 +3159,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "af3e8cd4df60",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:00:00Z",
-      "source_detection_latency_seconds": 11962.0,
+      "source_detection_latency_seconds": 12280.0,
       "factual_update": "This website sells Apple products you can't buy from Apple itself",
       "source": "Engadget",
       "source_tier": 3,
@@ -3182,17 +3176,54 @@
         "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/"
       ],
       "risk_flags": [],
-      "age_minutes": 199.4
+      "age_minutes": 204.7
+    },
+    {
+      "id": "646c15e88909",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 16.81,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 4.81,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "63213cadc161",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
+      "source_published_at": "2026-12-21T01:52:32Z",
+      "source_detection_latency_seconds": 9128.0,
+      "factual_update": "Former Hollywood pastor to the stars Carl Lentz admits ‘I lied to God, I lied to myself’ while preaching during affair",
+      "source": "Page Six",
+      "source_tier": 3,
+      "primary_source_link": "https://pagesix.com/2026/12/20/celebrity-news/former-hollywood-pastor-to-the-stars-carl-lentz-admits-i-lied-to-god-i-lied-to-myself-while-preaching-during-affair/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Page Six"
+      ],
+      "corroborating_links": [
+        "https://pagesix.com/2026/12/20/celebrity-news/former-hollywood-pastor-to-the-stars-carl-lentz-admits-i-lied-to-god-i-lied-to-myself-while-preaching-during-affair/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 152.1
     },
     {
       "id": "f6bb016ad37f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.6,
+      "urgency_score": 16.36,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.6,
+        "recency": 4.36,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3203,9 +3234,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9cd47a7db803",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:42:46Z",
-      "source_detection_latency_seconds": 9396.0,
+      "source_detection_latency_seconds": 9714.0,
       "factual_update": "Beijing’s Campaign to Target Shen Yun: What to Know",
       "source": "The Epoch Times",
       "source_tier": 3,
@@ -3219,17 +3250,17 @@
         "https://www.theepochtimes.com/china/beijings-campaign-to-target-shen-yun-what-to-know-6138453"
       ],
       "risk_flags": [],
-      "age_minutes": 156.6
+      "age_minutes": 161.9
     },
     {
       "id": "f5064c4ae398",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.28,
+      "urgency_score": 16.06,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.28,
+        "recency": 4.06,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3240,9 +3271,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "133d0d140b13",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:35:34Z",
-      "source_detection_latency_seconds": 9828.0,
+      "source_detection_latency_seconds": 10146.0,
       "factual_update": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -3256,17 +3287,17 @@
         "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/"
       ],
       "risk_flags": [],
-      "age_minutes": 163.8
+      "age_minutes": 169.1
     },
     {
       "id": "7d1a36a64f1f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.05,
+      "urgency_score": 15.84,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.05,
+        "recency": 3.84,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3277,9 +3308,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "dabf1023bf34",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:30:01Z",
-      "source_detection_latency_seconds": 10161.0,
+      "source_detection_latency_seconds": 10479.0,
       "factual_update": "Why kids with ADHD are more likely to get injured, and what to do about it",
       "source": "Medical Xpress",
       "source_tier": 3,
@@ -3293,17 +3324,17 @@
         "https://medicalxpress.com/news/2026-12-kids-adhd.html"
       ],
       "risk_flags": [],
-      "age_minutes": 169.3
+      "age_minutes": 174.6
     },
     {
       "id": "94cbbceec8f9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.66,
+      "urgency_score": 15.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.66,
+        "recency": 3.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3314,9 +3345,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "43aeb5195bfd",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:20:00Z",
-      "source_detection_latency_seconds": 10762.0,
+      "source_detection_latency_seconds": 11080.0,
       "factual_update": "The Gingerbread Man Who Escaped the Oven Shares His Around the World Adventures",
       "source": "Hot Air",
       "source_tier": 3,
@@ -3330,17 +3361,17 @@
         "https://hotair.com/headlines/2026/12/18/the-gingerbread-man-who-escaped-the-oven-shares-his-around-the-world-adventures-n3822071"
       ],
       "risk_flags": [],
-      "age_minutes": 179.4
+      "age_minutes": 184.7
     },
     {
       "id": "2868aef5ea85",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.6,
+      "urgency_score": 15.42,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.6,
+        "recency": 3.42,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3351,9 +3382,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "469ffc29f7c5",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:18:27Z",
-      "source_detection_latency_seconds": 10855.0,
+      "source_detection_latency_seconds": 11173.0,
       "factual_update": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
       "source": "Variety",
       "source_tier": 3,
@@ -3367,17 +3398,17 @@
         "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/"
       ],
       "risk_flags": [],
-      "age_minutes": 180.9
+      "age_minutes": 186.2
     },
     {
       "id": "6053a650183e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.27,
+      "urgency_score": 15.1,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.27,
+        "recency": 3.1,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3388,9 +3419,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "46b240b63da4",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:08:41Z",
-      "source_detection_latency_seconds": 11441.0,
+      "source_detection_latency_seconds": 11759.0,
       "factual_update": "Nicole Richie Shares Rare Family Video With Daughter Kate Madden",
       "source": "E! News",
       "source_tier": 3,
@@ -3404,17 +3435,17 @@
         "https://www.eonline.com/news/1438976/nicole-richie-shares-rare-video-with-joel-madden-daughter-kate-madden?cmpid=rss-syndicate-genericrss-us-top_stories"
       ],
       "risk_flags": [],
-      "age_minutes": 190.7
+      "age_minutes": 196.0
     },
     {
       "id": "7fd1d6a28d69",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.05,
+      "urgency_score": 14.9,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.05,
+        "recency": 2.9,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3425,9 +3456,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1814004aafa0",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:01:54Z",
-      "source_detection_latency_seconds": 11848.0,
+      "source_detection_latency_seconds": 12166.0,
       "factual_update": "NFL Week 15 winners and losers: Panthers, Jaguars clinch divisions while hot-seat coaches reach new lows",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -3441,17 +3472,17 @@
         "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/"
       ],
       "risk_flags": [],
-      "age_minutes": 197.5
+      "age_minutes": 202.8
     },
     {
       "id": "25450f71088f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.05,
+      "urgency_score": 14.89,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.05,
+        "recency": 2.89,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3462,9 +3493,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0fb16f5e5a58",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T01:01:44Z",
-      "source_detection_latency_seconds": 11858.0,
+      "source_detection_latency_seconds": 12176.0,
       "factual_update": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -3478,17 +3509,17 @@
         "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/"
       ],
       "risk_flags": [],
-      "age_minutes": 197.6
+      "age_minutes": 202.9
     },
     {
       "id": "c2d405ac33ac",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.97,
+      "urgency_score": 14.82,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.97,
+        "recency": 2.82,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3499,9 +3530,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "eb5199519984",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:59:06Z",
-      "source_detection_latency_seconds": 12016.0,
+      "source_detection_latency_seconds": 12334.0,
       "factual_update": "New York’s fanciest plastic surgeons are so in demand this season, they can’t take holiday vacations",
       "source": "Page Six",
       "source_tier": 3,
@@ -3515,17 +3546,17 @@
         "https://pagesix.com/2026/12/20/society/new-yorks-top-plastic-surgeons-are-so-in-demand-this-season-they-cant-take-holiday-vacations/"
       ],
       "risk_flags": [],
-      "age_minutes": 200.3
+      "age_minutes": 205.6
     },
     {
       "id": "6ad0567c0c09",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.77,
+      "urgency_score": 14.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.77,
+        "recency": 2.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3536,9 +3567,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "449f7b6c395a",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:52:18Z",
-      "source_detection_latency_seconds": 12424.0,
+      "source_detection_latency_seconds": 12742.0,
       "factual_update": "Trump Extends Deadline for Group Probing Alleged Election Interference",
       "source": "The Epoch Times",
       "source_tier": 3,
@@ -3552,17 +3583,17 @@
         "https://www.theepochtimes.com/us/trump-extends-deadline-for-group-probing-alleged-election-interference-6139362"
       ],
       "risk_flags": [],
-      "age_minutes": 207.1
+      "age_minutes": 212.4
     },
     {
       "id": "3812b87feed2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.61,
+      "urgency_score": 14.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.61,
+        "recency": 2.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3573,9 +3604,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c6f35966547c",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:46:05Z",
-      "source_detection_latency_seconds": 12797.0,
+      "source_detection_latency_seconds": 13115.0,
       "factual_update": "Lions vs. Vikings odds, picks, prediction, time: Use Polymarket promo code CBSSPORTS for $25 bonus on SNF",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -3589,17 +3620,17 @@
         "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-picks-prediction-time-use-polymarket-promo-code-cbssports-for-25-bonus-on-snf/"
       ],
       "risk_flags": [],
-      "age_minutes": 213.3
+      "age_minutes": 218.6
     },
     {
       "id": "510181f79407",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.45,
+      "urgency_score": 14.33,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.45,
+        "recency": 2.33,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3610,9 +3641,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "bc52e1163111",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:40:00Z",
-      "source_detection_latency_seconds": 13162.0,
+      "source_detection_latency_seconds": 13480.0,
       "factual_update": "Reindeer Dreams",
       "source": "Hot Air",
       "source_tier": 3,
@@ -3626,17 +3657,17 @@
         "https://hotair.com/headlines/2026/12/20/reindeer-dreams-n3822057"
       ],
       "risk_flags": [],
-      "age_minutes": 219.4
+      "age_minutes": 224.7
     },
     {
       "id": "450dfcb184d7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.42,
+      "urgency_score": 14.3,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.42,
+        "recency": 2.3,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3646,10 +3677,10 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "4647c09a5ab2",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "matched_storyline_id": "fdc301401071",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T00:38:50Z",
-      "source_detection_latency_seconds": 13232.0,
+      "source_detection_latency_seconds": 13550.0,
       "factual_update": "Report: Israel’s Eisenkot Breaks with Netanyahu on Iran Regime Change — Seeks Joint Strategy with Trump",
       "source": "Breitbart",
       "source_tier": 3,
@@ -3663,81 +3694,7 @@
         "https://www.breitbart.com/politics/2026/12/20/report-israels-eisenkot-breaks-with-netanyahu-on-iran-regime-change-seeks-joint-strategy-with-trump/"
       ],
       "risk_flags": [],
-      "age_minutes": 220.5
-    },
-    {
-      "id": "c1b331a4589c",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.09,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.09,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T00:23:57Z",
-      "source_detection_latency_seconds": 14125.0,
-      "factual_update": "Klobuchar: Resistance to Operation Metro Surge among ‘top civil rights movements of our century’",
-      "source": "The Hill",
-      "source_tier": 2,
-      "primary_source_link": "https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "The Hill"
-      ],
-      "corroborating_links": [
-        "https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 235.4
-    },
-    {
-      "id": "c76a34fb3e8e",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.0,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.0,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "c8098c9c863f",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
-      "source_published_at": "2026-12-21T00:19:47Z",
-      "source_detection_latency_seconds": 14375.0,
-      "factual_update": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 239.6
+      "age_minutes": 225.8
     },
     {
       "id": "bbb057ac2b9e",
@@ -3747,7 +3704,7 @@
       "urgency_score": 0,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.32,
+        "recency": 10.74,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3758,9 +3715,9 @@
         "risk_penalty": -35
       },
       "matched_storyline_id": "1a14ed130fd4",
-      "detected_at": "2026-12-21T04:19:21.996048Z",
+      "detected_at": "2026-12-21T04:24:39.996524Z",
       "source_published_at": "2026-12-21T03:12:55Z",
-      "source_detection_latency_seconds": 3987.0,
+      "source_detection_latency_seconds": 4305.0,
       "factual_update": "Western Michigan vs. Texas State CFB picks: Could be run-heavy Potato Bowl matinee with two stellar tailbacks",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -3776,10 +3733,16 @@
       "risk_flags": [
         "unconfirmed_claim"
       ],
-      "age_minutes": 66.4
+      "age_minutes": 71.7
     }
   ],
   "publication_outcomes": [
+    {
+      "candidate_id": "fde4cbc63527",
+      "status": "editorially_suppressed",
+      "storyline_id": "cf888fdc9f14",
+      "reason": "insufficient_material_developments,insufficient_independent_sources,insufficient_coverage"
+    },
     {
       "candidate_id": "17ebb134d264",
       "status": "editorially_suppressed",

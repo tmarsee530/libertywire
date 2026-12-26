@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:46:40.083983Z",
+  "generated_at": "2026-12-26T07:52:08.057668Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,20 +7,20 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 51,
-    "candidate_events": 41,
-    "fast_path_events": 1,
-    "held_for_normal_path": 40,
-    "duplicate_reports_suppressed": 10,
-    "duplicate_event_rate_pct": 19.61,
-    "median_source_detection_latency_seconds": 389.1,
+    "reports_evaluated": 49,
+    "candidate_events": 38,
+    "fast_path_events": 2,
+    "held_for_normal_path": 36,
+    "duplicate_reports_suppressed": 11,
+    "duplicate_event_rate_pct": 22.45,
+    "median_source_detection_latency_seconds": 216.6,
     "high_urgency_capture_pct": 100.0,
-    "published_fast_path_events": 0,
-    "detection_to_publication_latency_seconds": null,
+    "published_fast_path_events": 1,
+    "detection_to_publication_latency_seconds": 47.3,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 0,
+      "published": 1,
       "editorially_suppressed": 1,
       "deferred": 0,
       "missed": 0
@@ -29,14 +29,65 @@
   },
   "candidates": [
     {
+      "id": "99283032405b",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 86.86,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.86,
+        "magnitude": 24,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 12,
+        "independent_confirmations": 6,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "377dc7fbc589",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
+      "source_published_at": "2026-12-26T07:46:50Z",
+      "source_detection_latency_seconds": 318.1,
+      "factual_update": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+      "independent_source_count": 5,
+      "trusted_independent_source_count": 2,
+      "corroborating_sources": [
+        "BBC News",
+        "CBS News",
+        "New York Post",
+        "The Christian Post",
+        "Washington Examiner"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/25/sports/rams-studs-and-duds-matthew-stafford-sean-mcvay-falter-in-crushing-christmas-day-loss-to-seahawks/",
+        "https://nypost.com/2026/12/25/sports/walker-kessler-lakers-punkd-76ers-loss/",
+        "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+        "https://www.christianpost.com/voices/are-we-machines-or-gods-christmas-has-a-better-answer.html",
+        "https://www.christianpost.com/voices/have-some-christmas-courage-like-chinas-christians.html",
+        "https://www.christianpost.com/voices/the-real-war-on-christmas-is-in-nigeria.html",
+        "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 5.3,
+      "published_storyline_id": "377dc7fbc589",
+      "published_at": "2026-12-26T07:52:55.363736Z",
+      "detection_to_publication_latency_seconds": 47.3
+    },
+    {
       "id": "17ebb134d264",
       "path": "breaking",
       "eligible": true,
       "reason": "trusted_primary_source",
-      "urgency_score": 68.62,
+      "urgency_score": 69.58,
       "score_components": {
         "source_trust": 15,
-        "recency": 20.62,
+        "recency": 21.58,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -47,9 +98,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T07:40:11Z",
-      "source_detection_latency_seconds": 389.1,
+      "detected_at": "2026-12-26T07:52:08.057668Z",
+      "source_published_at": "2026-12-26T07:50:13Z",
+      "source_detection_latency_seconds": 115.1,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -63,63 +114,17 @@
         "https://www.nhc.noaa.gov/"
       ],
       "risk_flags": [],
-      "age_minutes": 6.5
-    },
-    {
-      "id": "773eafd3b663",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 79.06,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 19.06,
-        "magnitude": 24,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 12,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "377dc7fbc589",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T07:32:20Z",
-      "source_detection_latency_seconds": 860.1,
-      "factual_update": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 4,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News",
-        "New York Post",
-        "The Christian Post",
-        "Washington Examiner"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/25/sports/rams-studs-and-duds-matthew-stafford-sean-mcvay-falter-in-crushing-christmas-day-loss-to-seahawks/",
-        "https://nypost.com/2026/12/25/sports/walker-kessler-lakers-punkd-76ers-loss/",
-        "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "https://www.christianpost.com/voices/are-we-machines-or-gods-christmas-has-a-better-answer.html",
-        "https://www.christianpost.com/voices/have-some-christmas-courage-like-chinas-christians.html",
-        "https://www.christianpost.com/voices/the-real-war-on-christmas-is-in-nigeria.html",
-        "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 14.3
+      "age_minutes": 1.9
     },
     {
       "id": "5cc9cfcaba62",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 52.57,
+      "urgency_score": 52.17,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.57,
+        "recency": 7.17,
         "magnitude": 12,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -130,9 +135,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fabb031decec",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:07:19Z",
-      "source_detection_latency_seconds": 9561.1,
+      "source_detection_latency_seconds": 9889.1,
       "factual_update": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
       "source": "CBS News",
       "source_tier": 2,
@@ -148,17 +153,17 @@
         "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
       ],
       "risk_flags": [],
-      "age_minutes": 106.7
+      "age_minutes": 112.1
     },
     {
       "id": "81b6e19d0342",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 48.9,
+      "urgency_score": 48.74,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.9,
+        "recency": 2.74,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -169,9 +174,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "58d7135a3a14",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T04:23:55Z",
-      "source_detection_latency_seconds": 12165.1,
+      "source_detection_latency_seconds": 12493.1,
       "factual_update": "US warship spotted headed for Cuba",
       "source": "ABC News",
       "source_tier": 2,
@@ -187,17 +192,17 @@
         "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
       ],
       "risk_flags": [],
-      "age_minutes": 202.8
+      "age_minutes": 208.2
     },
     {
       "id": "8c05c50727ca",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 44.84,
+      "urgency_score": 44.59,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.84,
+        "recency": 4.59,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -208,9 +213,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7c35b38edd71",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:15:20Z",
-      "source_detection_latency_seconds": 9080.1,
+      "source_detection_latency_seconds": 9408.1,
       "factual_update": "Ukrainian mother determined to keep holiday spirit despite war",
       "source": "CBS News",
       "source_tier": 2,
@@ -226,17 +231,17 @@
         "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/"
       ],
       "risk_flags": [],
-      "age_minutes": 151.3
+      "age_minutes": 156.8
     },
     {
       "id": "234181cee900",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 39.52,
+      "urgency_score": 38.43,
       "score_components": {
         "source_trust": 2,
-        "recency": 20.52,
+        "recency": 19.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -247,9 +252,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6ff4e19988fd",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T07:39:43Z",
-      "source_detection_latency_seconds": 417.1,
+      "source_detection_latency_seconds": 745.1,
       "factual_update": "Ohio man allegedly killed by his two pals over PlayStation 5: court docs",
       "source": "New York Post",
       "source_tier": 3,
@@ -263,104 +268,30 @@
         "https://nypost.com/2026/12/26/us-news/ohio-man-gary-reece-allegedly-killed-by-his-two-pals-over-playstation-5-court-docs/"
       ],
       "risk_flags": [],
-      "age_minutes": 7.0
-    },
-    {
-      "id": "f56981a5a242",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 34.63,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 14.63,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "acf14475de47",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T07:05:51Z",
-      "source_detection_latency_seconds": 2449.1,
-      "factual_update": "Al Jazeera network banned from operating in Pakistan",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 40.8
-    },
-    {
-      "id": "f990c93955a2",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 33.14,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 5.14,
-        "magnitude": 12,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "bf9223d5f7f2",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T05:21:13Z",
-      "source_detection_latency_seconds": 8727.1,
-      "factual_update": "Warriors star rookie takes time out of Christmas game for heartwarming family moment",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/26/sports/warriors-star-rookie-heartwarming-family-moment-christmas-game/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/26/sports/warriors-star-rookie-heartwarming-family-moment-christmas-game/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 145.5
+      "age_minutes": 12.4
     },
     {
       "id": "f0847f2e9873",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.7,
+      "urgency_score": 37.7,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.7,
+        "recency": 17.7,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
+        "existing_timeline_interest": 8,
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "matched_storyline_id": "9386db5c3a60",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T07:30:24Z",
-      "source_detection_latency_seconds": 976.1,
+      "source_detection_latency_seconds": 1304.1,
       "factual_update": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
       "source": "Fox News",
       "source_tier": 2,
@@ -374,17 +305,54 @@
         "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
       ],
       "risk_flags": [],
-      "age_minutes": 16.3
+      "age_minutes": 21.7
     },
     {
-      "id": "22a5f061b11e",
+      "id": "f56981a5a242",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.1,
+      "urgency_score": 33.85,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 13.85,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "acf14475de47",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
+      "source_published_at": "2026-12-26T07:05:51Z",
+      "source_detection_latency_seconds": 2777.1,
+      "factual_update": "Al Jazeera network banned from operating in Pakistan",
+      "source": "BBC News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC News"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 46.3
+    },
+    {
+      "id": "f990c93955a2",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.86,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.1,
+        "recency": 4.86,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -394,34 +362,34 @@
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "40504be6c4ab",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T03:51:46Z",
-      "source_detection_latency_seconds": 14094.1,
-      "factual_update": "Steve Kerr praises ‘hell of a trade’ that Warriors should have made",
+      "matched_storyline_id": "bf9223d5f7f2",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
+      "source_published_at": "2026-12-26T05:21:13Z",
+      "source_detection_latency_seconds": 9055.1,
+      "factual_update": "Warriors star rookie takes time out of Christmas game for heartwarming family moment",
       "source": "New York Post",
       "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/25/sports/warriors-steve-kerr-praises-nuggets-trade/",
+      "primary_source_link": "https://nypost.com/2026/12/26/sports/warriors-star-rookie-heartwarming-family-moment-christmas-game/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
         "New York Post"
       ],
       "corroborating_links": [
-        "https://nypost.com/2026/12/25/sports/warriors-steve-kerr-praises-nuggets-trade/"
+        "https://nypost.com/2026/12/26/sports/warriors-star-rookie-heartwarming-family-moment-christmas-game/"
       ],
       "risk_flags": [],
-      "age_minutes": 234.9
+      "age_minutes": 150.9
     },
     {
       "id": "9e0b75cd8211",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.96,
+      "urgency_score": 29.43,
       "score_components": {
         "source_trust": 10,
-        "recency": 9.96,
+        "recency": 9.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -432,9 +400,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "cf00209c1a8a",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T06:27:25Z",
-      "source_detection_latency_seconds": 4755.1,
+      "source_detection_latency_seconds": 5083.1,
       "factual_update": "Who am I? Plus today's other quizzes",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -448,17 +416,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 79.3
+      "age_minutes": 84.7
     },
     {
       "id": "e0089eed291d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.76,
+      "urgency_score": 29.24,
       "score_components": {
         "source_trust": 10,
-        "recency": 9.76,
+        "recency": 9.24,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -469,9 +437,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6307b5532ac0",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T06:25:23Z",
-      "source_detection_latency_seconds": 4877.1,
+      "source_detection_latency_seconds": 5205.1,
       "factual_update": "The reasons behind Liverpool's curious running stats",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -485,17 +453,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 81.3
+      "age_minutes": 86.8
     },
     {
       "id": "acfaf643d090",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.37,
+      "urgency_score": 29.14,
       "score_components": {
         "source_trust": 15,
-        "recency": 4.37,
+        "recency": 4.14,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -506,9 +474,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4385da6e0038",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:05:00Z",
-      "source_detection_latency_seconds": 9700.1,
+      "source_detection_latency_seconds": 10028.1,
       "factual_update": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
       "source": "NASA News",
       "source_tier": 1,
@@ -522,17 +490,17 @@
         "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
       ],
       "risk_flags": [],
-      "age_minutes": 161.7
+      "age_minutes": 167.1
     },
     {
       "id": "83d2502c652d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.85,
+      "urgency_score": 28.59,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.85,
+        "recency": 4.59,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -543,9 +511,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a962e88de5d3",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T04:39:19Z",
-      "source_detection_latency_seconds": 11241.1,
+      "source_detection_latency_seconds": 11569.1,
       "factual_update": "Seahawks put themselves on verge of playoff spot by beating division rival Rams",
       "source": "Fox News",
       "source_tier": 2,
@@ -561,17 +529,17 @@
         "https://www.foxnews.com/outkick-sports/seahawks-verge-playoff-spot-beating-division-rival-rams"
       ],
       "risk_flags": [],
-      "age_minutes": 151.3
+      "age_minutes": 156.8
     },
     {
       "id": "ee650a0d8f0f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.13,
+      "urgency_score": 27.7,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.13,
+        "recency": 7.7,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -582,9 +550,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5e26c2175b82",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T06:07:10Z",
-      "source_detection_latency_seconds": 5970.1,
+      "source_detection_latency_seconds": 6298.1,
       "factual_update": "Unlicensed betting sponsors to be banned from Premier League",
       "source": "BBC News",
       "source_tier": 2,
@@ -598,17 +566,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 99.5
+      "age_minutes": 105.0
     },
     {
       "id": "f01319554495",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.2,
+      "urgency_score": 25.98,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.2,
+        "recency": 3.98,
         "magnitude": 6,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -619,9 +587,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0bb0dd15ceff",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:01:10Z",
-      "source_detection_latency_seconds": 9930.1,
+      "source_detection_latency_seconds": 10258.1,
       "factual_update": "‘God’s Kingdom is growing’: FCA saw nearly 50K decisions for Christ during latest fiscal year",
       "source": "The Christian Post",
       "source_tier": 3,
@@ -635,17 +603,17 @@
         "https://www.christianpost.com/news/fca-saw-nearly-50k-decisions-for-christ-during-latest-fiscal-year.html"
       ],
       "risk_flags": [],
-      "age_minutes": 165.5
+      "age_minutes": 171.0
     },
     {
       "id": "777fed8c458f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.89,
+      "urgency_score": 25.15,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.89,
+        "recency": 13.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -656,9 +624,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d3130bdd880d",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T07:00:40Z",
-      "source_detection_latency_seconds": 2760.1,
+      "source_detection_latency_seconds": 3088.1,
       "factual_update": "A Fortress of Hope for New Year 2027",
       "source": "American Greatness",
       "source_tier": 3,
@@ -672,17 +640,17 @@
         "https://amgreatness.com/2026/12/26/a-fortress-of-hope-for-new-year-2027/"
       ],
       "risk_flags": [],
-      "age_minutes": 46.0
+      "age_minutes": 51.5
     },
     {
       "id": "31c88ac64f86",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.88,
+      "urgency_score": 25.14,
       "score_components": {
         "source_trust": 2,
-        "recency": 13.88,
+        "recency": 13.14,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -693,9 +661,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a191f14908cc",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T07:00:38Z",
-      "source_detection_latency_seconds": 2762.1,
+      "source_detection_latency_seconds": 3090.1,
       "factual_update": "Why Conservatives Must Rediscover the Civilization They Profess to Defend",
       "source": "American Greatness",
       "source_tier": 3,
@@ -709,17 +677,17 @@
         "https://amgreatness.com/2026/12/26/why-conservatives-must-rediscover-the-civilization-they-profess-to-defend/"
       ],
       "risk_flags": [],
-      "age_minutes": 46.0
+      "age_minutes": 51.5
     },
     {
       "id": "f8ff97e1807b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.26,
+      "urgency_score": 24.98,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.26,
+        "recency": 4.98,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -730,9 +698,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "db60e4930de4",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:23:39Z",
-      "source_detection_latency_seconds": 8581.1,
+      "source_detection_latency_seconds": 8909.1,
       "factual_update": "At least 14 elderly killed in retirement home fire in southern Brazil",
       "source": "BBC News",
       "source_tier": 2,
@@ -746,54 +714,17 @@
         "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 143.0
-    },
-    {
-      "id": "b3b06fcb5b82",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 24.9,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 12.9,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "2d851a74e1ac",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T06:53:17Z",
-      "source_detection_latency_seconds": 3203.1,
-      "factual_update": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
-      "source": "CBS Sports",
-      "source_tier": 3,
-      "primary_source_link": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBS Sports"
-      ],
-      "corroborating_links": [
-        "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 53.4
+      "age_minutes": 148.5
     },
     {
       "id": "22a9bda61c38",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.59,
+      "urgency_score": 24.35,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.59,
+        "recency": 4.35,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -804,9 +735,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a5959656370f",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:10:00Z",
-      "source_detection_latency_seconds": 9400.1,
+      "source_detection_latency_seconds": 9728.1,
       "factual_update": "Japan's defence minister admits communication failures in soldier's death",
       "source": "BBC News",
       "source_tier": 2,
@@ -820,17 +751,54 @@
         "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 156.7
+      "age_minutes": 162.1
+    },
+    {
+      "id": "b3b06fcb5b82",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.21,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 12.21,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2d851a74e1ac",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
+      "source_published_at": "2026-12-26T06:53:17Z",
+      "source_detection_latency_seconds": 3531.1,
+      "factual_update": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+      "source": "CBS Sports",
+      "source_tier": 3,
+      "primary_source_link": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "CBS Sports"
+      ],
+      "corroborating_links": [
+        "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 58.9
     },
     {
       "id": "cdc365721e1b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.53,
+      "urgency_score": 23.86,
       "score_components": {
         "source_trust": 2,
-        "recency": 12.53,
+        "recency": 11.86,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -841,9 +809,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e5537e2d367d",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T06:50:22Z",
-      "source_detection_latency_seconds": 3378.1,
+      "source_detection_latency_seconds": 3706.1,
       "factual_update": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
       "source": "Deadline",
       "source_tier": 3,
@@ -857,17 +825,17 @@
         "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/"
       ],
       "risk_flags": [],
-      "age_minutes": 56.3
+      "age_minutes": 61.8
     },
     {
       "id": "3ad2f33620f9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.85,
+      "urgency_score": 23.64,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.85,
+        "recency": 3.64,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -878,9 +846,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "34d84bc04153",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T04:52:17Z",
-      "source_detection_latency_seconds": 10463.1,
+      "source_detection_latency_seconds": 10791.1,
       "factual_update": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
       "source": "BBC News",
       "source_tier": 2,
@@ -894,91 +862,17 @@
         "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 174.4
-    },
-    {
-      "id": "f17a6a8fb845",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.8,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.8,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "bc9f0e118d4a",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T06:35:29Z",
-      "source_detection_latency_seconds": 4271.1,
-      "factual_update": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
-      "source": "CBS Sports",
-      "source_tier": 3,
-      "primary_source_link": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBS Sports"
-      ],
-      "corroborating_links": [
-        "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 71.2
-    },
-    {
-      "id": "7e77f33b6731",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.6,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.6,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "1152e8ac94df",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T04:45:32Z",
-      "source_detection_latency_seconds": 10868.1,
-      "factual_update": "Pentagon Suppliers Database Lists Restricted Chinese Companies: Report",
-      "source": "The Epoch Times",
-      "source_tier": 3,
-      "primary_source_link": "https://www.theepochtimes.com/china/pentagon-suppliers-database-lists-restricted-chinese-companies-report-6141388",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Epoch Times"
-      ],
-      "corroborating_links": [
-        "https://www.theepochtimes.com/china/pentagon-suppliers-database-lists-restricted-chinese-companies-report-6141388"
-      ],
-      "risk_flags": [],
-      "age_minutes": 181.1
+      "age_minutes": 179.9
     },
     {
       "id": "20263944ff00",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.57,
+      "urgency_score": 22.43,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.57,
+        "recency": 2.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -989,9 +883,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "df03138a26e8",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T04:11:58Z",
-      "source_detection_latency_seconds": 12882.1,
+      "source_detection_latency_seconds": 13210.1,
       "factual_update": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
       "source": "Fox News",
       "source_tier": 2,
@@ -1005,17 +899,54 @@
         "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border"
       ],
       "risk_flags": [],
-      "age_minutes": 214.7
+      "age_minutes": 220.2
     },
     {
-      "id": "08b269ed200c",
+      "id": "7e77f33b6731",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.07,
+      "urgency_score": 22.4,
       "score_components": {
-        "source_trust": 10,
-        "recency": 2.07,
+        "source_trust": 2,
+        "recency": 3.4,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "1152e8ac94df",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
+      "source_published_at": "2026-12-26T04:45:32Z",
+      "source_detection_latency_seconds": 11196.1,
+      "factual_update": "Pentagon Suppliers Database Lists Restricted Chinese Companies: Report",
+      "source": "The Epoch Times",
+      "source_tier": 3,
+      "primary_source_link": "https://www.theepochtimes.com/china/pentagon-suppliers-database-lists-restricted-chinese-companies-report-6141388",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Epoch Times"
+      ],
+      "corroborating_links": [
+        "https://www.theepochtimes.com/china/pentagon-suppliers-database-lists-restricted-chinese-companies-report-6141388"
+      ],
+      "risk_flags": [],
+      "age_minutes": 186.6
+    },
+    {
+      "id": "f17a6a8fb845",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.22,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 10.22,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1025,34 +956,34 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "ec9df501ad97",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T03:50:18Z",
-      "source_detection_latency_seconds": 14182.1,
-      "factual_update": "Rescuers search for survivors after deadly Ecuador landslides",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "matched_storyline_id": "bc9f0e118d4a",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
+      "source_published_at": "2026-12-26T06:35:29Z",
+      "source_detection_latency_seconds": 4599.1,
+      "factual_update": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+      "source": "CBS Sports",
+      "source_tier": 3,
+      "primary_source_link": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
       "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
+      "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "BBC News"
+        "CBS Sports"
       ],
       "corroborating_links": [
-        "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+        "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/"
       ],
       "risk_flags": [],
-      "age_minutes": 236.4
+      "age_minutes": 76.7
     },
     {
       "id": "fe86738cf869",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.44,
+      "urgency_score": 19.99,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.44,
+        "recency": 7.99,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1063,9 +994,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3c5b25b2cf66",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T06:10:54Z",
-      "source_detection_latency_seconds": 5746.1,
+      "source_detection_latency_seconds": 6074.1,
       "factual_update": "J.K. Rowling heaps praise on HBO’s new Harry Potter show, fiercely defends its most controversial casting",
       "source": "New York Post",
       "source_tier": 3,
@@ -1079,17 +1010,17 @@
         "https://pagesix.com/2026/12/26/entertainment/j-k-rowling-praises-hbos-harry-potter-show-fiercely-defends-casting/"
       ],
       "risk_flags": [],
-      "age_minutes": 95.8
+      "age_minutes": 101.2
     },
     {
       "id": "52cb82181f45",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.57,
+      "urgency_score": 19.17,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.57,
+        "recency": 7.17,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1100,9 +1031,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ad50c5988d91",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T06:00:00Z",
-      "source_detection_latency_seconds": 6400.1,
+      "source_detection_latency_seconds": 6728.1,
       "factual_update": "To Be a Mainer Is to Go Into the Woods",
       "source": "The Dispatch",
       "source_tier": 3,
@@ -1116,17 +1047,17 @@
         "https://thedispatch.com/article/maine-woods-identity-north/"
       ],
       "risk_flags": [],
-      "age_minutes": 106.7
+      "age_minutes": 112.1
     },
     {
       "id": "c4a08e391e2a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.57,
+      "urgency_score": 19.17,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.57,
+        "recency": 7.17,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1137,9 +1068,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6bab48c5254f",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T06:00:00Z",
-      "source_detection_latency_seconds": 6400.1,
+      "source_detection_latency_seconds": 6728.1,
       "factual_update": "‘Artificial’ Doesn’t Get Sam Altman",
       "source": "The Dispatch",
       "source_tier": 3,
@@ -1153,17 +1084,17 @@
         "https://thedispatch.com/article/artificial-review-sam-altman-openai-agi-elon-musk/"
       ],
       "risk_flags": [],
-      "age_minutes": 106.7
+      "age_minutes": 112.1
     },
     {
       "id": "3c610bf9574f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.86,
+      "urgency_score": 17.54,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.86,
+        "recency": 5.54,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1174,9 +1105,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "461d2ec39911",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:34:19Z",
-      "source_detection_latency_seconds": 7941.1,
+      "source_detection_latency_seconds": 8269.1,
       "factual_update": "Controversial play call by Sean McVay for Matthew Stafford continues to age worse",
       "source": "New York Post",
       "source_tier": 3,
@@ -1190,17 +1121,17 @@
         "https://nypost.com/2026/12/26/sports/sean-mcvay-controversial-qb-sneak-matthew-stafford/"
       ],
       "risk_flags": [],
-      "age_minutes": 132.4
+      "age_minutes": 137.8
     },
     {
       "id": "c970eda18b16",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.23,
+      "urgency_score": 16.95,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.23,
+        "recency": 4.95,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1211,9 +1142,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d09f20623810",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:23:04Z",
-      "source_detection_latency_seconds": 8616.1,
+      "source_detection_latency_seconds": 8944.1,
       "factual_update": "Owl’s attempt to snatch family’s chihuahua completely backfires after crashing ‘head first’ into parked car",
       "source": "New York Post",
       "source_tier": 3,
@@ -1227,17 +1158,17 @@
         "https://nypost.com/2026/12/26/us-news/georgia-owl-rescued-from-suv-grille-after-missing-chihuahua-target-officials/"
       ],
       "risk_flags": [],
-      "age_minutes": 143.6
+      "age_minutes": 149.1
     },
     {
       "id": "20650d7eb7c9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.39,
+      "urgency_score": 16.15,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.39,
+        "recency": 4.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1248,9 +1179,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1f6982e613e7",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:05:27Z",
-      "source_detection_latency_seconds": 9673.1,
+      "source_detection_latency_seconds": 10001.1,
       "factual_update": "Lakers coach alludes to potential changes after first losing streak",
       "source": "New York Post",
       "source_tier": 3,
@@ -1264,17 +1195,17 @@
         "https://nypost.com/2026/12/26/sports/lakers-jj-redick-potential-changes-first-losing-streak/"
       ],
       "risk_flags": [],
-      "age_minutes": 161.2
+      "age_minutes": 166.7
     },
     {
       "id": "236032336523",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.37,
+      "urgency_score": 16.14,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.37,
+        "recency": 4.14,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1285,9 +1216,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d03c15a240b5",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:05:00Z",
-      "source_detection_latency_seconds": 9700.1,
+      "source_detection_latency_seconds": 10028.1,
       "factual_update": "A Rocky Year Ends for Reform UK",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -1301,17 +1232,17 @@
         "https://www.theamericanconservative.com/a-rocky-year-ends-for-reform-uk/"
       ],
       "risk_flags": [],
-      "age_minutes": 161.7
+      "age_minutes": 167.1
     },
     {
       "id": "7ad2930f1840",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.28,
+      "urgency_score": 16.05,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.28,
+        "recency": 4.05,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1322,9 +1253,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "cd1081a6faf0",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:03:00Z",
-      "source_detection_latency_seconds": 9820.1,
+      "source_detection_latency_seconds": 10148.1,
       "factual_update": "The UAE Faces Pushback in Africa",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -1338,17 +1269,17 @@
         "https://www.theamericanconservative.com/the-uae-faces-pushback-in-africa/"
       ],
       "risk_flags": [],
-      "age_minutes": 163.7
+      "age_minutes": 169.1
     },
     {
       "id": "0dd935c61eb3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.28,
+      "urgency_score": 16.05,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.28,
+        "recency": 4.05,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1359,9 +1290,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "443af006decf",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:03:00Z",
-      "source_detection_latency_seconds": 9820.1,
+      "source_detection_latency_seconds": 10148.1,
       "factual_update": "She’s a Survivor",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -1375,17 +1306,17 @@
         "https://www.theamericanconservative.com/shes-a-survivor/"
       ],
       "risk_flags": [],
-      "age_minutes": 163.7
+      "age_minutes": 169.1
     },
     {
       "id": "cc14407ddfb3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.2,
+      "urgency_score": 15.97,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.2,
+        "recency": 3.97,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1396,9 +1327,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a745654cdaf9",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T05:01:00Z",
-      "source_detection_latency_seconds": 9940.1,
+      "source_detection_latency_seconds": 10268.1,
       "factual_update": "Automating Armageddon",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -1412,17 +1343,17 @@
         "https://www.theamericanconservative.com/automating-armageddon/"
       ],
       "risk_flags": [],
-      "age_minutes": 165.7
+      "age_minutes": 171.1
     },
     {
       "id": "65dfa4786172",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.89,
+      "urgency_score": 15.68,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.89,
+        "recency": 3.68,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1433,9 +1364,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "010a96d7331f",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T04:53:19Z",
-      "source_detection_latency_seconds": 10401.1,
+      "source_detection_latency_seconds": 10729.1,
       "factual_update": "Rams’ Sean McVay reveals who’s to blame for game-changing sequence",
       "source": "New York Post",
       "source_tier": 3,
@@ -1449,17 +1380,17 @@
         "https://nypost.com/2026/12/25/sports/rams-sean-mcvay-game-changing-sequence-seahawks/"
       ],
       "risk_flags": [],
-      "age_minutes": 173.4
+      "age_minutes": 178.8
     },
     {
       "id": "3e13ebe0028b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.3,
+      "urgency_score": 15.13,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.3,
+        "recency": 3.13,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1470,9 +1401,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fe6e024a7869",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T04:37:04Z",
-      "source_detection_latency_seconds": 11376.1,
+      "source_detection_latency_seconds": 11704.1,
       "factual_update": "Rams’ playoff life down to hope and prayer after stunner in Seattle",
       "source": "New York Post",
       "source_tier": 3,
@@ -1486,17 +1417,17 @@
         "https://nypost.com/2026/12/25/sports/rams-loss-seahawks-playoff-hopes-life-support/"
       ],
       "risk_flags": [],
-      "age_minutes": 189.6
+      "age_minutes": 195.1
     },
     {
       "id": "3d1e79021413",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.24,
+      "urgency_score": 15.06,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.24,
+        "recency": 3.06,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1507,9 +1438,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "64192ebeaed9",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
+      "detected_at": "2026-12-26T07:52:08.057668Z",
       "source_published_at": "2026-12-26T04:35:00Z",
-      "source_detection_latency_seconds": 11500.1,
+      "source_detection_latency_seconds": 11828.1,
       "factual_update": "Virginia, Northwestern ready to cap season on Pinstripe Bowl stage: ‘Tremendous opportunity’",
       "source": "New York Post",
       "source_tier": 3,
@@ -1523,47 +1454,15 @@
         "https://nypost.com/2026/12/25/sports/virginia-northwestern-ready-to-cap-season-at-pinstripe-bowl/"
       ],
       "risk_flags": [],
-      "age_minutes": 191.7
-    },
-    {
-      "id": "8f268072306e",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.1,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.1,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "4f11a32e99f5",
-      "detected_at": "2026-12-26T07:46:40.083983Z",
-      "source_published_at": "2026-12-26T03:51:55Z",
-      "source_detection_latency_seconds": 14085.1,
-      "factual_update": "Elite Ivy League schools mysteriously hiding early-admission stats",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/25/opinion/elite-ivy-league-schools-mysteriously-hiding-early-admission-stats/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/25/opinion/elite-ivy-league-schools-mysteriously-hiding-early-admission-stats/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 234.8
+      "age_minutes": 197.1
     }
   ],
   "publication_outcomes": [
+    {
+      "candidate_id": "99283032405b",
+      "status": "published",
+      "storyline_id": "377dc7fbc589"
+    },
     {
       "candidate_id": "17ebb134d264",
       "status": "editorially_suppressed",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:13:31.194045Z",
+  "generated_at": "2026-12-26T10:19:14.442245Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,16 +7,16 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 47,
+    "reports_evaluated": 48,
     "candidate_events": 46,
     "fast_path_events": 2,
     "held_for_normal_path": 44,
-    "duplicate_reports_suppressed": 1,
-    "duplicate_event_rate_pct": 2.13,
-    "median_source_detection_latency_seconds": 2006.2,
+    "duplicate_reports_suppressed": 2,
+    "duplicate_event_rate_pct": 4.17,
+    "median_source_detection_latency_seconds": 481.9,
     "high_urgency_capture_pct": 100.0,
     "published_fast_path_events": 1,
-    "detection_to_publication_latency_seconds": 51.0,
+    "detection_to_publication_latency_seconds": 35.6,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
@@ -29,14 +29,58 @@
   },
   "candidates": [
     {
+      "id": "42ac3c0066f4",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 86.5,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.5,
+        "magnitude": 22,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 8,
+        "independent_confirmations": 12,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "28acff65ec2a",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
+      "source_published_at": "2026-12-26T10:12:12Z",
+      "source_detection_latency_seconds": 422.4,
+      "factual_update": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+      "source": "ABC News",
+      "source_tier": 2,
+      "primary_source_link": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+      "independent_source_count": 3,
+      "trusted_independent_source_count": 3,
+      "corroborating_sources": [
+        "ABC News",
+        "CBS News",
+        "NPR News"
+      ],
+      "corroborating_links": [
+        "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+        "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+        "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.0,
+      "published_storyline_id": "377dc7fbc589",
+      "published_at": "2026-12-26T10:19:50.078537Z",
+      "detection_to_publication_latency_seconds": 35.6
+    },
+    {
       "id": "17ebb134d264",
       "path": "breaking",
       "eligible": true,
       "reason": "trusted_primary_source",
-      "urgency_score": 69.29,
+      "urgency_score": 68.1,
       "score_components": {
         "source_trust": 15,
-        "recency": 21.29,
+        "recency": 20.1,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -47,9 +91,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T10:10:13Z",
-      "source_detection_latency_seconds": 198.2,
+      "source_detection_latency_seconds": 541.4,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -63,59 +107,17 @@
         "https://www.nhc.noaa.gov/"
       ],
       "risk_flags": [],
-      "age_minutes": 3.3
-    },
-    {
-      "id": "6177fbabdd07",
-      "path": "breaking",
-      "eligible": true,
-      "reason": "independently_corroborated",
-      "urgency_score": 67.65,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 11.65,
-        "magnitude": 22,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 4,
-        "independent_confirmations": 6,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "28acff65ec2a",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
-      "source_published_at": "2026-12-26T09:09:57Z",
-      "source_detection_latency_seconds": 3814.2,
-      "factual_update": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "source": "NPR News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 2,
-      "corroborating_sources": [
-        "CBS News",
-        "NPR News"
-      ],
-      "corroborating_links": [
-        "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-        "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-      ],
-      "risk_flags": [],
-      "age_minutes": 63.6,
-      "published_storyline_id": "377dc7fbc589",
-      "published_at": "2026-12-26T10:14:22.149180Z",
-      "detection_to_publication_latency_seconds": 51.0
+      "age_minutes": 9.0
     },
     {
       "id": "c89fbb4aa13f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 49.01,
+      "urgency_score": 48.18,
       "score_components": {
         "source_trust": 10,
-        "recency": 15.01,
+        "recency": 14.18,
         "magnitude": 18,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -126,9 +128,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T09:35:19Z",
-      "source_detection_latency_seconds": 2292.2,
+      "source_detection_latency_seconds": 2635.4,
       "factual_update": "Russia resumes strikes across Ukraine after ceasefire ends",
       "source": "BBC News",
       "source_tier": 2,
@@ -142,17 +144,17 @@
         "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 38.2
+      "age_minutes": 43.9
     },
     {
       "id": "43c659011bd0",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 45.77,
+      "urgency_score": 44.78,
       "score_components": {
         "source_trust": 2,
-        "recency": 17.77,
+        "recency": 16.78,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -163,9 +165,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "88613d68c7d7",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T09:52:09Z",
-      "source_detection_latency_seconds": 1282.2,
+      "source_detection_latency_seconds": 1625.4,
       "factual_update": "Trump’s DNI warns feds will ‘step in’ if NYC ‘can’t deliver safety’ on subways",
       "source": "New York Post",
       "source_tier": 3,
@@ -179,17 +181,17 @@
         "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/"
       ],
       "risk_flags": [],
-      "age_minutes": 21.4
+      "age_minutes": 27.1
     },
     {
       "id": "0270a862c1e5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.64,
+      "urgency_score": 40.0,
       "score_components": {
         "source_trust": 10,
-        "recency": 11.64,
+        "recency": 11.0,
         "magnitude": 0,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -200,9 +202,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "884f94568ee2",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T09:09:54Z",
-      "source_detection_latency_seconds": 3817.2,
+      "source_detection_latency_seconds": 4160.4,
       "factual_update": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
       "source": "Fox News",
       "source_tier": 2,
@@ -216,17 +218,17 @@
         "https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say"
       ],
       "risk_flags": [],
-      "age_minutes": 63.6
+      "age_minutes": 69.3
     },
     {
       "id": "c5b0d79b061b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 39.22,
+      "urgency_score": 38.15,
       "score_components": {
         "source_trust": 10,
-        "recency": 19.22,
+        "recency": 18.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -237,9 +239,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "efb6241e8496",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T10:00:00Z",
-      "source_detection_latency_seconds": 811.2,
+      "source_detection_latency_seconds": 1154.4,
       "factual_update": "Santa missed a few things? Save up to 76% on what you really wanted",
       "source": "Fox News",
       "source_tier": 2,
@@ -253,17 +255,17 @@
         "https://www.foxnews.com/deals/best-christmas-gifts-give-yourself"
       ],
       "risk_flags": [],
-      "age_minutes": 13.5
+      "age_minutes": 19.2
     },
     {
       "id": "5e005bd659ee",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 39.22,
+      "urgency_score": 38.15,
       "score_components": {
         "source_trust": 10,
-        "recency": 19.22,
+        "recency": 18.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -274,9 +276,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b2fe8afed85d",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T10:00:00Z",
-      "source_detection_latency_seconds": 811.2,
+      "source_detection_latency_seconds": 1154.4,
       "factual_update": "Ahead of 2028, Vance navigates the VP trap",
       "source": "NPR News",
       "source_tier": 2,
@@ -290,17 +292,17 @@
         "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
       ],
       "risk_flags": [],
-      "age_minutes": 13.5
+      "age_minutes": 19.2
     },
     {
       "id": "8272f37d8060",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 39.22,
+      "urgency_score": 38.15,
       "score_components": {
         "source_trust": 10,
-        "recency": 19.22,
+        "recency": 18.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -311,9 +313,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e046de283a72",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T10:00:00Z",
-      "source_detection_latency_seconds": 811.2,
+      "source_detection_latency_seconds": 1154.4,
       "factual_update": "How one family went from auto shop owners to environmental campaigners",
       "source": "NPR News",
       "source_tier": 2,
@@ -327,17 +329,17 @@
         "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate"
       ],
       "risk_flags": [],
-      "age_minutes": 13.5
+      "age_minutes": 19.2
     },
     {
       "id": "c177107cb5ec",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 37.54,
+      "urgency_score": 36.57,
       "score_components": {
         "source_trust": 10,
-        "recency": 17.54,
+        "recency": 16.57,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -348,9 +350,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "38c1084fff21",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T09:50:53Z",
-      "source_detection_latency_seconds": 1358.2,
+      "source_detection_latency_seconds": 1701.4,
       "factual_update": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
       "source": "BBC News",
       "source_tier": 2,
@@ -364,17 +366,54 @@
         "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 22.6
+      "age_minutes": 28.4
+    },
+    {
+      "id": "cb63469fb01d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.0,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.0,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-26T10:19:14.442245Z",
+      "source_published_at": "2026-12-26T10:09:42Z",
+      "source_detection_latency_seconds": 572.4,
+      "factual_update": "Heavy rain and strong winds to disrupt Boxing Day plans",
+      "source": "BBC News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC News"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 9.5
     },
     {
       "id": "9904b6d2d314",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.59,
+      "urgency_score": 30.0,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.59,
+        "recency": 10.0,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -385,9 +424,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b390db11697a",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T09:00:24Z",
-      "source_detection_latency_seconds": 4387.2,
+      "source_detection_latency_seconds": 4730.4,
       "factual_update": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
       "source": "Fox News",
       "source_tier": 2,
@@ -401,17 +440,17 @@
         "https://www.foxnews.com/deals/end-of-year-sales"
       ],
       "risk_flags": [],
-      "age_minutes": 73.1
+      "age_minutes": 78.8
     },
     {
       "id": "45e72d203f1d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.86,
+      "urgency_score": 29.31,
       "score_components": {
         "source_trust": 10,
-        "recency": 9.86,
+        "recency": 9.31,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -422,9 +461,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8ac3d21fc2bc",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:53:15Z",
-      "source_detection_latency_seconds": 4816.2,
+      "source_detection_latency_seconds": 5159.4,
       "factual_update": "'It felt like the backyard' - LeBron and Bronny make father-son history",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -438,17 +477,17 @@
         "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 80.3
+      "age_minutes": 86.0
     },
     {
       "id": "1502bc913d1a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.74,
+      "urgency_score": 29.14,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.74,
+        "recency": 10.14,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -459,9 +498,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "06acdefd53f2",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T09:01:49Z",
-      "source_detection_latency_seconds": 4302.2,
+      "source_detection_latency_seconds": 4645.4,
       "factual_update": "Serbia’s presidential frontrunner says it’s ‘irresponsible’ to blame Russia for factory blast that killed 20",
       "source": "New York Post",
       "source_tier": 3,
@@ -475,17 +514,17 @@
         "https://nypost.com/2026/12/26/world-news/serbias-presidential-frontrunner-says-its-irresponsible-to-blame-russia-for-factory-blast-that-killed-20/"
       ],
       "risk_flags": [],
-      "age_minutes": 71.7
+      "age_minutes": 77.4
     },
     {
       "id": "49c7447d3c50",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.55,
+      "urgency_score": 28.96,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.55,
+        "recency": 9.96,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -496,9 +535,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "12a2274202ab",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T09:00:00Z",
-      "source_detection_latency_seconds": 4411.2,
+      "source_detection_latency_seconds": 4754.4,
       "factual_update": "Iran’s Inflation Crisis Deepens as Government Falls Behind on Food Voucher Payments",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -512,17 +551,17 @@
         "https://www.nysun.com/article/irans-inflation-crisis-deepens-as-government-falls-behind-on-food-voucher-payments"
       ],
       "risk_flags": [],
-      "age_minutes": 73.5
+      "age_minutes": 79.2
     },
     {
       "id": "58084aaa16b2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.55,
+      "urgency_score": 28.96,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.55,
+        "recency": 9.96,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -533,9 +572,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "da249d238792",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T09:00:00Z",
-      "source_detection_latency_seconds": 4411.2,
+      "source_detection_latency_seconds": 4754.4,
       "factual_update": "Melania Unleashed: First Lady Torches Massie, Wins Over Congress and Works the Kremlin",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -549,17 +588,17 @@
         "https://www.nysun.com/article/melania-unleashed-first-lady-torches-massie-wins-over-congress-and-works-the-kremlin"
       ],
       "risk_flags": [],
-      "age_minutes": 73.5
+      "age_minutes": 79.2
     },
     {
       "id": "4d4bb7c82c98",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.16,
+      "urgency_score": 27.71,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.16,
+        "recency": 7.71,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -570,9 +609,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "97229fed7fb0",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:34:20Z",
-      "source_detection_latency_seconds": 5951.2,
+      "source_detection_latency_seconds": 6294.4,
       "factual_update": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "source": "BBC News",
       "source_tier": 2,
@@ -586,17 +625,17 @@
         "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 99.2
+      "age_minutes": 104.9
     },
     {
       "id": "e99249928ee9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.66,
+      "urgency_score": 27.23,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.66,
+        "recency": 7.23,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -607,9 +646,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9d746aa8ab4c",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:28:00Z",
-      "source_detection_latency_seconds": 6331.2,
+      "source_detection_latency_seconds": 6674.4,
       "factual_update": "Why Donnarumma is struggling - and what Man City should do",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -623,17 +662,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 105.5
+      "age_minutes": 111.2
     },
     {
       "id": "5b2054d5d262",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.28,
+      "urgency_score": 25.93,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.28,
+        "recency": 5.93,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -644,9 +683,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7cd390523897",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:08:05Z",
-      "source_detection_latency_seconds": 7526.2,
+      "source_detection_latency_seconds": 7869.4,
       "factual_update": "Man arrested on suspicion of Christmas Day murder",
       "source": "BBC News",
       "source_tier": 2,
@@ -660,17 +699,17 @@
         "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 125.4
+      "age_minutes": 131.2
     },
     {
       "id": "9fcdc92d01a3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.49,
+      "urgency_score": 25.18,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.49,
+        "recency": 5.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -681,9 +720,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2ca6395be878",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T07:54:39Z",
-      "source_detection_latency_seconds": 8332.2,
+      "source_detection_latency_seconds": 8675.4,
       "factual_update": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -697,17 +736,17 @@
         "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 138.9
+      "age_minutes": 144.6
     },
     {
       "id": "52077e2153f5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.93,
+      "urgency_score": 24.65,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.93,
+        "recency": 4.65,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -718,9 +757,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9cd45e34b5c5",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T07:43:55Z",
-      "source_detection_latency_seconds": 8976.2,
+      "source_detection_latency_seconds": 9319.4,
       "factual_update": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
       "source": "BBC News",
       "source_tier": 2,
@@ -734,17 +773,17 @@
         "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 149.6
+      "age_minutes": 155.3
     },
     {
       "id": "f7a44a08ff62",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.85,
+      "urgency_score": 24.52,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.85,
+        "recency": 5.52,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -755,9 +794,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "cc6bbc2ee92a",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:01:00Z",
-      "source_detection_latency_seconds": 7951.2,
+      "source_detection_latency_seconds": 8294.4,
       "factual_update": "Higher Interest Rates a Likely Result of Lame-Duck Congress’s Fiscal Irresponsibility",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -771,17 +810,17 @@
         "https://www.nysun.com/article/higher-interest-rates-a-likely-result-of-lame-duck-congresss-fiscal-irresponsibility"
       ],
       "risk_flags": [],
-      "age_minutes": 132.5
+      "age_minutes": 138.2
     },
     {
       "id": "f0847f2e9873",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.31,
+      "urgency_score": 24.07,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.31,
+        "recency": 4.07,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -792,9 +831,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9386db5c3a60",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T07:30:24Z",
-      "source_detection_latency_seconds": 9787.2,
+      "source_detection_latency_seconds": 10130.4,
       "factual_update": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
       "source": "Fox News",
       "source_tier": 2,
@@ -808,17 +847,17 @@
         "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
       ],
       "risk_flags": [],
-      "age_minutes": 163.1
+      "age_minutes": 168.8
     },
     {
       "id": "234181cee900",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.73,
+      "urgency_score": 23.46,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.73,
+        "recency": 4.46,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -829,9 +868,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6ff4e19988fd",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T07:39:43Z",
-      "source_detection_latency_seconds": 9228.2,
+      "source_detection_latency_seconds": 9571.4,
       "factual_update": "Ohio man allegedly killed by his two pals over PlayStation 5: court docs",
       "source": "New York Post",
       "source_tier": 3,
@@ -845,17 +884,17 @@
         "https://nypost.com/2026/12/26/us-news/ohio-man-gary-reece-allegedly-killed-by-his-two-pals-over-playstation-5-court-docs/"
       ],
       "risk_flags": [],
-      "age_minutes": 153.8
+      "age_minutes": 159.5
     },
     {
       "id": "f56981a5a242",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.37,
+      "urgency_score": 23.18,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.37,
+        "recency": 3.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -866,9 +905,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "acf14475de47",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T07:05:51Z",
-      "source_detection_latency_seconds": 11260.2,
+      "source_detection_latency_seconds": 11603.4,
       "factual_update": "Al Jazeera network banned from operating in Pakistan",
       "source": "BBC News",
       "source_tier": 2,
@@ -882,165 +921,17 @@
         "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 187.7
-    },
-    {
-      "id": "1b6316b11dce",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.22,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 19.22,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-26T10:13:31.194045Z",
-      "source_published_at": "2026-12-26T10:00:00Z",
-      "source_detection_latency_seconds": 811.2,
-      "factual_update": "The year in numbers that defined the US",
-      "source": "Washington Examiner",
-      "source_tier": 3,
-      "primary_source_link": "https://www.washingtonexaminer.com/news/entertainment/4837026/2026-year-in-numbers-us/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Washington Examiner"
-      ],
-      "corroborating_links": [
-        "https://www.washingtonexaminer.com/news/entertainment/4837026/2026-year-in-numbers-us/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 13.5
-    },
-    {
-      "id": "03b4327200f9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.64,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.64,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "50e1fa049c00",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
-      "source_published_at": "2026-12-26T09:00:54Z",
-      "source_detection_latency_seconds": 4357.2,
-      "factual_update": "'Members Only' Star Ro-Mina Ustayev Asking For More Child Support",
-      "source": "TMZ",
-      "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/26/ro-mina-ustayev-wants-higher-than-average-child-support/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "TMZ"
-      ],
-      "corroborating_links": [
-        "https://www.tmz.com/2026/12/26/ro-mina-ustayev-wants-higher-than-average-child-support/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 72.6
-    },
-    {
-      "id": "4fb2f93edbaa",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.64,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.64,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "852536a36373",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
-      "source_published_at": "2026-12-26T09:00:51Z",
-      "source_detection_latency_seconds": 4360.2,
-      "factual_update": "Sexy Stockings Guess Who",
-      "source": "TMZ",
-      "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/26/guess-who-sexy-stockings/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "TMZ"
-      ],
-      "corroborating_links": [
-        "https://www.tmz.com/2026/12/26/guess-who-sexy-stockings/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 72.7
-    },
-    {
-      "id": "3f29b9ce3acd",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.55,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.55,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "467c943baa72",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
-      "source_published_at": "2026-12-26T09:00:00Z",
-      "source_detection_latency_seconds": 4411.2,
-      "factual_update": "AI Is Coming for Adult Entertainers, But No Dint Yet in Exploits by Real-Life Pimps, Traffickers",
-      "source": "The New York Sun",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nysun.com/article/ai-is-coming-for-adult-entertainers-but-no-dint-yet-in-exploits-by-real-life-pimps-traffickers",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The New York Sun"
-      ],
-      "corroborating_links": [
-        "https://www.nysun.com/article/ai-is-coming-for-adult-entertainers-but-no-dint-yet-in-exploits-by-real-life-pimps-traffickers"
-      ],
-      "risk_flags": [],
-      "age_minutes": 73.5
+      "age_minutes": 193.4
     },
     {
       "id": "9e0b75cd8211",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.29,
+      "urgency_score": 22.17,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.29,
+        "recency": 2.17,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1051,9 +942,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "cf00209c1a8a",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T06:27:25Z",
-      "source_detection_latency_seconds": 13566.2,
+      "source_detection_latency_seconds": 13909.4,
       "factual_update": "Who am I? Plus today's other quizzes",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1067,17 +958,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 226.1
+      "age_minutes": 231.8
     },
     {
       "id": "e0089eed291d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.25,
+      "urgency_score": 22.12,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.25,
+        "recency": 2.12,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1088,9 +979,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6307b5532ac0",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T06:25:23Z",
-      "source_detection_latency_seconds": 13688.2,
+      "source_detection_latency_seconds": 14031.4,
       "factual_update": "The reasons behind Liverpool's curious running stats",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1104,17 +995,128 @@
         "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 228.1
+      "age_minutes": 233.9
+    },
+    {
+      "id": "03b4327200f9",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.05,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 10.05,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "50e1fa049c00",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
+      "source_published_at": "2026-12-26T09:00:54Z",
+      "source_detection_latency_seconds": 4700.4,
+      "factual_update": "'Members Only' Star Ro-Mina Ustayev Asking For More Child Support",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/26/ro-mina-ustayev-wants-higher-than-average-child-support/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ"
+      ],
+      "corroborating_links": [
+        "https://www.tmz.com/2026/12/26/ro-mina-ustayev-wants-higher-than-average-child-support/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 78.3
+    },
+    {
+      "id": "4fb2f93edbaa",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.05,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 10.05,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "852536a36373",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
+      "source_published_at": "2026-12-26T09:00:51Z",
+      "source_detection_latency_seconds": 4703.4,
+      "factual_update": "Sexy Stockings Guess Who",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/26/guess-who-sexy-stockings/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "TMZ"
+      ],
+      "corroborating_links": [
+        "https://www.tmz.com/2026/12/26/guess-who-sexy-stockings/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 78.4
+    },
+    {
+      "id": "3f29b9ce3acd",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 21.96,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 9.96,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "467c943baa72",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
+      "source_published_at": "2026-12-26T09:00:00Z",
+      "source_detection_latency_seconds": 4754.4,
+      "factual_update": "AI Is Coming for Adult Entertainers, But No Dint Yet in Exploits by Real-Life Pimps, Traffickers",
+      "source": "The New York Sun",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nysun.com/article/ai-is-coming-for-adult-entertainers-but-no-dint-yet-in-exploits-by-real-life-pimps-traffickers",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.nysun.com/article/ai-is-coming-for-adult-entertainers-but-no-dint-yet-in-exploits-by-real-life-pimps-traffickers"
+      ],
+      "risk_flags": [],
+      "age_minutes": 79.2
     },
     {
       "id": "4f15ab469242",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.93,
+      "urgency_score": 21.38,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.93,
+        "recency": 9.38,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1125,9 +1127,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2b2e1356df2e",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:54:00Z",
-      "source_detection_latency_seconds": 4771.2,
+      "source_detection_latency_seconds": 5114.4,
       "factual_update": "King Charles Presides Over Shrunken Royal Christmas as Fractured Windsors Stagger After Terrible Year",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -1141,17 +1143,17 @@
         "https://www.nysun.com/article/king-charles-presides-over-shrunken-royal-christmas-as-fractured-windsors-stagger-after-terrible-year"
       ],
       "risk_flags": [],
-      "age_minutes": 79.5
+      "age_minutes": 85.2
     },
     {
       "id": "9aa4dc4ff973",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.15,
+      "urgency_score": 20.64,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.15,
+        "recency": 8.64,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1162,9 +1164,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "15b91424ba7b",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:45:48Z",
-      "source_detection_latency_seconds": 5263.2,
+      "source_detection_latency_seconds": 5606.4,
       "factual_update": "Red vs. Green Bikini Babes -- Alix Earle, Kylie Jenner, More",
       "source": "TMZ",
       "source_tier": 3,
@@ -1178,17 +1180,17 @@
         "https://www.tmz.com/2026/12/26/alix-earle-kylie-jenner-hot-bikini-pictures/"
       ],
       "risk_flags": [],
-      "age_minutes": 87.7
+      "age_minutes": 93.4
     },
     {
       "id": "6df11e986395",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.45,
+      "urgency_score": 19.04,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.45,
+        "recency": 7.04,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1199,9 +1201,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b4d974fb581e",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:25:15Z",
-      "source_detection_latency_seconds": 6496.2,
+      "source_detection_latency_seconds": 6839.4,
       "factual_update": "Stars and Scars -- You Be the Judge",
       "source": "TMZ",
       "source_tier": 3,
@@ -1215,17 +1217,17 @@
         "https://www.tmz.com/2026/12/26/polls-you-be-the-judge/"
       ],
       "risk_flags": [],
-      "age_minutes": 108.3
+      "age_minutes": 114.0
     },
     {
       "id": "a59a011ec1a4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.22,
+      "urgency_score": 18.15,
       "score_components": {
         "source_trust": 2,
-        "recency": 19.22,
+        "recency": 18.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1236,9 +1238,9 @@
         "risk_penalty": -12
       },
       "matched_storyline_id": "f4232f1150eb",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T10:00:00Z",
-      "source_detection_latency_seconds": 811.2,
+      "source_detection_latency_seconds": 1154.4,
       "factual_update": "Watch: Audience Explodes Before WWII Vet Can Finish National Anthem as He Blasts Impossibly Long Note With 105-Year-Old Lungs",
       "source": "Western Journal",
       "source_tier": 3,
@@ -1252,17 +1254,17 @@
         "https://www.westernjournal.com/watch-audience-explodes-wwii-vet-can-finish-national-anthem-blasts-impossibly-long-note-105-year-old-lungs/"
       ],
       "risk_flags": [],
-      "age_minutes": 13.5
+      "age_minutes": 19.2
     },
     {
       "id": "44fe74216fc5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.11,
+      "urgency_score": 17.77,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.11,
+        "recency": 5.77,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1273,9 +1275,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "72a0a55dfeec",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:05:22Z",
-      "source_detection_latency_seconds": 7689.2,
+      "source_detection_latency_seconds": 8032.4,
       "factual_update": "Bangladesh’s ousted leader Hasina to return home as tensions rise in the country",
       "source": "New York Post",
       "source_tier": 3,
@@ -1289,17 +1291,17 @@
         "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/"
       ],
       "risk_flags": [],
-      "age_minutes": 128.2
+      "age_minutes": 133.9
     },
     {
       "id": "83636a2275f4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.86,
+      "urgency_score": 17.53,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.86,
+        "recency": 5.53,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1310,9 +1312,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2d4ebf9a3aad",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:01:13Z",
-      "source_detection_latency_seconds": 7938.2,
+      "source_detection_latency_seconds": 8281.4,
       "factual_update": "Anya Taylor-Joy Rocks Underwear Fashion In Cold New York City",
       "source": "TMZ",
       "source_tier": 3,
@@ -1326,17 +1328,17 @@
         "https://www.tmz.com/2026/12/26/anya-taylor-joy-underwear-dress-in-nyc/"
       ],
       "risk_flags": [],
-      "age_minutes": 132.3
+      "age_minutes": 138.0
     },
     {
       "id": "25c70f9ed6b1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.84,
+      "urgency_score": 17.52,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.84,
+        "recency": 5.52,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1347,9 +1349,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c331e6a53840",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:00:55Z",
-      "source_detection_latency_seconds": 7956.2,
+      "source_detection_latency_seconds": 8299.4,
       "factual_update": "EXC: Nigel Farage for The National Pulse – ‘Especially for the sake of Britain’s young women, enough is enough on migrant crime’",
       "source": "National Pulse",
       "source_tier": 3,
@@ -1363,17 +1365,17 @@
         "https://thenationalpulse.com/analysis-post/exc-nigel-farage-for-the-national-pulse-especially-for-the-sake-of-britains-young-women-enough-is-enough-on-migrant-crime/"
       ],
       "risk_flags": [],
-      "age_minutes": 132.6
+      "age_minutes": 138.3
     },
     {
       "id": "ab88cfa86df2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.79,
+      "urgency_score": 17.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.79,
+        "recency": 5.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1384,9 +1386,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f0094efcefe8",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:00:05Z",
-      "source_detection_latency_seconds": 8006.2,
+      "source_detection_latency_seconds": 8349.4,
       "factual_update": "The Stories That Shook the Catholic Church in 2026",
       "source": "LifeSiteNews",
       "source_tier": 3,
@@ -1400,17 +1402,17 @@
         "https://www.lifesitenews.com/episodes/the-stories-that-shook-the-catholic-church-in-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 133.4
+      "age_minutes": 139.2
     },
     {
       "id": "a9a2640a8d5a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.79,
+      "urgency_score": 17.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.79,
+        "recency": 5.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1421,9 +1423,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8f2f486b4887",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:00:00Z",
-      "source_detection_latency_seconds": 8011.2,
+      "source_detection_latency_seconds": 8354.4,
       "factual_update": "Dear Abby: I covered my uncle’s funeral expenses — is it wrong to expect part of his estate?",
       "source": "New York Post",
       "source_tier": 3,
@@ -1437,17 +1439,17 @@
         "https://nypost.com/2026/12/26/lifestyle/dear-abby-i-covered-my-uncles-funeral-expenses-is-it-wrong-to-expect-part-of-his-estate/"
       ],
       "risk_flags": [],
-      "age_minutes": 133.5
+      "age_minutes": 139.2
     },
     {
       "id": "7b147f513087",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.79,
+      "urgency_score": 17.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.79,
+        "recency": 5.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1458,9 +1460,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9bd69ab99b86",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:00:00Z",
-      "source_detection_latency_seconds": 8011.2,
+      "source_detection_latency_seconds": 8354.4,
       "factual_update": "Open Thread",
       "source": "Reason",
       "source_tier": 3,
@@ -1474,17 +1476,17 @@
         "https://reason.com/volokh/2026/12/26/open-thread-430/"
       ],
       "risk_flags": [],
-      "age_minutes": 133.5
+      "age_minutes": 139.2
     },
     {
       "id": "baba38c5fe94",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.79,
+      "urgency_score": 17.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.79,
+        "recency": 5.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1495,9 +1497,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "20ef3d7d0017",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:00:00Z",
-      "source_detection_latency_seconds": 8011.2,
+      "source_detection_latency_seconds": 8354.4,
       "factual_update": "Of Actors and Movie Stars | Ruminant",
       "source": "The Dispatch",
       "source_tier": 3,
@@ -1511,17 +1513,17 @@
         "https://thedispatch.com/podcast/remnant/of-actors-and-movie-stars-ruminant/"
       ],
       "risk_flags": [],
-      "age_minutes": 133.5
+      "age_minutes": 139.2
     },
     {
       "id": "777fed8c458f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.2,
+      "urgency_score": 15.02,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.2,
+        "recency": 3.02,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1532,9 +1534,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d3130bdd880d",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T07:00:40Z",
-      "source_detection_latency_seconds": 11571.2,
+      "source_detection_latency_seconds": 11914.4,
       "factual_update": "A Fortress of Hope for New Year 2027",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1548,17 +1550,17 @@
         "https://amgreatness.com/2026/12/26/a-fortress-of-hope-for-new-year-2027/"
       ],
       "risk_flags": [],
-      "age_minutes": 192.9
+      "age_minutes": 198.6
     },
     {
       "id": "31c88ac64f86",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.2,
+      "urgency_score": 15.02,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.2,
+        "recency": 3.02,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1569,9 +1571,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a191f14908cc",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T07:00:38Z",
-      "source_detection_latency_seconds": 11573.2,
+      "source_detection_latency_seconds": 11916.4,
       "factual_update": "Why Conservatives Must Rediscover the Civilization They Profess to Defend",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1585,17 +1587,17 @@
         "https://amgreatness.com/2026/12/26/why-conservatives-must-rediscover-the-civilization-they-profess-to-defend/"
       ],
       "risk_flags": [],
-      "age_minutes": 192.9
+      "age_minutes": 198.6
     },
     {
       "id": "b3b06fcb5b82",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.97,
+      "urgency_score": 14.81,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.97,
+        "recency": 2.81,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1606,9 +1608,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2d851a74e1ac",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T06:53:17Z",
-      "source_detection_latency_seconds": 12014.2,
+      "source_detection_latency_seconds": 12357.4,
       "factual_update": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1622,17 +1624,17 @@
         "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
       ],
       "risk_flags": [],
-      "age_minutes": 200.2
+      "age_minutes": 206.0
     },
     {
       "id": "cdc365721e1b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.88,
+      "urgency_score": 14.72,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.88,
+        "recency": 2.72,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1643,9 +1645,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e5537e2d367d",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T06:50:22Z",
-      "source_detection_latency_seconds": 12189.2,
+      "source_detection_latency_seconds": 12532.4,
       "factual_update": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
       "source": "Deadline",
       "source_tier": 3,
@@ -1659,17 +1661,17 @@
         "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/"
       ],
       "risk_flags": [],
-      "age_minutes": 203.2
+      "age_minutes": 208.9
     },
     {
       "id": "f17a6a8fb845",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.49,
+      "urgency_score": 14.35,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.49,
+        "recency": 2.35,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1680,9 +1682,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "bc9f0e118d4a",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T06:35:29Z",
-      "source_detection_latency_seconds": 13082.2,
+      "source_detection_latency_seconds": 13425.4,
       "factual_update": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -1696,17 +1698,17 @@
         "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/"
       ],
       "risk_flags": [],
-      "age_minutes": 218.0
+      "age_minutes": 223.8
     },
     {
       "id": "28b2e2e6303a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.38,
+      "urgency_score": 14.03,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.38,
+        "recency": 6.03,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1717,9 +1719,9 @@
         "risk_penalty": -12
       },
       "matched_storyline_id": "d97e39b432d8",
-      "detected_at": "2026-12-26T10:13:31.194045Z",
+      "detected_at": "2026-12-26T10:19:14.442245Z",
       "source_published_at": "2026-12-26T08:09:46Z",
-      "source_detection_latency_seconds": 7425.2,
+      "source_detection_latency_seconds": 7768.4,
       "factual_update": "Watch: Thousands gather on beaches for Christmas Day swims",
       "source": "BBC News",
       "source_tier": 2,
@@ -1733,20 +1735,20 @@
         "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 123.8
+      "age_minutes": 129.5
     }
   ],
   "publication_outcomes": [
+    {
+      "candidate_id": "42ac3c0066f4",
+      "status": "published",
+      "storyline_id": "377dc7fbc589"
+    },
     {
       "candidate_id": "17ebb134d264",
       "status": "editorially_suppressed",
       "storyline_id": "be4277647f2b",
       "reason": "insufficient_material_developments,insufficient_independent_sources,insufficient_coverage"
-    },
-    {
-      "candidate_id": "6177fbabdd07",
-      "status": "published",
-      "storyline_id": "377dc7fbc589"
     }
   ]
 }

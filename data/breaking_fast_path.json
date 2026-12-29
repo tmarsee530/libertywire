@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:18:48.192663Z",
+  "generated_at": "2026-12-29T09:24:17.375975Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,20 +7,20 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 67,
-    "candidate_events": 61,
-    "fast_path_events": 1,
-    "held_for_normal_path": 60,
+    "reports_evaluated": 70,
+    "candidate_events": 64,
+    "fast_path_events": 2,
+    "held_for_normal_path": 62,
     "duplicate_reports_suppressed": 6,
-    "duplicate_event_rate_pct": 8.96,
-    "median_source_detection_latency_seconds": 0,
+    "duplicate_event_rate_pct": 8.57,
+    "median_source_detection_latency_seconds": 1583.2,
     "high_urgency_capture_pct": 100.0,
-    "published_fast_path_events": 0,
-    "detection_to_publication_latency_seconds": null,
+    "published_fast_path_events": 1,
+    "detection_to_publication_latency_seconds": 44.0,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 0,
+      "published": 1,
       "editorially_suppressed": 1,
       "deferred": 0,
       "missed": 0
@@ -28,6 +28,52 @@
     "true_missed_fast_path_events": 0
   },
   "candidates": [
+    {
+      "id": "f0033c032a79",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 80.78,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.78,
+        "magnitude": 18,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 12,
+        "independent_confirmations": 6,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "a6e2643ba068",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T08:31:31Z",
+      "source_detection_latency_seconds": 3166.4,
+      "factual_update": "US strikes Cuba and Trump suggests 'we may go all the way'",
+      "source": "ABC News",
+      "source_tier": 2,
+      "primary_source_link": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+      "independent_source_count": 4,
+      "trusted_independent_source_count": 2,
+      "corroborating_sources": [
+        "ABC News",
+        "CBS News",
+        "The Dispatch",
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+        "https://thedispatch.com/article/cuba-monroe-doctrine-john-quincy-adams/",
+        "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+        "https://www.nysun.com/article/payback-time-trumps-attack-on-cuba-uncorks-latin-bitterness-over-guerrillas"
+      ],
+      "risk_flags": [],
+      "age_minutes": 5.7,
+      "published_storyline_id": "5120706b2e15",
+      "published_at": "2026-12-29T09:25:01.342267Z",
+      "detection_to_publication_latency_seconds": 44.0
+    },
     {
       "id": "17ebb134d264",
       "path": "breaking",
@@ -47,7 +93,7 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-30T03:04:02Z",
       "source_detection_latency_seconds": 0,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
@@ -66,94 +112,51 @@
       "age_minutes": 0.0
     },
     {
-      "id": "b6db1a8d3f53",
+      "id": "6cff2201df00",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 61.83,
+      "urgency_score": 51.09,
       "score_components": {
         "source_trust": 10,
-        "recency": 13.83,
+        "recency": 13.09,
         "magnitude": 19,
         "public_safety": 0,
         "institutional_prominence": 3,
-        "velocity": 4,
-        "independent_confirmations": 6,
+        "velocity": 0,
+        "independent_confirmations": 0,
         "existing_timeline_interest": 0,
         "material_change": 6,
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:32:24Z",
-      "source_detection_latency_seconds": 2784.2,
+      "source_detection_latency_seconds": 3113.4,
       "factual_update": "'Reckless warmongering': Congress demands answers on Cuba strikes",
       "source": "ABC News",
       "source_tier": 2,
       "primary_source_link": "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 2,
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
       "corroborating_sources": [
-        "ABC News",
-        "BBC News"
+        "ABC News"
       ],
       "corroborating_links": [
-        "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370",
-        "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370"
       ],
       "risk_flags": [],
-      "age_minutes": 46.4
-    },
-    {
-      "id": "5a0bee327c52",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 58.71,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 13.71,
-        "magnitude": 7,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 8,
-        "independent_confirmations": 6,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "a6e2643ba068",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T08:31:31Z",
-      "source_detection_latency_seconds": 2837.2,
-      "factual_update": "US strikes Cuba and Trump suggests 'we may go all the way'",
-      "source": "ABC News",
-      "source_tier": 2,
-      "primary_source_link": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
-      "independent_source_count": 3,
-      "trusted_independent_source_count": 2,
-      "corroborating_sources": [
-        "ABC News",
-        "CBS News",
-        "The Dispatch"
-      ],
-      "corroborating_links": [
-        "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
-        "https://thedispatch.com/article/cuba-monroe-doctrine-john-quincy-adams/",
-        "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 47.3
+      "age_minutes": 51.9
     },
     {
       "id": "536a46b4c2f0",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 49.84,
+      "urgency_score": 48.83,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.84,
+        "recency": 17.83,
         "magnitude": 7,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -163,10 +166,10 @@
         "material_change": 6,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "983355420650",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "matched_storyline_id": "5120706b2e15",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T09:03:17Z",
-      "source_detection_latency_seconds": 931.2,
+      "source_detection_latency_seconds": 1260.4,
       "factual_update": "Satellite imagery reveals damage from US airstrikes on Cuban military targets in Havana",
       "source": "Fox News",
       "source_tier": 2,
@@ -180,17 +183,54 @@
         "https://www.foxnews.com/us/satellite-imagery-reveals-damage-us-airstrikes-cuban-military-targets-havana"
       ],
       "risk_flags": [],
-      "age_minutes": 15.5
+      "age_minutes": 21.0
+    },
+    {
+      "id": "492689106659",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 43.58,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.58,
+        "magnitude": 7,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "90507bbb0738",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T09:17:37Z",
+      "source_detection_latency_seconds": 400.4,
+      "factual_update": "Leftist Groups Rushed to Organize Protests Within Hours of Trump’s Cuba Strike",
+      "source": "American Greatness",
+      "source_tier": 3,
+      "primary_source_link": "https://amgreatness.com/2026/12/29/leftist-groups-rushed-to-organize-protests-within-hours-of-trumps-cuba-strike/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Greatness"
+      ],
+      "corroborating_links": [
+        "https://amgreatness.com/2026/12/29/leftist-groups-rushed-to-organize-protests-within-hours-of-trumps-cuba-strike/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 6.7
     },
     {
       "id": "62e622352e9f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 44.02,
+      "urgency_score": 43.48,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.02,
+        "recency": 9.48,
         "magnitude": 18,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -201,9 +241,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "36aa318018ca",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:00:07Z",
-      "source_detection_latency_seconds": 4721.2,
+      "source_detection_latency_seconds": 5050.4,
       "factual_update": "Cuba Threatens Counterattack, Urges Exiles in U.S. to Mobilize After American Strike",
       "source": "American Greatness",
       "source_tier": 3,
@@ -217,17 +257,17 @@
         "https://amgreatness.com/2026/12/29/cuba-threatens-counterattack-urges-exiles-in-u-s-to-mobilize-after-american-strike/"
       ],
       "risk_flags": [],
-      "age_minutes": 78.7
+      "age_minutes": 84.2
     },
     {
       "id": "95b4a7716ea6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 43.44,
+      "urgency_score": 42.77,
       "score_components": {
         "source_trust": 10,
-        "recency": 12.44,
+        "recency": 11.77,
         "magnitude": 7,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -238,9 +278,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "30812347a115",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:21:46Z",
-      "source_detection_latency_seconds": 3422.2,
+      "source_detection_latency_seconds": 3751.4,
       "factual_update": "The potential striker signings that could save a club's season",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -254,17 +294,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 57.0
+      "age_minutes": 62.5
     },
     {
       "id": "a55ec0276f72",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 43.08,
+      "urgency_score": 42.7,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.08,
+        "recency": 6.7,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -275,9 +315,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f0a296b6484f",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:25:23Z",
-      "source_detection_latency_seconds": 6805.2,
+      "source_detection_latency_seconds": 7134.4,
       "factual_update": "Russia targeting U.K. banks could impact Americans, experts warn",
       "source": "CBS News",
       "source_tier": 2,
@@ -291,17 +331,17 @@
         "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/"
       ],
       "risk_flags": [],
-      "age_minutes": 113.4
+      "age_minutes": 118.9
     },
     {
       "id": "62c3f8166209",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 42.17,
+      "urgency_score": 41.52,
       "score_components": {
         "source_trust": 10,
-        "recency": 12.17,
+        "recency": 11.52,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -312,9 +352,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a52470842b4c",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:19:35Z",
-      "source_detection_latency_seconds": 3553.2,
+      "source_detection_latency_seconds": 3882.4,
       "factual_update": "Putin says Russian missile crossed into Finland unintentionally",
       "source": "CBS News",
       "source_tier": 2,
@@ -330,17 +370,17 @@
         "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
       ],
       "risk_flags": [],
-      "age_minutes": 59.2
+      "age_minutes": 64.7
     },
     {
       "id": "fc9b4eda4bf8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 41.35,
+      "urgency_score": 41.07,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.35,
+        "recency": 5.07,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -351,9 +391,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ca799c5b44c8",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:57:28Z",
-      "source_detection_latency_seconds": 8480.2,
+      "source_detection_latency_seconds": 8809.4,
       "factual_update": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
       "source": "NPR News",
       "source_tier": 2,
@@ -367,178 +407,30 @@
         "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
       ],
       "risk_flags": [],
-      "age_minutes": 141.3
-    },
-    {
-      "id": "6580847e7d98",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 40.26,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 11.26,
-        "magnitude": 0,
-        "public_safety": 5,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "dce604b76b5b",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T08:11:52Z",
-      "source_detection_latency_seconds": 4016.2,
-      "factual_update": "Wildlife shelter to honour farmer",
-      "source": "BBC Science & Environment",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Science & Environment"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 66.9
-    },
-    {
-      "id": "85e7cff6bf9d",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 40.1,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 8.1,
-        "magnitude": 19,
-        "public_safety": 5,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T07:38:54Z",
-      "source_detection_latency_seconds": 5994.2,
-      "factual_update": "Florida official warns drone danger is far from over despite US strikes on Havana port",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 99.9
-    },
-    {
-      "id": "0ad6b0c99b36",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 38.14,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 18.14,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "2fd12499cb05",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T08:59:30Z",
-      "source_detection_latency_seconds": 1158.2,
-      "factual_update": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
-      "source": "BBC Sport",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC Sport"
-      ],
-      "corroborating_links": [
-        "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 19.3
-    },
-    {
-      "id": "857f752a6d2c",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 36.54,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 16.54,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "8e5cd47a03d0",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T08:50:18Z",
-      "source_detection_latency_seconds": 1710.2,
-      "factual_update": "Plane crashes in Nigeria, killing 4",
-      "source": "ABC News",
-      "source_tier": 2,
-      "primary_source_link": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "ABC News"
-      ],
-      "corroborating_links": [
-        "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146"
-      ],
-      "risk_flags": [],
-      "age_minutes": 28.5
+      "age_minutes": 146.8
     },
     {
       "id": "ad7789f759a6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 32.88,
+      "urgency_score": 39.77,
       "score_components": {
         "source_trust": 10,
-        "recency": 20.88,
+        "recency": 19.77,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
+        "existing_timeline_interest": 8,
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "matched_storyline_id": "3b52fc00928e",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T09:13:35Z",
-      "source_detection_latency_seconds": 313.2,
+      "source_detection_latency_seconds": 642.4,
       "factual_update": "How life changed for the people behind some of 2026's biggest online trends",
       "source": "BBC Entertainment & Arts",
       "source_tier": 2,
@@ -552,17 +444,239 @@
         "https://www.bbc.co.uk/news/articles/cm3wg23glz7do?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 5.2
+      "age_minutes": 10.7
+    },
+    {
+      "id": "85e7cff6bf9d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 39.67,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 7.67,
+        "magnitude": 19,
+        "public_safety": 5,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T07:38:54Z",
+      "source_detection_latency_seconds": 6323.4,
+      "factual_update": "Florida official warns drone danger is far from over despite US strikes on Havana port",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 105.4
+    },
+    {
+      "id": "6580847e7d98",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 39.66,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 10.66,
+        "magnitude": 0,
+        "public_safety": 5,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "dce604b76b5b",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T08:11:52Z",
+      "source_detection_latency_seconds": 4345.4,
+      "factual_update": "Wildlife shelter to honour farmer",
+      "source": "BBC Science & Environment",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Science & Environment"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 72.4
+    },
+    {
+      "id": "0ad6b0c99b36",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 37.17,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 17.17,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "2fd12499cb05",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T08:59:30Z",
+      "source_detection_latency_seconds": 1487.4,
+      "factual_update": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+      "source": "BBC Sport",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "BBC Sport"
+      ],
+      "corroborating_links": [
+        "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 24.8
+    },
+    {
+      "id": "857f752a6d2c",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 35.66,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 15.66,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "8e5cd47a03d0",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T08:50:18Z",
+      "source_detection_latency_seconds": 2039.4,
+      "factual_update": "Plane crashes in Nigeria, killing 4",
+      "source": "ABC News",
+      "source_tier": 2,
+      "primary_source_link": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "ABC News"
+      ],
+      "corroborating_links": [
+        "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146"
+      ],
+      "risk_flags": [],
+      "age_minutes": 34.0
+    },
+    {
+      "id": "a7e406e70c51",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 33.7,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 21.7,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e93f5983c37d",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T09:22:55Z",
+      "source_detection_latency_seconds": 82.4,
+      "factual_update": "‘Harry Potter’ TV series brings record audience to HBO",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/29/entertainment/harry-potter-tv-series-brings-record-audience-to-hbo/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/29/entertainment/harry-potter-tv-series-brings-record-audience-to-hbo/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 1.4
+    },
+    {
+      "id": "58e865c09d7d",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 33.63,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 21.63,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "a5f865038352",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T09:22:35Z",
+      "source_detection_latency_seconds": 102.4,
+      "factual_update": "Illegal immigrant accused of Texas murder had lengthy criminal history and deportation order: DHS",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/29/us-news/texas-murder-suspect-is-an-illegal-immigrant-with-lengthy-criminal-history-dhs/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/29/us-news/texas-murder-suspect-is-an-illegal-immigrant-with-lengthy-criminal-history-dhs/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 1.7
     },
     {
       "id": "d1ce7f14f224",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 32.01,
+      "urgency_score": 31.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.01,
+        "recency": 9.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 6,
@@ -573,9 +687,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ee0036634b91",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:00:01Z",
-      "source_detection_latency_seconds": 4727.2,
+      "source_detection_latency_seconds": 5056.4,
       "factual_update": "Trump Administration Asks Supreme Court to Lift Block on Homelessness Program Overhaul",
       "source": "American Greatness",
       "source_tier": 3,
@@ -589,17 +703,17 @@
         "https://amgreatness.com/2026/12/29/trump-administration-asks-supreme-court-to-lift-block-on-homelessness-program-overhaul/"
       ],
       "risk_flags": [],
-      "age_minutes": 78.8
+      "age_minutes": 84.3
     },
     {
       "id": "fa00e590f6e9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.36,
+      "urgency_score": 29.38,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.36,
+        "recency": 17.38,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -610,9 +724,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "87a1ad0fe3e4",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T09:00:44Z",
-      "source_detection_latency_seconds": 1084.2,
+      "source_detection_latency_seconds": 1413.4,
       "factual_update": "'Raising The Cannons' Star LaNisha Cole Got Divorced Years Before She Had Kid With Nick",
       "source": "TMZ",
       "source_tier": 3,
@@ -626,17 +740,17 @@
         "https://www.tmz.com/2026/12/29/lanisha-cole-was-divorced-before-baby-with-nick-cannon/"
       ],
       "risk_flags": [],
-      "age_minutes": 18.1
+      "age_minutes": 23.6
     },
     {
       "id": "fa8db66d53c2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.35,
+      "urgency_score": 29.37,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.35,
+        "recency": 17.37,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -647,9 +761,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "29a8ac4f1378",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T09:00:39Z",
-      "source_detection_latency_seconds": 1089.2,
+      "source_detection_latency_seconds": 1418.4,
       "factual_update": "Brickbat: False Report",
       "source": "Reason",
       "source_tier": 3,
@@ -663,17 +777,17 @@
         "https://reason.com/2026/12/29/brickbat-false-report/"
       ],
       "risk_flags": [],
-      "age_minutes": 18.2
+      "age_minutes": 23.6
     },
     {
       "id": "ba861c63425a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.23,
+      "urgency_score": 29.26,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.23,
+        "recency": 17.26,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -684,9 +798,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3cd1c4a1f5f6",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T09:00:00Z",
-      "source_detection_latency_seconds": 1128.2,
+      "source_detection_latency_seconds": 1457.4,
       "factual_update": "Claude Speaks Up, Has Concerns About Its New Rules",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -700,17 +814,17 @@
         "https://www.nysun.com/article/claude-speaks-up-has-concerns-about-its-new-rules"
       ],
       "risk_flags": [],
-      "age_minutes": 18.8
+      "age_minutes": 24.3
     },
     {
       "id": "b370551c87c6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.23,
+      "urgency_score": 29.26,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.23,
+        "recency": 17.26,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -721,9 +835,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c270c0d22c7b",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T09:00:00Z",
-      "source_detection_latency_seconds": 1128.2,
+      "source_detection_latency_seconds": 1457.4,
       "factual_update": "Italy’s Leftist Parties Unite in Push To Unseat Giorgia Meloni, Threatening Aid for Ukraine",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -737,17 +851,17 @@
         "https://www.nysun.com/article/italys-leftist-parties-unite-in-push-to-unseat-giorgia-meloni-threatening-aid-for-ukraine"
       ],
       "risk_flags": [],
-      "age_minutes": 18.8
+      "age_minutes": 24.3
     },
     {
       "id": "fc1d5938e1cc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.23,
+      "urgency_score": 29.26,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.23,
+        "recency": 17.26,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -758,9 +872,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8710ae070619",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T09:00:00Z",
-      "source_detection_latency_seconds": 1128.2,
+      "source_detection_latency_seconds": 1457.4,
       "factual_update": "Welcome to Washington: Democrats’ First 100 Days",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -774,17 +888,17 @@
         "https://www.nysun.com/article/welcome-to-washington-democrats-first-100-days"
       ],
       "risk_flags": [],
-      "age_minutes": 18.8
+      "age_minutes": 24.3
     },
     {
       "id": "48d971db19fb",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.0,
+      "urgency_score": 28.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.0,
+        "recency": 9.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -795,9 +909,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c07b979f49b5",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:00:00Z",
-      "source_detection_latency_seconds": 4728.2,
+      "source_detection_latency_seconds": 5057.4,
       "factual_update": "Is the Roberts Court Really Overturning Precedent?",
       "source": "The Dispatch",
       "source_tier": 3,
@@ -811,54 +925,17 @@
         "https://thedispatch.com/podcast/advisoryopinions/is-the-roberts-court-really-overturning-precedent/"
       ],
       "risk_flags": [],
-      "age_minutes": 78.8
-    },
-    {
-      "id": "413f999fc7cf",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 27.71,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 15.71,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "402420787c0f",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T08:45:06Z",
-      "source_detection_latency_seconds": 2022.2,
-      "factual_update": "Celebrity Deaths in 2026: Dolly Parton, Catherine O'Hara, RJ Mitte",
-      "source": "TMZ",
-      "source_tier": 3,
-      "primary_source_link": "https://www.tmz.com/2026/12/29/dolly-parton-catherine-ohara-and-more-celebrity-deaths-in-2026/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "TMZ"
-      ],
-      "corroborating_links": [
-        "https://www.tmz.com/2026/12/29/dolly-parton-catherine-ohara-and-more-celebrity-deaths-in-2026/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 33.7
+      "age_minutes": 84.3
     },
     {
       "id": "56da83ec1322",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.56,
+      "urgency_score": 27.16,
       "score_components": {
         "source_trust": 10,
-        "recency": 7.56,
+        "recency": 7.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -869,9 +946,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d82ce249681f",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:32:00Z",
-      "source_detection_latency_seconds": 6408.2,
+      "source_detection_latency_seconds": 6737.4,
       "factual_update": "The amateur goalkeepers with millions of online fans",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -885,17 +962,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 106.8
+      "age_minutes": 112.3
     },
     {
-      "id": "1274ba76b56f",
+      "id": "413f999fc7cf",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.74,
+      "urgency_score": 26.87,
       "score_components": {
-        "source_trust": 10,
-        "recency": 18.74,
+        "source_trust": 2,
+        "recency": 14.87,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -903,36 +980,36 @@
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
         "material_change": 2,
-        "risk_penalty": -12
+        "risk_penalty": 0
       },
-      "matched_storyline_id": "fc4f787d6cf8",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T09:02:47Z",
-      "source_detection_latency_seconds": 961.2,
-      "factual_update": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats",
+      "matched_storyline_id": "402420787c0f",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T08:45:06Z",
+      "source_detection_latency_seconds": 2351.4,
+      "factual_update": "Celebrity Deaths in 2026: Dolly Parton, Catherine O'Hara, RJ Mitte",
+      "source": "TMZ",
+      "source_tier": 3,
+      "primary_source_link": "https://www.tmz.com/2026/12/29/dolly-parton-catherine-ohara-and-more-celebrity-deaths-in-2026/",
       "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
+      "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "Fox News"
+        "TMZ"
       ],
       "corroborating_links": [
-        "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats"
+        "https://www.tmz.com/2026/12/29/dolly-parton-catherine-ohara-and-more-celebrity-deaths-in-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 16.0
+      "age_minutes": 39.2
     },
     {
       "id": "e81d187b95e2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.29,
+      "urgency_score": 25.95,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.29,
+        "recency": 5.95,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -943,9 +1020,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "08bd28bfea9b",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:13:33Z",
-      "source_detection_latency_seconds": 7515.2,
+      "source_detection_latency_seconds": 7844.4,
       "factual_update": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
       "source": "BBC News",
       "source_tier": 2,
@@ -959,54 +1036,17 @@
         "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 125.3
-    },
-    {
-      "id": "960b48a74cdf",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 26.19,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 14.19,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "f6064e103e04",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T08:34:58Z",
-      "source_detection_latency_seconds": 2630.2,
-      "factual_update": "Several dead as powerful storm hits East Coast with rain and snow",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 43.8
+      "age_minutes": 130.7
     },
     {
       "id": "f7d43cd77201",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.09,
+      "urgency_score": 25.77,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.09,
+        "recency": 5.77,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1017,9 +1057,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "39bb55fb9818",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:10:25Z",
-      "source_detection_latency_seconds": 7703.2,
+      "source_detection_latency_seconds": 8032.4,
       "factual_update": "I travelled six hours a day by bus to watch my husband die",
       "source": "BBC News",
       "source_tier": 2,
@@ -1033,17 +1073,54 @@
         "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 128.4
+      "age_minutes": 133.9
+    },
+    {
+      "id": "1274ba76b56f",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.74,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 17.74,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": -12
+      },
+      "matched_storyline_id": "fc4f787d6cf8",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T09:02:47Z",
+      "source_detection_latency_seconds": 1290.4,
+      "factual_update": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats"
+      ],
+      "risk_flags": [],
+      "age_minutes": 21.5
     },
     {
       "id": "d8ea4c6b3e20",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.8,
+      "urgency_score": 25.49,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.8,
+        "recency": 5.49,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1054,9 +1131,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f03b1ed1f9a9",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:05:34Z",
-      "source_detection_latency_seconds": 7994.2,
+      "source_detection_latency_seconds": 8323.4,
       "factual_update": "Stories of Shakespeare theatre donors uncovered",
       "source": "BBC Entertainment & Arts",
       "source_tier": 2,
@@ -1070,17 +1147,54 @@
         "https://www.bbc.co.uk/news/articles/cqy889lv8vgro?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 133.2
+      "age_minutes": 138.7
+    },
+    {
+      "id": "960b48a74cdf",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.43,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 13.43,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "f6064e103e04",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T08:34:58Z",
+      "source_detection_latency_seconds": 2959.4,
+      "factual_update": "Several dead as powerful storm hits East Coast with rain and snow",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 49.3
     },
     {
       "id": "6e673dcc453d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.41,
+      "urgency_score": 25.12,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.41,
+        "recency": 5.12,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1091,9 +1205,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a7c8b63c40cb",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:58:34Z",
-      "source_detection_latency_seconds": 8414.2,
+      "source_detection_latency_seconds": 8743.4,
       "factual_update": "Cushendun teenager joins project to save hometown coastline",
       "source": "BBC Science & Environment",
       "source_tier": 2,
@@ -1107,17 +1221,17 @@
         "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 140.2
+      "age_minutes": 145.7
     },
     {
       "id": "e3b7e9c722c7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.13,
+      "urgency_score": 24.85,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.13,
+        "recency": 4.85,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1128,9 +1242,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e5b8c59133a6",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:53:11Z",
-      "source_detection_latency_seconds": 8737.2,
+      "source_detection_latency_seconds": 9066.4,
       "factual_update": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1144,17 +1258,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 145.6
+      "age_minutes": 151.1
     },
     {
       "id": "4c98070668ef",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.9,
+      "urgency_score": 24.21,
       "score_components": {
         "source_trust": 2,
-        "recency": 12.9,
+        "recency": 12.21,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1165,9 +1279,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f263d55cb028",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:25:25Z",
-      "source_detection_latency_seconds": 3203.2,
+      "source_detection_latency_seconds": 3532.4,
       "factual_update": "AI weapons expert Palmer Luckey says Cuba’s deadly drones could easily reach US in withering putdown of NYT article",
       "source": "New York Post",
       "source_tier": 3,
@@ -1181,17 +1295,17 @@
         "https://nypost.com/2026/12/29/us-news/ai-weapons-expert-palmer-luckey-says-cubas-deadly-drones-could-easily-reach-us-in-withering-putdown-of-nyt-article/"
       ],
       "risk_flags": [],
-      "age_minutes": 53.4
+      "age_minutes": 58.9
     },
     {
       "id": "586aeca2b11a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.31,
+      "urgency_score": 24.08,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.31,
+        "recency": 4.08,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1202,9 +1316,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "cf00209c1a8a",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:35:48Z",
-      "source_detection_latency_seconds": 9780.2,
+      "source_detection_latency_seconds": 10109.4,
       "factual_update": "Who am I? Plus today's other quizzes",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1218,17 +1332,17 @@
         "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 163.0
+      "age_minutes": 168.5
     },
     {
       "id": "d94be560b3c2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.84,
+      "urgency_score": 23.64,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.84,
+        "recency": 3.64,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1239,9 +1353,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8f6cf4a5dd9c",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:24:15Z",
-      "source_detection_latency_seconds": 10473.2,
+      "source_detection_latency_seconds": 10802.4,
       "factual_update": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
       "source": "BBC Entertainment & Arts",
       "source_tier": 2,
@@ -1255,54 +1369,17 @@
         "https://www.bbc.co.uk/news/videos/cqevve3vdex7o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 174.6
-    },
-    {
-      "id": "e6badf60c8ac",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.54,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.54,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "4cc8257873a0",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T08:14:17Z",
-      "source_detection_latency_seconds": 3871.2,
-      "factual_update": "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
-      "source": "Rolling Stone",
-      "source_tier": 3,
-      "primary_source_link": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Rolling Stone"
-      ],
-      "corroborating_links": [
-        "https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 64.5
+      "age_minutes": 180.0
     },
     {
       "id": "abe041eca6d9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.44,
+      "urgency_score": 23.26,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.44,
+        "recency": 3.26,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1313,9 +1390,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "cd213f8b3572",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:13:22Z",
-      "source_detection_latency_seconds": 11126.2,
+      "source_detection_latency_seconds": 11455.4,
       "factual_update": "The Papers: Trump's 'Cuban missile crisis' condemned",
       "source": "BBC News",
       "source_tier": 2,
@@ -1329,17 +1406,91 @@
         "https://www.bbc.co.uk/news/articles/c62334k5g27yo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 185.4
+      "age_minutes": 190.9
+    },
+    {
+      "id": "e6badf60c8ac",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.92,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 10.92,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "4cc8257873a0",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T08:14:17Z",
+      "source_detection_latency_seconds": 4200.4,
+      "factual_update": "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
+      "source": "Rolling Stone",
+      "source_tier": 3,
+      "primary_source_link": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Rolling Stone"
+      ],
+      "corroborating_links": [
+        "https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 70.0
+    },
+    {
+      "id": "a964b40a9d4a",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.88,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 18.88,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T09:09:00Z",
+      "source_detection_latency_seconds": 917.4,
+      "factual_update": "Trotsky Slept There, as Might Raul: Turkey, Cuba, and a Century of Odd Connections",
+      "source": "The New York Sun",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nysun.com/article/trotsky-slept-there-as-might-raul-turkey-cuba-and-a-century-of-odd-connections",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The New York Sun"
+      ],
+      "corroborating_links": [
+        "https://www.nysun.com/article/trotsky-slept-there-as-might-raul-turkey-cuba-and-a-century-of-odd-connections"
+      ],
+      "risk_flags": [],
+      "age_minutes": 15.3
     },
     {
       "id": "66183d43c07a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.69,
+      "urgency_score": 22.55,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.69,
+        "recency": 2.55,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1350,9 +1501,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "902871cc61c8",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T05:48:49Z",
-      "source_detection_latency_seconds": 12599.2,
+      "source_detection_latency_seconds": 12928.4,
       "factual_update": "Small boat arrivals fell in 2026 - what might be behind the drop?",
       "source": "BBC News",
       "source_tier": 2,
@@ -1366,17 +1517,17 @@
         "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 210.0
+      "age_minutes": 215.5
     },
     {
       "id": "a6efe2727973",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.16,
+      "urgency_score": 21.62,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.16,
+        "recency": 9.62,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1387,9 +1538,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "dfb2b24b8ade",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:01:35Z",
-      "source_detection_latency_seconds": 4633.2,
+      "source_detection_latency_seconds": 4962.4,
       "factual_update": "Emma Hernan Hot Shots To Slay Her 35th Birthday!",
       "source": "TMZ",
       "source_tier": 3,
@@ -1403,17 +1554,17 @@
         "https://www.tmz.com/2026/12/29/emma-hernan-hot-pictures-for-her-birthday/"
       ],
       "risk_flags": [],
-      "age_minutes": 77.2
+      "age_minutes": 82.7
     },
     {
       "id": "1a9d7aae398b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.08,
+      "urgency_score": 21.54,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.08,
+        "recency": 9.54,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1424,9 +1575,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "95601368caad",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:00:43Z",
-      "source_detection_latency_seconds": 4685.2,
+      "source_detection_latency_seconds": 5014.4,
       "factual_update": "Trump Signs Bill Expanding Benefits for Veterans and Gold Star Widows",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1440,17 +1591,17 @@
         "https://amgreatness.com/2026/12/29/trump-signs-bill-expanding-benefits-for-veterans-and-gold-star-widows/"
       ],
       "risk_flags": [],
-      "age_minutes": 78.1
+      "age_minutes": 83.6
     },
     {
       "id": "4b972b586e0b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.0,
+      "urgency_score": 21.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.0,
+        "recency": 9.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1461,9 +1612,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8b6abaedc836",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:00:00Z",
-      "source_detection_latency_seconds": 4728.2,
+      "source_detection_latency_seconds": 5057.4,
       "factual_update": "Dear Abby: My mom shamelessly pressures me to come to events — despite no invite",
       "source": "New York Post",
       "source_tier": 3,
@@ -1477,17 +1628,17 @@
         "https://nypost.com/2026/12/29/lifestyle/dear-abby-my-mom-shamelessly-tries-to-bring-me-to-events-despite-no-invite/"
       ],
       "risk_flags": [],
-      "age_minutes": 78.8
+      "age_minutes": 84.3
     },
     {
       "id": "ecece57e79d0",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.0,
+      "urgency_score": 21.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 10.0,
+        "recency": 9.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1498,9 +1649,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9bd69ab99b86",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:00:00Z",
-      "source_detection_latency_seconds": 4728.2,
+      "source_detection_latency_seconds": 5057.4,
       "factual_update": "Open Thread",
       "source": "Reason",
       "source_tier": 3,
@@ -1514,17 +1665,17 @@
         "https://reason.com/volokh/2026/12/29/open-thread-433/"
       ],
       "risk_flags": [],
-      "age_minutes": 78.8
+      "age_minutes": 84.3
     },
     {
       "id": "6f09cc9d10fc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.81,
+      "urgency_score": 21.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.81,
+        "recency": 9.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1535,9 +1686,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "baceb23e6a51",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:58:03Z",
-      "source_detection_latency_seconds": 4845.2,
+      "source_detection_latency_seconds": 5174.4,
       "factual_update": "Lucas Wong, Ning Chang and Tsao Jui-yuan on ‘A Time,’ a Boy Frozen at 18 and the Friends Who Grow Old Without Him",
       "source": "Variety",
       "source_tier": 3,
@@ -1551,17 +1702,17 @@
         "https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/"
       ],
       "risk_flags": [],
-      "age_minutes": 80.8
+      "age_minutes": 86.2
     },
     {
       "id": "5a1bb61eac58",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.17,
+      "urgency_score": 19.52,
       "score_components": {
         "source_trust": 10,
-        "recency": 12.17,
+        "recency": 11.52,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1572,9 +1723,9 @@
         "risk_penalty": -12
       },
       "matched_storyline_id": "fcb0d89db622",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T08:19:36Z",
-      "source_detection_latency_seconds": 3552.2,
+      "source_detection_latency_seconds": 3881.4,
       "factual_update": "WATCH: Fmr. Navy Cdr. says Cuba drones would be an ‘effective way of terrifying the U.S.’",
       "source": "ABC News",
       "source_tier": 2,
@@ -1588,17 +1739,17 @@
         "https://abcnews.com/video/139223927/"
       ],
       "risk_flags": [],
-      "age_minutes": 59.2
+      "age_minutes": 64.7
     },
     {
       "id": "2b509c8547ec",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.48,
+      "urgency_score": 19.08,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.48,
+        "recency": 7.08,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1609,9 +1760,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "568d27bb06fc",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:30:56Z",
-      "source_detection_latency_seconds": 6472.2,
+      "source_detection_latency_seconds": 6801.4,
       "factual_update": "Greens Push Vote to Ban Right-Wing Party",
       "source": "National Pulse",
       "source_tier": 3,
@@ -1625,17 +1776,17 @@
         "https://thenationalpulse.com/2026/12/29/greens-push-vote-to-ban-right-wing-party/"
       ],
       "risk_flags": [],
-      "age_minutes": 107.9
+      "age_minutes": 113.4
     },
     {
       "id": "29e190d79e22",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.54,
+      "urgency_score": 18.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.54,
+        "recency": 4.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1646,9 +1797,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c7331167f0a1",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:40:53Z",
-      "source_detection_latency_seconds": 9475.2,
+      "source_detection_latency_seconds": 9804.4,
       "factual_update": "Malik Nabers left frustrated by brutal drops against Lions",
       "source": "New York Post",
       "source_tier": 3,
@@ -1663,17 +1814,17 @@
         "https://nypost.com/2026/12/29/sports/malik-nabers-left-frustrated-by-brutal-drops-against-lions/"
       ],
       "risk_flags": [],
-      "age_minutes": 157.9
+      "age_minutes": 163.4
     },
     {
       "id": "7e94749b97ee",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.12,
+      "urgency_score": 17.9,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.12,
+        "recency": 3.9,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1684,9 +1835,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "80a8fb48de28",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:31:21Z",
-      "source_detection_latency_seconds": 10047.2,
+      "source_detection_latency_seconds": 10376.4,
       "factual_update": "J.J. McCarthy tight-lipped about his Giants injury status: ‘Too early to tell’",
       "source": "New York Post",
       "source_tier": 3,
@@ -1701,17 +1852,17 @@
         "https://nypost.com/2026/12/29/sports/j-j-mccarthy-tight-liped-about-his-giants-injury-status/"
       ],
       "risk_flags": [],
-      "age_minutes": 167.5
+      "age_minutes": 172.9
     },
     {
       "id": "9ee9494b6e29",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.54,
+      "urgency_score": 17.24,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.54,
+        "recency": 5.24,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1722,9 +1873,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d892c2548f56",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:00:50Z",
-      "source_detection_latency_seconds": 8278.2,
+      "source_detection_latency_seconds": 8607.4,
       "factual_update": "What Buffett’s Legacy Teaches the Dissident Right",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1738,17 +1889,17 @@
         "https://amgreatness.com/2026/12/29/what-buffetts-legacy-teaches-the-dissident-right/"
       ],
       "risk_flags": [],
-      "age_minutes": 138.0
+      "age_minutes": 143.5
     },
     {
       "id": "3d8c742426b1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.54,
+      "urgency_score": 17.24,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.54,
+        "recency": 5.24,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1759,9 +1910,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ee131c80b2df",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:00:49Z",
-      "source_detection_latency_seconds": 8279.2,
+      "source_detection_latency_seconds": 8608.4,
       "factual_update": "London Suffers Biggest Capital Exodus in the Industrialised World",
       "source": "National Pulse",
       "source_tier": 3,
@@ -1775,17 +1926,17 @@
         "https://thenationalpulse.com/2026/12/29/london-suffers-biggest-capital-exodus-in-the-industrialised-world/"
       ],
       "risk_flags": [],
-      "age_minutes": 138.0
+      "age_minutes": 143.5
     },
     {
       "id": "cb81b55b036a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.52,
+      "urgency_score": 17.22,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.52,
+        "recency": 5.22,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1796,9 +1947,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f1a89e0d72ec",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:00:31Z",
-      "source_detection_latency_seconds": 8297.2,
+      "source_detection_latency_seconds": 8626.4,
       "factual_update": "The Pretty Good (but Perilous) State of the 2026 Union",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1812,17 +1963,17 @@
         "https://amgreatness.com/2026/12/29/the-pretty-good-but-perilous-state-of-the-2026-union/"
       ],
       "risk_flags": [],
-      "age_minutes": 138.3
+      "age_minutes": 143.8
     },
     {
       "id": "ac30c864822b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.49,
+      "urgency_score": 17.2,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.49,
+        "recency": 5.2,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1833,9 +1984,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "36aa318018ca",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T07:00:01Z",
-      "source_detection_latency_seconds": 8327.2,
+      "source_detection_latency_seconds": 8656.4,
       "factual_update": "The Estranged American",
       "source": "American Greatness",
       "source_tier": 3,
@@ -1849,17 +2000,17 @@
         "https://amgreatness.com/2026/12/29/the-estranged-american/"
       ],
       "risk_flags": [],
-      "age_minutes": 138.8
+      "age_minutes": 144.3
     },
     {
       "id": "2962e839edd0",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.53,
+      "urgency_score": 16.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.53,
+        "recency": 4.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1870,9 +2021,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f39a71ebf470",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:40:51Z",
-      "source_detection_latency_seconds": 9477.2,
+      "source_detection_latency_seconds": 9806.4,
       "factual_update": "Giants’ Cam Skattebo brushes off lack of usage after viral sideline incident with John Harbaugh",
       "source": "New York Post",
       "source_tier": 3,
@@ -1886,17 +2037,17 @@
         "https://nypost.com/2026/12/29/sports/giants-cam-skattebo-on-lack-of-usage-after-viral-john-harbaugh-incident/"
       ],
       "risk_flags": [],
-      "age_minutes": 158.0
+      "age_minutes": 163.4
     },
     {
       "id": "51d71663e127",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.36,
+      "urgency_score": 16.12,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.36,
+        "recency": 4.12,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1907,9 +2058,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "dc69b5c19cbf",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:36:52Z",
-      "source_detection_latency_seconds": 9716.2,
+      "source_detection_latency_seconds": 10045.4,
       "factual_update": "AFL star Jarman Impey killed in boating accident ahead of former teammate’s New Year’s Eve wedding",
       "source": "New York Post",
       "source_tier": 3,
@@ -1923,47 +2074,10 @@
         "https://nypost.com/2026/12/29/sports/afl-star-jarman-impey-dies-in-boating-accident-in-australia/"
       ],
       "risk_flags": [],
-      "age_minutes": 161.9
+      "age_minutes": 167.4
     },
     {
       "id": "e9d277727faf",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.21,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.21,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "a1dfa34a15d7",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T06:06:23Z",
-      "source_detection_latency_seconds": 11545.2,
-      "factual_update": "Aaron Glenn loves throwing the challenge flag with some flair — and he’s going viral for it",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/29/sports/aaron-glenn-on-going-viral-for-jets-challenge-flag-throw/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/29/sports/aaron-glenn-on-going-viral-for-jets-challenge-flag-throw/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 192.4
-    },
-    {
-      "id": "4584dd971eff",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -1980,10 +2094,47 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "a1dfa34a15d7",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T06:06:23Z",
+      "source_detection_latency_seconds": 11874.4,
+      "factual_update": "Aaron Glenn loves throwing the challenge flag with some flair — and he’s going viral for it",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/29/sports/aaron-glenn-on-going-viral-for-jets-challenge-flag-throw/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/29/sports/aaron-glenn-on-going-viral-for-jets-challenge-flag-throw/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 197.9
+    },
+    {
+      "id": "4584dd971eff",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.88,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.88,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "b2e19a9f6cb5",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T06:01:00Z",
-      "source_detection_latency_seconds": 11868.2,
+      "source_detection_latency_seconds": 12197.4,
       "factual_update": "What Mattered in Politics in 2026",
       "source": "The Dispatch",
       "source_tier": 3,
@@ -1997,17 +2148,17 @@
         "https://thedispatch.com/article/politics-2026-year-in-review/"
       ],
       "risk_flags": [],
-      "age_minutes": 197.8
+      "age_minutes": 203.3
     },
     {
       "id": "54cde4a5ea84",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.97,
+      "urgency_score": 14.81,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.97,
+        "recency": 2.81,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2018,9 +2169,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1e43f1780279",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T05:58:34Z",
-      "source_detection_latency_seconds": 12014.2,
+      "source_detection_latency_seconds": 12343.4,
       "factual_update": "Ilya Sorokin looks close to return after telling Islanders move",
       "source": "New York Post",
       "source_tier": 3,
@@ -2034,17 +2185,17 @@
         "https://nypost.com/2026/12/29/sports/ilya-sorokin-close-to-islanders-return-after-semyon-varlamov-brilliance/"
       ],
       "risk_flags": [],
-      "age_minutes": 200.2
+      "age_minutes": 205.7
     },
     {
       "id": "2325e4d27feb",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.75,
+      "urgency_score": 14.61,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.75,
+        "recency": 2.61,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2055,9 +2206,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d9d5b832bce3",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T05:50:58Z",
-      "source_detection_latency_seconds": 12470.2,
+      "source_detection_latency_seconds": 12799.4,
       "factual_update": "Giants report card for NFL Week 16: Critical offensive area was nonexistent",
       "source": "New York Post",
       "source_tier": 3,
@@ -2071,121 +2222,10 @@
         "https://nypost.com/2026/12/29/sports/giants-report-card-for-nfl-week-16-critical-offensive-area-was-nonexistent/"
       ],
       "risk_flags": [],
-      "age_minutes": 207.8
+      "age_minutes": 213.3
     },
     {
       "id": "4dd7853fa221",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.69,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.69,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "fc2dc2992bb9",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T05:48:43Z",
-      "source_detection_latency_seconds": 12605.2,
-      "factual_update": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 210.1
-    },
-    {
-      "id": "d599765296bd",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.66,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.66,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "72546026bfdc",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T05:47:24Z",
-      "source_detection_latency_seconds": 12684.2,
-      "factual_update": "Pair of NFL brothers both tear ACLs in Week 16 in brutal family blow",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/29/sports/trotter-brothers-both-tear-acls-in-week-16-in-brutal-family-blow/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/29/sports/trotter-brothers-both-tear-acls-in-week-16-in-brutal-family-blow/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 211.4
-    },
-    {
-      "id": "0f247bb683ea",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.64,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.64,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "de25a32f1c9b",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T05:46:53Z",
-      "source_detection_latency_seconds": 12715.2,
-      "factual_update": "Madman accused of killing roommate, abusing his dog on Christmas",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/29/us-news/madman-accused-of-killing-roommate-abusing-his-dog-on-christmas/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/29/us-news/madman-accused-of-killing-roommate-abusing-his-dog-on-christmas/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 211.9
-    },
-    {
-      "id": "94fad95eae5b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -2202,10 +2242,121 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "fc2dc2992bb9",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T05:48:43Z",
+      "source_detection_latency_seconds": 12934.4,
+      "factual_update": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 215.6
+    },
+    {
+      "id": "d599765296bd",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.51,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.51,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "72546026bfdc",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T05:47:24Z",
+      "source_detection_latency_seconds": 13013.4,
+      "factual_update": "Pair of NFL brothers both tear ACLs in Week 16 in brutal family blow",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/29/sports/trotter-brothers-both-tear-acls-in-week-16-in-brutal-family-blow/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/29/sports/trotter-brothers-both-tear-acls-in-week-16-in-brutal-family-blow/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 216.9
+    },
+    {
+      "id": "0f247bb683ea",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.5,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.5,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "de25a32f1c9b",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
+      "source_published_at": "2026-12-29T05:46:53Z",
+      "source_detection_latency_seconds": 13044.4,
+      "factual_update": "Madman accused of killing roommate, abusing his dog on Christmas",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/29/us-news/madman-accused-of-killing-roommate-abusing-his-dog-on-christmas/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/29/us-news/madman-accused-of-killing-roommate-abusing-his-dog-on-christmas/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 217.4
+    },
+    {
+      "id": "94fad95eae5b",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 14.42,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.42,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "ef78cbaee443",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T05:43:23Z",
-      "source_detection_latency_seconds": 12925.2,
+      "source_detection_latency_seconds": 13254.4,
       "factual_update": "Ben Sauls’ fourth quarter buys him another week as Giants kicker after early miss",
       "source": "New York Post",
       "source_tier": 3,
@@ -2219,54 +2370,17 @@
         "https://nypost.com/2026/12/29/sports/ben-sauls-fourth-quarter-buys-him-another-week-with-giants/"
       ],
       "risk_flags": [],
-      "age_minutes": 215.4
-    },
-    {
-      "id": "2b99248051f7",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.02,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.02,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e6a27e441598",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
-      "source_published_at": "2026-12-29T05:20:00Z",
-      "source_detection_latency_seconds": 14328.2,
-      "factual_update": "Eric Metaxas: America is ‘living on fumes’ after abandoning biblical roots",
-      "source": "The Christian Post",
-      "source_tier": 3,
-      "primary_source_link": "https://www.christianpost.com/video/eric-metaxas-the-us-is-living-on-fumes-after-abandoning-bible.html",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Christian Post"
-      ],
-      "corroborating_links": [
-        "https://www.christianpost.com/video/eric-metaxas-the-us-is-living-on-fumes-after-abandoning-bible.html"
-      ],
-      "risk_flags": [],
-      "age_minutes": 238.8
+      "age_minutes": 220.9
     },
     {
       "id": "68e1804af363",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 2.23,
+      "urgency_score": 2.11,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.23,
+        "recency": 2.11,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2277,9 +2391,9 @@
         "risk_penalty": -12
       },
       "matched_storyline_id": "e8145b47b945",
-      "detected_at": "2026-12-29T09:18:48.192663Z",
+      "detected_at": "2026-12-29T09:24:17.375975Z",
       "source_published_at": "2026-12-29T05:30:00Z",
-      "source_detection_latency_seconds": 13728.2,
+      "source_detection_latency_seconds": 14057.4,
       "factual_update": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
       "source": "STAT",
       "source_tier": 3,
@@ -2293,10 +2407,15 @@
         "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 228.8
+      "age_minutes": 234.3
     }
   ],
   "publication_outcomes": [
+    {
+      "candidate_id": "f0033c032a79",
+      "status": "published",
+      "storyline_id": "5120706b2e15"
+    },
     {
       "candidate_id": "17ebb134d264",
       "status": "editorially_suppressed",

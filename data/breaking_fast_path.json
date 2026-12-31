@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:01:44.615754Z",
+  "generated_at": "2026-12-31T11:07:39.007025Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,20 +7,20 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 82,
-    "candidate_events": 74,
-    "fast_path_events": 1,
-    "held_for_normal_path": 73,
-    "duplicate_reports_suppressed": 8,
-    "duplicate_event_rate_pct": 9.76,
-    "median_source_detection_latency_seconds": 98.6,
+    "reports_evaluated": 97,
+    "candidate_events": 87,
+    "fast_path_events": 2,
+    "held_for_normal_path": 85,
+    "duplicate_reports_suppressed": 10,
+    "duplicate_event_rate_pct": 10.31,
+    "median_source_detection_latency_seconds": 456.0,
     "high_urgency_capture_pct": 100.0,
-    "published_fast_path_events": 0,
-    "detection_to_publication_latency_seconds": null,
+    "published_fast_path_events": 1,
+    "detection_to_publication_latency_seconds": 35.4,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 0,
+      "published": 1,
       "editorially_suppressed": 1,
       "deferred": 0,
       "missed": 0
@@ -29,14 +29,60 @@
   },
   "candidates": [
     {
+      "id": "2c6f7d04d934",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 83.38,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.38,
+        "magnitude": 18,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 12,
+        "independent_confirmations": 6,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e7fc9a2a9206",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:00Z",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "Trump threatened a bigger attack against Cuba: What that might look like",
+      "source": "The Hill",
+      "source_tier": 2,
+      "primary_source_link": "https://thehill.com/policy/defense/6309067-trump-cuba-airstrikes-next-move/",
+      "independent_source_count": 4,
+      "trusted_independent_source_count": 2,
+      "corroborating_sources": [
+        "CBN News",
+        "Fox News",
+        "New York Post",
+        "The Hill"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+        "https://thehill.com/policy/defense/6309067-trump-cuba-airstrikes-next-move/",
+        "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
+        "https://www1.cbn.com/cbnnews/politics/2026/december/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7,
+      "published_storyline_id": "5120706b2e15",
+      "published_at": "2026-12-31T11:08:14.447477Z",
+      "detection_to_publication_latency_seconds": 35.4
+    },
+    {
       "id": "17ebb134d264",
       "path": "breaking",
       "eligible": true,
       "reason": "trusted_primary_source",
-      "urgency_score": 69.64,
+      "urgency_score": 68.4,
       "score_components": {
         "source_trust": 15,
-        "recency": 21.64,
+        "recency": 20.4,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -47,9 +93,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T11:00:06Z",
-      "source_detection_latency_seconds": 98.6,
+      "source_detection_latency_seconds": 453.0,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -63,17 +109,58 @@
         "https://www.nhc.noaa.gov/"
       ],
       "risk_flags": [],
-      "age_minutes": 1.6
+      "age_minutes": 7.6
+    },
+    {
+      "id": "e2e110d89b97",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 64.21,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 21.21,
+        "magnitude": 0,
+        "public_safety": 5,
+        "institutional_prominence": 0,
+        "velocity": 8,
+        "independent_confirmations": 6,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "7265db765a46",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:04:01Z",
+      "source_detection_latency_seconds": 218.0,
+      "factual_update": "Dozens feared dead in 'massive avalanche' in Indian Kashmir after heavy snowfall",
+      "source": "ABC News",
+      "source_tier": 2,
+      "primary_source_link": "https://abcnews.com/International/dozens-feared-dead-massive-avalanche-indian-kashmir-after/story?id=139277869",
+      "independent_source_count": 3,
+      "trusted_independent_source_count": 2,
+      "corroborating_sources": [
+        "ABC News",
+        "BBC News",
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://abcnews.com/International/dozens-feared-dead-massive-avalanche-indian-kashmir-after/story?id=139277869",
+        "https://nypost.com/2026/12/31/world-news/himalayan-avalanche-traps-at-least-60-people-in-kashmir-village/",
+        "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 3.6
     },
     {
       "id": "7a20f29b6546",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 64.08,
+      "urgency_score": 62.99,
       "score_components": {
         "source_trust": 10,
-        "recency": 19.08,
+        "recency": 17.99,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -84,9 +171,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "981685da8b7b",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:47:31Z",
-      "source_detection_latency_seconds": 853.6,
+      "source_detection_latency_seconds": 1208.0,
       "factual_update": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
       "source": "CBS News",
       "source_tier": 2,
@@ -102,97 +189,17 @@
         "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
       ],
       "risk_flags": [],
-      "age_minutes": 14.2
-    },
-    {
-      "id": "e2e110d89b97",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 63.96,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 20.96,
-        "magnitude": 0,
-        "public_safety": 5,
-        "institutional_prominence": 0,
-        "velocity": 8,
-        "independent_confirmations": 6,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "7265db765a46",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T10:56:55Z",
-      "source_detection_latency_seconds": 289.6,
-      "factual_update": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 3,
-      "trusted_independent_source_count": 2,
-      "corroborating_sources": [
-        "ABC News",
-        "BBC News",
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://abcnews.com/International/dozens-feared-dead-massive-avalanche-indian-kashmir-after/story?id=139277869",
-        "https://nypost.com/2026/12/31/world-news/himalayan-avalanche-traps-at-least-60-people-in-kashmir-village/",
-        "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-      ],
-      "risk_flags": [],
-      "age_minutes": 4.8
-    },
-    {
-      "id": "dbce9c7c7ebb",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 50.0,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 9.0,
-        "magnitude": 18,
-        "public_safety": 0,
-        "institutional_prominence": 3,
-        "velocity": 4,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e7fc9a2a9206",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T09:32:21Z",
-      "source_detection_latency_seconds": 5363.6,
-      "factual_update": "Trump has Formally Notified Congress of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'",
-      "source": "CBN News",
-      "source_tier": 3,
-      "primary_source_link": "https://www1.cbn.com/cbnnews/politics/2026/december/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned",
-      "independent_source_count": 2,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBN News",
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
-        "https://www1.cbn.com/cbnnews/politics/2026/december/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned"
-      ],
-      "risk_flags": [],
-      "age_minutes": 89.4
+      "age_minutes": 20.1
     },
     {
       "id": "e20d19fd4df5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 48.62,
+      "urgency_score": 48.24,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.62,
+        "recency": 6.24,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 6,
@@ -203,9 +210,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e7fc9a2a9206",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:01:40Z",
-      "source_detection_latency_seconds": 7204.6,
+      "source_detection_latency_seconds": 7559.0,
       "factual_update": "White House sends war powers notification on Cuba to Congress",
       "source": "ABC News",
       "source_tier": 2,
@@ -219,17 +226,17 @@
         "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
       ],
       "risk_flags": [],
-      "age_minutes": 120.1
+      "age_minutes": 126.0
     },
     {
       "id": "5fe52a94e2de",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 48.13,
+      "urgency_score": 47.44,
       "score_components": {
         "source_trust": 10,
-        "recency": 12.13,
+        "recency": 11.44,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -240,9 +247,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fbc69c23be55",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:02:13Z",
-      "source_detection_latency_seconds": 3571.6,
+      "source_detection_latency_seconds": 3926.0,
       "factual_update": "Maguire penalty award at Arsenal was incorrect - panel",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -256,54 +263,202 @@
         "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 59.5
+      "age_minutes": 65.4
     },
     {
-      "id": "5ba1bf0605e0",
+      "id": "ef941d79e525",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 43.23,
+      "urgency_score": 40.54,
       "score_components": {
         "source_trust": 10,
-        "recency": 12.23,
-        "magnitude": 7,
+        "recency": 20.54,
+        "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
-        "material_change": 6,
+        "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "6fab64e2442a",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T10:03:00Z",
-      "source_detection_latency_seconds": 3524.6,
-      "factual_update": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
+      "matched_storyline_id": "9d791ae72527",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:46Z",
+      "source_detection_latency_seconds": 413.0,
+      "factual_update": "How to avoid a New Year's Day hangover — and the drinks experts say to skip",
       "source": "Fox News",
       "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
+      "primary_source_link": "https://www.foxnews.com/food-drink/how-avoid-new-years-day-hangover-drinks-experts-say-skip",
       "independent_source_count": 1,
       "trusted_independent_source_count": 1,
       "corroborating_sources": [
         "Fox News"
       ],
       "corroborating_links": [
-        "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes"
+        "https://www.foxnews.com/food-drink/how-avoid-new-years-day-hangover-drinks-experts-say-skip"
       ],
       "risk_flags": [],
-      "age_minutes": 58.7
+      "age_minutes": 6.9
+    },
+    {
+      "id": "65bd42400561",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 40.44,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.44,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e69f3ca35322",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:17Z",
+      "source_detection_latency_seconds": 442.0,
+      "factual_update": "Trump's golf course, Lincoln Memorial makeover face NYE hearing",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/news/trump-ncpc-lincoln-memorial-dc-golf-course-hearing-new-years-eve/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/news/trump-ncpc-lincoln-memorial-dc-golf-course-hearing-new-years-eve/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.4
+    },
+    {
+      "id": "fa9a1d1880f1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 40.42,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.42,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e69f3ca35322",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:13Z",
+      "source_detection_latency_seconds": 446.0,
+      "factual_update": "‘Historic moments’: María Corina Machado credits Trump's foreign policy for opening to free Cuba, Venezuela",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/media/historic-moments-maria-corina-machado-credits-trump-foreign-policy-opening-free-cuba-venezuela",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/media/historic-moments-maria-corina-machado-credits-trump-foreign-policy-opening-free-cuba-venezuela"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.4
+    },
+    {
+      "id": "29d92b3ff4fd",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 40.22,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.22,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9727a730acc8",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T10:59:14Z",
+      "source_detection_latency_seconds": 505.0,
+      "factual_update": "Rose Parade postponed as powerful storm slams Southern California",
+      "source": "The Hill",
+      "source_tier": 2,
+      "primary_source_link": "https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "The Hill"
+      ],
+      "corroborating_links": [
+        "https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 8.4
+    },
+    {
+      "id": "5274ec661bfd",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 39.38,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.38,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "c298c31d5b34",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:00Z",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "Don’t Lift the Social Security Tax Cap",
+      "source": "National Review",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nationalreview.com/article/don-t-lift-the-social-security-tax-cap",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "National Review"
+      ],
+      "corroborating_links": [
+        "https://www.nationalreview.com/article/don-t-lift-the-social-security-tax-cap"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7
     },
     {
       "id": "d0a2eab4efd5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 39.87,
+      "urgency_score": 39.18,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.87,
+        "recency": 11.18,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -314,9 +469,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d210cd4e540d",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:00:00Z",
-      "source_detection_latency_seconds": 3704.6,
+      "source_detection_latency_seconds": 4059.0,
       "factual_update": "‘Google is dying’: Glenn Beck warns AI agents will make people ‘stop using the internet’ in 2027",
       "source": "The Blaze",
       "source_tier": 3,
@@ -330,17 +485,17 @@
         "https://www.theblaze.com/shows/the-glenn-beck-program/google-is-dying-glenn-beck-warns-ai-agents-will-make-people-stop-using-the-internet-in-2027"
       ],
       "risk_flags": [],
-      "age_minutes": 61.7
+      "age_minutes": 67.7
     },
     {
       "id": "5a7847c049af",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 37.94,
+      "urgency_score": 37.54,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.94,
+        "recency": 6.54,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -351,9 +506,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "99126fbb9b45",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:06:19Z",
-      "source_detection_latency_seconds": 6925.6,
+      "source_detection_latency_seconds": 7280.0,
       "factual_update": "Iran says new US attack would threaten whole region",
       "source": "New York Post",
       "source_tier": 3,
@@ -369,17 +524,17 @@
         "https://www.nysun.com/article/irans-latest-no-a-potential-problem-for-vances-2028-plans"
       ],
       "risk_flags": [],
-      "age_minutes": 115.4
+      "age_minutes": 121.3
     },
     {
       "id": "0e6fd2612621",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 37.23,
+      "urgency_score": 36.19,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.23,
+        "recency": 17.19,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -390,9 +545,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "23d7f6727906",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:42:58Z",
-      "source_detection_latency_seconds": 1126.6,
+      "source_detection_latency_seconds": 1481.0,
       "factual_update": "US lists which cybersecurity standards are most at risk from AI cracking",
       "source": "Engadget",
       "source_tier": 3,
@@ -406,17 +561,17 @@
         "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/"
       ],
       "risk_flags": [],
-      "age_minutes": 18.8
+      "age_minutes": 24.7
     },
     {
       "id": "214d16d03af4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.1,
+      "urgency_score": 35.81,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.1,
+        "recency": 4.81,
         "magnitude": 7,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -427,9 +582,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c02c18a6cafb",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:35:33Z",
-      "source_detection_latency_seconds": 8771.6,
+      "source_detection_latency_seconds": 9126.0,
       "factual_update": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "source": "BBC News",
       "source_tier": 2,
@@ -443,17 +598,17 @@
         "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 146.2
+      "age_minutes": 152.1
     },
     {
       "id": "7bc12a3de327",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 35.9,
+      "urgency_score": 34.99,
       "score_components": {
         "source_trust": 10,
-        "recency": 15.9,
+        "recency": 14.99,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -464,9 +619,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "921eea033f7e",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:29:16Z",
-      "source_detection_latency_seconds": 1948.6,
+      "source_detection_latency_seconds": 2303.0,
       "factual_update": "Dropped spinner Lyon in Australia plans for India",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -480,17 +635,17 @@
         "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 32.5
+      "age_minutes": 38.4
     },
     {
       "id": "97525aedf290",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 35.39,
+      "urgency_score": 34.51,
       "score_components": {
         "source_trust": 10,
-        "recency": 15.39,
+        "recency": 14.51,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -501,9 +656,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "937934ad8bdf",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:26:02Z",
-      "source_detection_latency_seconds": 2142.6,
+      "source_detection_latency_seconds": 2497.0,
       "factual_update": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
       "source": "BBC Entertainment & Arts",
       "source_tier": 2,
@@ -517,54 +672,54 @@
         "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 35.7
+      "age_minutes": 41.6
     },
     {
-      "id": "93028dd5e951",
+      "id": "d4abdb8c4657",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 33.62,
+      "urgency_score": 33.27,
       "score_components": {
-        "source_trust": 2,
-        "recency": 21.62,
+        "source_trust": 10,
+        "recency": 21.27,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
+        "existing_timeline_interest": 0,
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "57cb7571c5e7",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T11:00:00Z",
-      "source_detection_latency_seconds": 104.6,
-      "factual_update": "Our Favorite Books: What We Were Reading in 2026",
-      "source": "National Review The Corner",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nationalreview.com/corner/our-favorite-books-what-we-were-reading-in-2026",
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:04:17Z",
+      "source_detection_latency_seconds": 202.0,
+      "factual_update": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+      "source": "BBC News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
       "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
+      "trusted_independent_source_count": 1,
       "corroborating_sources": [
-        "National Review The Corner"
+        "BBC News"
       ],
       "corroborating_links": [
-        "https://www.nationalreview.com/corner/our-favorite-books-what-we-were-reading-in-2026"
+        "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 1.7
+      "age_minutes": 3.4
     },
     {
       "id": "05b936ca1803",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 33.34,
+      "urgency_score": 32.58,
       "score_components": {
         "source_trust": 10,
-        "recency": 13.34,
+        "recency": 12.58,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -575,9 +730,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a26af67572a2",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:11:44Z",
-      "source_detection_latency_seconds": 3000.6,
+      "source_detection_latency_seconds": 3355.0,
       "factual_update": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
       "source": "BBC News",
       "source_tier": 2,
@@ -591,17 +746,17 @@
         "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 50.0
+      "age_minutes": 55.9
     },
     {
       "id": "f18c110ef8b1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 32.86,
+      "urgency_score": 32.53,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.86,
+        "recency": 5.53,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -612,9 +767,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e51e1c613d3f",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:49:32Z",
-      "source_detection_latency_seconds": 7932.6,
+      "source_detection_latency_seconds": 8287.0,
       "factual_update": "Navy veteran left paralyzed in attack on Charlotte bus dies — as suspect faces murder charge",
       "source": "New York Post",
       "source_tier": 3,
@@ -628,54 +783,424 @@
         "https://nypost.com/2026/12/31/us-news/navy-veteran-james-godfrey-who-was-paralyzed-in-attack-on-charlotte-bus-dies-as-suspect-faces-murder-charge/"
       ],
       "risk_flags": [],
-      "age_minutes": 132.2
+      "age_minutes": 138.1
     },
     {
-      "id": "5274ec661bfd",
+      "id": "5f1f969d1192",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 32.62,
+      "urgency_score": 32.5,
       "score_components": {
-        "source_trust": 2,
-        "recency": 21.62,
+        "source_trust": 10,
+        "recency": 20.5,
         "magnitude": 0,
         "public_safety": 0,
-        "institutional_prominence": 3,
+        "institutional_prominence": 0,
         "velocity": 0,
         "independent_confirmations": 0,
         "existing_timeline_interest": 0,
-        "material_change": 6,
+        "material_change": 2,
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:35Z",
+      "source_detection_latency_seconds": 424.0,
+      "factual_update": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.1
+    },
+    {
+      "id": "3b43c6ef6e7e",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.48,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.48,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:29Z",
+      "source_detection_latency_seconds": 430.0,
+      "factual_update": "Most iconic New Year's staple actually got cheaper this year as other prices continue to surge",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/politics/most-iconic-new-years-staple-actually-got-cheaper-year-other-prices-continue-surge",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/politics/most-iconic-new-years-staple-actually-got-cheaper-year-other-prices-continue-surge"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.2
+    },
+    {
+      "id": "d0e870e335ee",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.44,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.44,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:17Z",
+      "source_detection_latency_seconds": 442.0,
+      "factual_update": "Eleven Forbes 30 Under 30 honorees trade early stardom for criminal charges, convictions or prison time",
+      "source": "Fox News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.foxnews.com/us/eleven-forbes-30-under-30-honorees-trade-early-stardom-criminal-charges-convictions-prison-time",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "Fox News"
+      ],
+      "corroborating_links": [
+        "https://www.foxnews.com/us/eleven-forbes-30-under-30-honorees-trade-early-stardom-criminal-charges-convictions-prison-time"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.4
+    },
+    {
+      "id": "10f7a57b39ea",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.38,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.38,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "3baf2acfbcc1",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T11:00:00Z",
-      "source_detection_latency_seconds": 104.6,
-      "factual_update": "Don’t Lift the Social Security Tax Cap",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "Shoplifting is down in NYC — so why are retailers still keeping basic goods locked up?",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/31/us-news/shoplifting-is-down-in-nyc-so-why-are-retailers-still-keeping-basic-goods-locked-up/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/31/us-news/shoplifting-is-down-in-nyc-so-why-are-retailers-still-keeping-basic-goods-locked-up/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7
+    },
+    {
+      "id": "5a9a9f875dc2",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.38,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.38,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "97dafff5a01d",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:00Z",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "The Post’s 225 icons: NYC’s annual NYE ball drop dates back to 1877",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/31/us-news/the-posts-225-icons-nycs-annual-nye-ball-drop-dates-back-to-1877/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/31/us-news/the-posts-225-icons-nycs-annual-nye-ball-drop-dates-back-to-1877/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7
+    },
+    {
+      "id": "4470eee4b1b9",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.38,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.38,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "5615266a1102",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:00Z",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "Wishing for a Moon Base",
       "source": "National Review",
       "source_tier": 3,
-      "primary_source_link": "https://www.nationalreview.com/article/don-t-lift-the-social-security-tax-cap",
+      "primary_source_link": "https://www.nationalreview.com/article/wishing-for-a-moon-base",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
         "National Review"
       ],
       "corroborating_links": [
-        "https://www.nationalreview.com/article/don-t-lift-the-social-security-tax-cap"
+        "https://www.nationalreview.com/article/wishing-for-a-moon-base"
       ],
       "risk_flags": [],
-      "age_minutes": 1.7
+      "age_minutes": 7.7
+    },
+    {
+      "id": "786e3d9ed4a7",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.38,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.38,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "3864048b0633",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:00Z",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "Van Gogh, the King of Tureens, and the Revenge Dress Power Art Auctions to New Heights",
+      "source": "National Review",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nationalreview.com/article/van-gogh-the-king-of-tureens-and-the-revenge-dress-power-art-auctions-to-new-heights",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "National Review"
+      ],
+      "corroborating_links": [
+        "https://www.nationalreview.com/article/van-gogh-the-king-of-tureens-and-the-revenge-dress-power-art-auctions-to-new-heights"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7
+    },
+    {
+      "id": "fd7e431c4725",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.38,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.38,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "d324bff5a6dd",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:00Z",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "It’s Been Grand: The Republican Party from 1945 to Today",
+      "source": "National Review",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nationalreview.com/article/it-s-been-grand-the-republican-party-from-1945-to-today",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "National Review"
+      ],
+      "corroborating_links": [
+        "https://www.nationalreview.com/article/it-s-been-grand-the-republican-party-from-1945-to-today"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7
+    },
+    {
+      "id": "93028dd5e951",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.38,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.38,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "285bca756f6d",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:00Z",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "Our Favorite Books: What We Were Reading in 2026",
+      "source": "National Review The Corner",
+      "source_tier": 3,
+      "primary_source_link": "https://www.nationalreview.com/corner/our-favorite-books-what-we-were-reading-in-2026",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "National Review The Corner"
+      ],
+      "corroborating_links": [
+        "https://www.nationalreview.com/corner/our-favorite-books-what-we-were-reading-in-2026"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7
+    },
+    {
+      "id": "6b2d653090ce",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 32.38,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.38,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:00Z",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day",
+      "source": "The Hill",
+      "source_tier": 2,
+      "primary_source_link": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "The Hill"
+      ],
+      "corroborating_links": [
+        "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7
+    },
+    {
+      "id": "b7b50baab3d5",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 31.75,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 19.75,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "195d4bc58f53",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T10:56:53Z",
+      "source_detection_latency_seconds": 646.0,
+      "factual_update": "US Embassy Advises Americans in Cuba to Consider Leaving",
+      "source": "The Epoch Times",
+      "source_tier": 3,
+      "primary_source_link": "https://www.theepochtimes.com/us/us-embassy-advises-americans-in-cuba-to-consider-leaving-6143212",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Epoch Times"
+      ],
+      "corroborating_links": [
+        "https://www.theepochtimes.com/us/us-embassy-advises-americans-in-cuba-to-consider-leaving-6143212"
+      ],
+      "risk_flags": [],
+      "age_minutes": 10.8
     },
     {
       "id": "9a24d1ecdf0b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.97,
+      "urgency_score": 31.29,
       "score_components": {
         "source_trust": 10,
-        "recency": 11.97,
+        "recency": 11.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -686,9 +1211,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6b54ee954f1b",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:00:55Z",
-      "source_detection_latency_seconds": 3649.6,
+      "source_detection_latency_seconds": 4004.0,
       "factual_update": "Elon Musk’s greatest gift to America’s children didn’t come in SpaceX stock",
       "source": "Fox News",
       "source_tier": 2,
@@ -702,17 +1227,17 @@
         "https://www.foxnews.com/opinion/elon-musks-greatest-gift-americas-children-didnt-come-spacex-stock"
       ],
       "risk_flags": [],
-      "age_minutes": 60.8
+      "age_minutes": 66.7
     },
     {
       "id": "f11fd0367a82",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.88,
+      "urgency_score": 31.19,
       "score_components": {
         "source_trust": 10,
-        "recency": 11.88,
+        "recency": 11.19,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -723,9 +1248,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "09da20a473ea",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:00:05Z",
-      "source_detection_latency_seconds": 3699.6,
+      "source_detection_latency_seconds": 4054.0,
       "factual_update": "What's open and closed for New Year's Eve this year?",
       "source": "CBS News",
       "source_tier": 2,
@@ -739,17 +1264,17 @@
         "https://www.cbsnews.com/news/whats-open-closed-new-years-eve-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 61.7
+      "age_minutes": 67.6
     },
     {
       "id": "05eac5b949b6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.87,
+      "urgency_score": 31.18,
       "score_components": {
         "source_trust": 10,
-        "recency": 11.87,
+        "recency": 11.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -760,9 +1285,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8c37cbf6abd0",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:00:00Z",
-      "source_detection_latency_seconds": 3704.6,
+      "source_detection_latency_seconds": 4059.0,
       "factual_update": "Mamdani picks a fight with Amazon. New Yorkers could get the legal bill",
       "source": "Fox News",
       "source_tier": 2,
@@ -776,17 +1301,17 @@
         "https://www.foxnews.com/opinion/mamdani-picks-fight-amazon-new-yorkers-could-get-legal-bill"
       ],
       "risk_flags": [],
-      "age_minutes": 61.7
+      "age_minutes": 67.7
     },
     {
       "id": "5d69130c0d4d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.87,
+      "urgency_score": 31.18,
       "score_components": {
         "source_trust": 10,
-        "recency": 11.87,
+        "recency": 11.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -797,9 +1322,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "71c8aa0961d0",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:00:00Z",
-      "source_detection_latency_seconds": 3704.6,
+      "source_detection_latency_seconds": 4059.0,
       "factual_update": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
       "source": "NPR News",
       "source_tier": 2,
@@ -813,17 +1338,17 @@
         "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026"
       ],
       "risk_flags": [],
-      "age_minutes": 61.7
+      "age_minutes": 67.7
     },
     {
       "id": "591e706bdf13",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.87,
+      "urgency_score": 31.18,
       "score_components": {
         "source_trust": 10,
-        "recency": 11.87,
+        "recency": 11.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -834,9 +1359,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "79acf55e70e6",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:00:00Z",
-      "source_detection_latency_seconds": 3704.6,
+      "source_detection_latency_seconds": 4059.0,
       "factual_update": "4 tiny tweaks to help you get back into an old hobby",
       "source": "NPR News",
       "source_tier": 2,
@@ -850,17 +1375,17 @@
         "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby"
       ],
       "risk_flags": [],
-      "age_minutes": 61.7
+      "age_minutes": 67.7
     },
     {
       "id": "7dd5774c4235",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.88,
+      "urgency_score": 30.2,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.88,
+        "recency": 11.2,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -871,9 +1396,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "724ec5baf992",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:00:07Z",
-      "source_detection_latency_seconds": 3697.6,
+      "source_detection_latency_seconds": 4052.0,
       "factual_update": "First 2027 Social Security COLA Payments Being Sent Out This Week",
       "source": "The Epoch Times",
       "source_tier": 3,
@@ -887,17 +1412,17 @@
         "https://www.theepochtimes.com/us/first-2027-social-security-cola-payments-being-sent-out-this-week-6142998"
       ],
       "risk_flags": [],
-      "age_minutes": 61.6
+      "age_minutes": 67.5
     },
     {
       "id": "f1053fff8a3f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.58,
+      "urgency_score": 29.98,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.58,
+        "recency": 9.98,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -908,9 +1433,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c323c3e8a61e",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:48:34Z",
-      "source_detection_latency_seconds": 4390.6,
+      "source_detection_latency_seconds": 4745.0,
       "factual_update": "Morning news brief",
       "source": "NPR News",
       "source_tier": 2,
@@ -924,54 +1449,17 @@
         "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief"
       ],
       "risk_flags": [],
-      "age_minutes": 73.2
-    },
-    {
-      "id": "536a51c499c8",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.87,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 17.87,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "3bbd0dbdadaf",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T10:40:56Z",
-      "source_detection_latency_seconds": 1248.6,
-      "factual_update": "‘The Odyssey’ and ‘Buen Camino’ Power Italy’s 2026 Box Office to $696 Million, Best Since 2016",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 20.8
+      "age_minutes": 79.1
     },
     {
       "id": "1b4d90279ae9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.35,
+      "urgency_score": 29.1,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.35,
+        "recency": 4.1,
         "magnitude": 9,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -982,9 +1470,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "08e128ba61df",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:19:43Z",
-      "source_detection_latency_seconds": 9721.6,
+      "source_detection_latency_seconds": 10076.0,
       "factual_update": "ON THIS DAY: 31 December – Boris Yeltsin Resigns and Vladimir Putin Takes Power",
       "source": "National Pulse",
       "source_tier": 3,
@@ -998,17 +1486,54 @@
         "https://thenationalpulse.com/2026/12/31/on-this-day-31-december-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 162.0
+      "age_minutes": 167.9
+    },
+    {
+      "id": "536a51c499c8",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 28.84,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 16.84,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "3bbd0dbdadaf",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T10:40:56Z",
+      "source_detection_latency_seconds": 1603.0,
+      "factual_update": "‘The Odyssey’ and ‘Buen Camino’ Power Italy’s 2026 Box Office to $696 Million, Best Since 2016",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 26.7
     },
     {
       "id": "e8098bf08dfc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.21,
+      "urgency_score": 27.68,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.21,
+        "recency": 8.68,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -1019,9 +1544,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "00a6804d65c3",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:34:42Z",
-      "source_detection_latency_seconds": 5222.6,
+      "source_detection_latency_seconds": 5577.0,
       "factual_update": "Ohio murder suspect collapses in court after $750K bond set for allegedly killing friend over PlayStation 5",
       "source": "New York Post",
       "source_tier": 3,
@@ -1035,17 +1560,17 @@
         "https://nypost.com/2026/12/31/us-news/ohio-murder-suspect-darrien-wallace-collapses-in-court-after-bond-set-over-ps5-shooting/"
       ],
       "risk_flags": [],
-      "age_minutes": 87.0
+      "age_minutes": 93.0
     },
     {
       "id": "a4067c87fb63",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 28.11,
+      "urgency_score": 27.65,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.11,
+        "recency": 7.65,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1056,9 +1581,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6a0aecf90be2",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:21:59Z",
-      "source_detection_latency_seconds": 5985.6,
+      "source_detection_latency_seconds": 6340.0,
       "factual_update": "Household energy bills forecast to fall in spring - but by just 1%",
       "source": "BBC News",
       "source_tier": 2,
@@ -1072,17 +1597,17 @@
         "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 99.8
+      "age_minutes": 105.7
     },
     {
       "id": "996b1dc0b038",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.87,
+      "urgency_score": 27.18,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.87,
+        "recency": 11.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1093,9 +1618,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1f550d9f8f12",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T10:00:00Z",
-      "source_detection_latency_seconds": 3704.6,
+      "source_detection_latency_seconds": 4059.0,
       "factual_update": "Corporate mergers make roaring comeback in 2026: Here are the biggest deals",
       "source": "Washington Examiner",
       "source_tier": 3,
@@ -1111,17 +1636,54 @@
         "https://www.washingtonexaminer.com/news/business/4838680/corporate-merger-comeback-2026-big-deal-from-electric-utility-to-airlines/"
       ],
       "risk_flags": [],
-      "age_minutes": 61.7
+      "age_minutes": 67.7
+    },
+    {
+      "id": "3ac767ccbb81",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 27.1,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 15.1,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "bdbb957bad9f",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T10:30:00Z",
+      "source_detection_latency_seconds": 2259.0,
+      "factual_update": "Man’s best friend — and it’s not even close",
+      "source": "The Blaze",
+      "source_tier": 3,
+      "primary_source_link": "https://www.theblaze.com/mans-best-friend-and-its-not-even-close",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Blaze"
+      ],
+      "corroborating_links": [
+        "https://www.theblaze.com/mans-best-friend-and-its-not-even-close"
+      ],
+      "risk_flags": [],
+      "age_minutes": 37.7
     },
     {
       "id": "3347062398b1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.2,
+      "urgency_score": 26.96,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.2,
+        "recency": 3.96,
         "magnitude": 11,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1132,9 +1694,9 @@
         "risk_penalty": -12
       },
       "matched_storyline_id": "4ce4dbefda8e",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:16:11Z",
-      "source_detection_latency_seconds": 9933.6,
+      "source_detection_latency_seconds": 10288.0,
       "factual_update": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
       "source": "BBC News",
       "source_tier": 2,
@@ -1148,17 +1710,17 @@
         "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 165.6
+      "age_minutes": 171.5
     },
     {
       "id": "b23b663d9558",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.53,
+      "urgency_score": 26.16,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.53,
+        "recency": 6.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1169,9 +1731,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "efc00252a133",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:00:18Z",
-      "source_detection_latency_seconds": 7286.6,
+      "source_detection_latency_seconds": 7641.0,
       "factual_update": "Can you beat BBC Sport's bumper sports quiz of 2026?",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1185,17 +1747,17 @@
         "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 121.4
+      "age_minutes": 127.4
     },
     {
       "id": "e90c9da91859",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.19,
+      "urgency_score": 25.83,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.19,
+        "recency": 5.83,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1206,9 +1768,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "feb5d05223ca",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:54:54Z",
-      "source_detection_latency_seconds": 7610.6,
+      "source_detection_latency_seconds": 7965.0,
       "factual_update": "Reform says it would sell Channel 4 to help fund stripped back BBC",
       "source": "BBC Entertainment & Arts",
       "source_tier": 2,
@@ -1222,17 +1784,17 @@
         "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 126.8
+      "age_minutes": 132.8
     },
     {
       "id": "0768a81b3e11",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.91,
+      "urgency_score": 25.57,
       "score_components": {
         "source_trust": 10,
-        "recency": 5.91,
+        "recency": 5.57,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1243,9 +1805,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "209b7723af74",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:50:21Z",
-      "source_detection_latency_seconds": 7883.6,
+      "source_detection_latency_seconds": 8238.0,
       "factual_update": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault",
       "source": "ABC News",
       "source_tier": 2,
@@ -1259,239 +1821,17 @@
         "https://abcnews.com/Entertainment/wireStory/girlfriend-rapper-future-files-lawsuit-accusing-rape-assault-139276080"
       ],
       "risk_flags": [],
-      "age_minutes": 131.4
-    },
-    {
-      "id": "bfd27fa551a3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.65,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 13.65,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9437639f89b4",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T10:14:01Z",
-      "source_detection_latency_seconds": 2863.6,
-      "factual_update": "Epstein, Eugenics, and The ‘Designer Baby’ and Cloning Project",
-      "source": "National Pulse",
-      "source_tier": 3,
-      "primary_source_link": "https://thenationalpulse.com/2026/12/31/epstein-eugenics-and-the-designer-baby-and-cloning-project/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "National Pulse"
-      ],
-      "corroborating_links": [
-        "https://thenationalpulse.com/2026/12/31/epstein-eugenics-and-the-designer-baby-and-cloning-project/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 47.7
-    },
-    {
-      "id": "10f7a57b39ea",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.62,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.62,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T11:00:00Z",
-      "source_detection_latency_seconds": 104.6,
-      "factual_update": "Shoplifting is down in NYC — so why are retailers still keeping basic goods locked up?",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/31/us-news/shoplifting-is-down-in-nyc-so-why-are-retailers-still-keeping-basic-goods-locked-up/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/31/us-news/shoplifting-is-down-in-nyc-so-why-are-retailers-still-keeping-basic-goods-locked-up/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 1.7
-    },
-    {
-      "id": "5a9a9f875dc2",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.62,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.62,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T11:00:00Z",
-      "source_detection_latency_seconds": 104.6,
-      "factual_update": "The Post’s 225 icons: NYC’s annual NYE ball drop dates back to 1877",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/31/us-news/the-posts-225-icons-nycs-annual-nye-ball-drop-dates-back-to-1877/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/31/us-news/the-posts-225-icons-nycs-annual-nye-ball-drop-dates-back-to-1877/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 1.7
-    },
-    {
-      "id": "4470eee4b1b9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.62,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.62,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T11:00:00Z",
-      "source_detection_latency_seconds": 104.6,
-      "factual_update": "Wishing for a Moon Base",
-      "source": "National Review",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nationalreview.com/article/wishing-for-a-moon-base",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "National Review"
-      ],
-      "corroborating_links": [
-        "https://www.nationalreview.com/article/wishing-for-a-moon-base"
-      ],
-      "risk_flags": [],
-      "age_minutes": 1.7
-    },
-    {
-      "id": "786e3d9ed4a7",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.62,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.62,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T11:00:00Z",
-      "source_detection_latency_seconds": 104.6,
-      "factual_update": "Van Gogh, the King of Tureens, and the Revenge Dress Power Art Auctions to New Heights",
-      "source": "National Review",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nationalreview.com/article/van-gogh-the-king-of-tureens-and-the-revenge-dress-power-art-auctions-to-new-heights",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "National Review"
-      ],
-      "corroborating_links": [
-        "https://www.nationalreview.com/article/van-gogh-the-king-of-tureens-and-the-revenge-dress-power-art-auctions-to-new-heights"
-      ],
-      "risk_flags": [],
-      "age_minutes": 1.7
-    },
-    {
-      "id": "fd7e431c4725",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 25.62,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.62,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T11:00:00Z",
-      "source_detection_latency_seconds": 104.6,
-      "factual_update": "It’s Been Grand: The Republican Party from 1945 to Today",
-      "source": "National Review",
-      "source_tier": 3,
-      "primary_source_link": "https://www.nationalreview.com/article/it-s-been-grand-the-republican-party-from-1945-to-today",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "National Review"
-      ],
-      "corroborating_links": [
-        "https://www.nationalreview.com/article/it-s-been-grand-the-republican-party-from-1945-to-today"
-      ],
-      "risk_flags": [],
-      "age_minutes": 1.7
+      "age_minutes": 137.3
     },
     {
       "id": "665d3fb26310",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 25.57,
+      "urgency_score": 25.37,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.57,
+        "recency": 3.37,
         "magnitude": 6,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1502,9 +1842,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5fa948efe93d",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:00:00Z",
-      "source_detection_latency_seconds": 10904.6,
+      "source_detection_latency_seconds": 11259.0,
       "factual_update": "Live from Austin: Constitutions, Influential SCOTUS Decisions, and Structural Reform",
       "source": "The Dispatch",
       "source_tier": 3,
@@ -1518,17 +1858,17 @@
         "https://thedispatch.com/podcast/advisoryopinions/live-from-austin-constitutions-influential-scotus-decisions-and-structural-reform/"
       ],
       "risk_flags": [],
-      "age_minutes": 181.7
+      "age_minutes": 187.7
     },
     {
-      "id": "b7b50baab3d5",
+      "id": "2b455607f055",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.96,
+      "urgency_score": 25.28,
       "score_components": {
         "source_trust": 2,
-        "recency": 20.96,
+        "recency": 21.28,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1539,33 +1879,181 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": null,
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T10:56:53Z",
-      "source_detection_latency_seconds": 291.6,
-      "factual_update": "US Embassy Advises Americans in Cuba to Consider Leaving",
-      "source": "The Epoch Times",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:04:18Z",
+      "source_detection_latency_seconds": 201.0,
+      "factual_update": "From ‘Midnight in Paris’ to ‘Emily in Paris,’ How Production Designer Anne Seibel Helped Create Hollywood’s Fantasy of the French Capital",
+      "source": "Variety",
       "source_tier": 3,
-      "primary_source_link": "https://www.theepochtimes.com/us/us-embassy-advises-americans-in-cuba-to-consider-leaving-6143212",
+      "primary_source_link": "https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "The Epoch Times"
+        "Variety"
       ],
       "corroborating_links": [
-        "https://www.theepochtimes.com/us/us-embassy-advises-americans-in-cuba-to-consider-leaving-6143212"
+        "https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276/"
       ],
       "risk_flags": [],
-      "age_minutes": 4.9
+      "age_minutes": 3.4
+    },
+    {
+      "id": "40a526250294",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.92,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.92,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:02:36Z",
+      "source_detection_latency_seconds": 303.0,
+      "factual_update": "Farage Blasts €200 Million in EU Aid Propping Up Communist Cuba",
+      "source": "National Pulse",
+      "source_tier": 3,
+      "primary_source_link": "https://thenationalpulse.com/2026/12/31/farage-blasts-e200-million-in-eu-aid-propping-up-communist-cuba/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "National Pulse"
+      ],
+      "corroborating_links": [
+        "https://thenationalpulse.com/2026/12/31/farage-blasts-e200-million-in-eu-aid-propping-up-communist-cuba/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 5.1
+    },
+    {
+      "id": "bfd27fa551a3",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.87,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 12.87,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9437639f89b4",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T10:14:01Z",
+      "source_detection_latency_seconds": 3218.0,
+      "factual_update": "Epstein, Eugenics, and The ‘Designer Baby’ and Cloning Project",
+      "source": "National Pulse",
+      "source_tier": 3,
+      "primary_source_link": "https://thenationalpulse.com/2026/12/31/epstein-eugenics-and-the-designer-baby-and-cloning-project/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "National Pulse"
+      ],
+      "corroborating_links": [
+        "https://thenationalpulse.com/2026/12/31/epstein-eugenics-and-the-designer-baby-and-cloning-project/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 53.6
+    },
+    {
+      "id": "1194d070e229",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.5,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.5,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:34Z",
+      "source_detection_latency_seconds": 425.0,
+      "factual_update": "Who’s Dan Wallach, and Why Aren’t News Outlets Disclosing His Background When Quoting Him?",
+      "source": "National Pulse",
+      "source_tier": 3,
+      "primary_source_link": "https://thenationalpulse.com/analysis-post/outlets-should-disclose-dan-wallachs-casino-association-research/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "National Pulse"
+      ],
+      "corroborating_links": [
+        "https://thenationalpulse.com/analysis-post/outlets-should-disclose-dan-wallachs-casino-association-research/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.1
+    },
+    {
+      "id": "2e22c5a27ad0",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 24.38,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.38,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T11:00:00Z",
+      "source_detection_latency_seconds": 459.0,
+      "factual_update": "'Humans Are So Stupid': Meta AI Chief in Hot Water Over Leaked Remarks",
+      "source": "RedState",
+      "source_tier": 3,
+      "primary_source_link": "https://redstate.com/bobhoge/2026/12/31/humans-are-so-stupid-meta-ai-chief-in-hot-water-over-leaked-remarks-n2211087",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "RedState"
+      ],
+      "corroborating_links": [
+        "https://redstate.com/bobhoge/2026/12/31/humans-are-so-stupid-meta-ai-chief-in-hot-water-over-leaked-remarks-n2211087"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7
     },
     {
       "id": "57c2d6f34ec6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.76,
+      "urgency_score": 24.25,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.76,
+        "recency": 8.25,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1576,9 +2064,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "49bb86879d07",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:29:37Z",
-      "source_detection_latency_seconds": 5527.6,
+      "source_detection_latency_seconds": 5882.0,
       "factual_update": "Robert Eggers’ ‘Werwulf’ Denied Certification In India",
       "source": "Deadline",
       "source_tier": 3,
@@ -1594,91 +2082,17 @@
         "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/"
       ],
       "risk_flags": [],
-      "age_minutes": 92.1
-    },
-    {
-      "id": "807b6933c6af",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.87,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.87,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "b141737f4f8b",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T10:00:00Z",
-      "source_detection_latency_seconds": 3704.6,
-      "factual_update": "Comic Ali Siddiq makes peace with the past in 'My Father'",
-      "source": "NPR Culture",
-      "source_tier": 3,
-      "primary_source_link": "https://www.npr.org/2026/12/31/nx-s1-6094028/comic-ali-siddiq-makes-peace-with-the-past-in-my-father",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "NPR Culture"
-      ],
-      "corroborating_links": [
-        "https://www.npr.org/2026/12/31/nx-s1-6094028/comic-ali-siddiq-makes-peace-with-the-past-in-my-father"
-      ],
-      "risk_flags": [],
-      "age_minutes": 61.7
-    },
-    {
-      "id": "cff2ddf3d808",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 23.87,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 11.87,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "7ee6ec9f80c0",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T10:00:00Z",
-      "source_detection_latency_seconds": 3704.6,
-      "factual_update": "50 wonderful things from 2026",
-      "source": "NPR Culture",
-      "source_tier": 3,
-      "primary_source_link": "https://www.npr.org/2026/12/31/nx-s1-6051003/50-wonderful-things-2026-movies-tv-books-sports",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "NPR Culture"
-      ],
-      "corroborating_links": [
-        "https://www.npr.org/2026/12/31/nx-s1-6051003/50-wonderful-things-2026-movies-tv-books-sports"
-      ],
-      "risk_flags": [],
-      "age_minutes": 61.7
+      "age_minutes": 98.0
     },
     {
       "id": "1fab1885ff19",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.45,
+      "urgency_score": 23.25,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.45,
+        "recency": 3.25,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1689,9 +2103,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "08699f4c3bd3",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T07:56:20Z",
-      "source_detection_latency_seconds": 11124.6,
+      "source_detection_latency_seconds": 11479.0,
       "factual_update": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
       "source": "BBC Sport",
       "source_tier": 2,
@@ -1705,17 +2119,17 @@
         "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 185.4
+      "age_minutes": 191.3
     },
     {
       "id": "b5e31fd396c5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.39,
+      "urgency_score": 23.2,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.39,
+        "recency": 3.2,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1726,9 +2140,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ac90dbc67dea",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T07:54:49Z",
-      "source_detection_latency_seconds": 11215.6,
+      "source_detection_latency_seconds": 11570.0,
       "factual_update": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
       "source": "Fox News",
       "source_tier": 2,
@@ -1742,17 +2156,17 @@
         "https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect"
       ],
       "risk_flags": [],
-      "age_minutes": 186.9
+      "age_minutes": 192.8
     },
     {
-      "id": "8044a5b2f932",
+      "id": "807b6933c6af",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.09,
+      "urgency_score": 23.18,
       "score_components": {
         "source_trust": 2,
-        "recency": 11.09,
+        "recency": 11.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1762,65 +2176,64 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "b280b1b99ac6",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T09:53:14Z",
-      "source_detection_latency_seconds": 4110.6,
-      "factual_update": "Susan Boyle Says She Wants to Sing James Bond Theme",
-      "source": "Variety",
+      "matched_storyline_id": "b141737f4f8b",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T10:00:00Z",
+      "source_detection_latency_seconds": 4059.0,
+      "factual_update": "Comic Ali Siddiq makes peace with the past in 'My Father'",
+      "source": "NPR Culture",
       "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/",
+      "primary_source_link": "https://www.npr.org/2026/12/31/nx-s1-6094028/comic-ali-siddiq-makes-peace-with-the-past-in-my-father",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "Variety"
+        "NPR Culture"
       ],
       "corroborating_links": [
-        "https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/"
+        "https://www.npr.org/2026/12/31/nx-s1-6094028/comic-ali-siddiq-makes-peace-with-the-past-in-my-father"
       ],
       "risk_flags": [],
-      "age_minutes": 68.5
+      "age_minutes": 67.7
     },
     {
-      "id": "87d3d11f2faa",
+      "id": "cff2ddf3d808",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.79,
+      "urgency_score": 23.18,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.79,
+        "recency": 11.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
-        "velocity": 2,
+        "velocity": 0,
         "independent_confirmations": 0,
         "existing_timeline_interest": 8,
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "83b45ab821b3",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T09:30:00Z",
-      "source_detection_latency_seconds": 5504.6,
-      "factual_update": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
-      "source": "STAT",
+      "matched_storyline_id": "7ee6ec9f80c0",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T10:00:00Z",
+      "source_detection_latency_seconds": 4059.0,
+      "factual_update": "50 wonderful things from 2026",
+      "source": "NPR Culture",
       "source_tier": 3,
-      "primary_source_link": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+      "primary_source_link": "https://www.npr.org/2026/12/31/nx-s1-6051003/50-wonderful-things-2026-movies-tv-books-sports",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "STAT"
+        "NPR Culture"
       ],
       "corroborating_links": [
-        "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
-        "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss"
+        "https://www.npr.org/2026/12/31/nx-s1-6051003/50-wonderful-things-2026-movies-tv-books-sports"
       ],
       "risk_flags": [],
-      "age_minutes": 91.7
+      "age_minutes": 67.7
     },
     {
-      "id": "98c4d22816c1",
+      "id": "8044a5b2f932",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -1837,34 +2250,72 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "0ebb9319a225",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
-      "source_published_at": "2026-12-31T09:47:20Z",
-      "source_detection_latency_seconds": 4464.6,
-      "factual_update": "Brightly lit trees and Santas abound in Turkey for New Year's celebrations",
-      "source": "NPR Culture",
+      "matched_storyline_id": "b280b1b99ac6",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T09:53:14Z",
+      "source_detection_latency_seconds": 4465.0,
+      "factual_update": "Susan Boyle Says She Wants to Sing James Bond Theme",
+      "source": "Variety",
       "source_tier": 3,
-      "primary_source_link": "https://www.npr.org/2026/12/31/nx-s1-6086720/brightly-lit-trees-and-santas-abound-in-turkey-for-new-years-celebrations",
+      "primary_source_link": "https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/",
       "independent_source_count": 1,
       "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "NPR Culture"
+        "Variety"
       ],
       "corroborating_links": [
-        "https://www.npr.org/2026/12/31/nx-s1-6086720/brightly-lit-trees-and-santas-abound-in-turkey-for-new-years-celebrations"
+        "https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/"
       ],
       "risk_flags": [],
       "age_minutes": 74.4
+    },
+    {
+      "id": "87d3d11f2faa",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 22.29,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 8.29,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 2,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "83b45ab821b3",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T09:30:00Z",
+      "source_detection_latency_seconds": 5859.0,
+      "factual_update": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+      "source": "STAT",
+      "source_tier": 3,
+      "primary_source_link": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "STAT"
+      ],
+      "corroborating_links": [
+        "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+        "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss"
+      ],
+      "risk_flags": [],
+      "age_minutes": 97.7
     },
     {
       "id": "4cde75a1bd59",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.4,
+      "urgency_score": 22.27,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.4,
+        "recency": 2.27,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1875,9 +2326,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6fab64e2442a",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T07:20:23Z",
-      "source_detection_latency_seconds": 13281.6,
+      "source_detection_latency_seconds": 13636.0,
       "factual_update": "Trump signs legislation to ban Chinese cars from US market",
       "source": "BBC News",
       "source_tier": 2,
@@ -1891,17 +2342,54 @@
         "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 221.4
+      "age_minutes": 227.3
+    },
+    {
+      "id": "98c4d22816c1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 21.85,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 9.85,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "0ebb9319a225",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
+      "source_published_at": "2026-12-31T09:47:20Z",
+      "source_detection_latency_seconds": 4819.0,
+      "factual_update": "Brightly lit trees and Santas abound in Turkey for New Year's celebrations",
+      "source": "NPR Culture",
+      "source_tier": 3,
+      "primary_source_link": "https://www.npr.org/2026/12/31/nx-s1-6086720/brightly-lit-trees-and-santas-abound-in-turkey-for-new-years-celebrations",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "NPR Culture"
+      ],
+      "corroborating_links": [
+        "https://www.npr.org/2026/12/31/nx-s1-6086720/brightly-lit-trees-and-santas-abound-in-turkey-for-new-years-celebrations"
+      ],
+      "risk_flags": [],
+      "age_minutes": 80.3
     },
     {
       "id": "6d4866428e24",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.68,
+      "urgency_score": 21.13,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.68,
+        "recency": 9.13,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1912,9 +2400,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "3e97460903db",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:39:40Z",
-      "source_detection_latency_seconds": 4924.6,
+      "source_detection_latency_seconds": 5279.0,
       "factual_update": "Florida family of 3 slaughtered in home as relative reveals chilling detail",
       "source": "New York Post",
       "source_tier": 3,
@@ -1928,17 +2416,17 @@
         "https://nypost.com/2026/12/31/us-news/florida-family-of-3-slaughtered-in-home-as-relative-reveals-chilling-detail/"
       ],
       "risk_flags": [],
-      "age_minutes": 82.1
+      "age_minutes": 88.0
     },
     {
       "id": "5c640b7ffae3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.79,
+      "urgency_score": 20.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.79,
+        "recency": 8.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1949,9 +2437,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ef4a61a8265f",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:30:00Z",
-      "source_detection_latency_seconds": 5504.6,
+      "source_detection_latency_seconds": 5859.0,
       "factual_update": "3 trends to watch in trust in science",
       "source": "STAT",
       "source_tier": 3,
@@ -1965,17 +2453,17 @@
         "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 91.7
+      "age_minutes": 97.7
     },
     {
       "id": "dfd73a9dd658",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.67,
+      "urgency_score": 19.23,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.67,
+        "recency": 7.23,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1986,9 +2474,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "aef5121bdeb1",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:16:24Z",
-      "source_detection_latency_seconds": 6320.6,
+      "source_detection_latency_seconds": 6675.0,
       "factual_update": "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
       "source": "Variety",
       "source_tier": 3,
@@ -2002,17 +2490,17 @@
         "https://variety.com/2026/film/news/shah-rukh-khan-king-makers-apologize-durga-puja-fight-scene-1236986792/"
       ],
       "risk_flags": [],
-      "age_minutes": 105.3
+      "age_minutes": 111.3
     },
     {
       "id": "14e64281573b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.66,
+      "urgency_score": 19.22,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.66,
+        "recency": 7.22,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2023,9 +2511,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "5120706b2e15",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:16:11Z",
-      "source_detection_latency_seconds": 6333.6,
+      "source_detection_latency_seconds": 6688.0,
       "factual_update": "Six House Democrats Took Sponsor-Paid Havana Trips, Met Díaz-Canel as Cuba Built Up Drones",
       "source": "American Greatness",
       "source_tier": 3,
@@ -2039,17 +2527,17 @@
         "https://amgreatness.com/2026/12/31/six-house-democrats-took-sponsor-paid-havana-trips-met-diaz-canel-as-cuba-built-up-drones/"
       ],
       "risk_flags": [],
-      "age_minutes": 105.6
+      "age_minutes": 111.5
     },
     {
       "id": "24cfc4a36012",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.65,
+      "urgency_score": 19.21,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.65,
+        "recency": 7.21,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2060,9 +2548,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "41085f056c91",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:16:06Z",
-      "source_detection_latency_seconds": 6338.6,
+      "source_detection_latency_seconds": 6693.0,
       "factual_update": "Chinese Woman Accused of Seducing U.S. Diplomats Worked at Top Law Firm for Years",
       "source": "American Greatness",
       "source_tier": 3,
@@ -2076,17 +2564,17 @@
         "https://amgreatness.com/2026/12/31/chinese-woman-accused-of-seducing-u-s-diplomats-worked-at-top-law-firm-for-years/"
       ],
       "risk_flags": [],
-      "age_minutes": 105.6
+      "age_minutes": 111.6
     },
     {
       "id": "7ab2968657fa",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.64,
+      "urgency_score": 19.2,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.64,
+        "recency": 7.2,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2097,9 +2585,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "57f1afc46556",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:15:58Z",
-      "source_detection_latency_seconds": 6346.6,
+      "source_detection_latency_seconds": 6701.0,
       "factual_update": "Anthropic Hiring ‘Rapid-Response’ PR Team Aimed at ‘Right-of-Center Critics’",
       "source": "American Greatness",
       "source_tier": 3,
@@ -2113,17 +2601,17 @@
         "https://amgreatness.com/2026/12/31/anthropic-hiring-rapid-response-pr-team-aimed-at-right-of-center-critics/"
       ],
       "risk_flags": [],
-      "age_minutes": 105.8
+      "age_minutes": 111.7
     },
     {
       "id": "a05bd943abcf",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.63,
+      "urgency_score": 19.19,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.63,
+        "recency": 7.19,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2134,9 +2622,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b2e365e7527d",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:15:53Z",
-      "source_detection_latency_seconds": 6351.6,
+      "source_detection_latency_seconds": 6706.0,
       "factual_update": "Snap to Pay $350 Million to Settle Child Safety Suit From 39 Attorneys General",
       "source": "American Greatness",
       "source_tier": 3,
@@ -2150,17 +2638,17 @@
         "https://amgreatness.com/2026/12/31/snap-to-pay-350-million-to-settle-child-safety-suit-from-39-attorneys-general/"
       ],
       "risk_flags": [],
-      "age_minutes": 105.9
+      "age_minutes": 111.8
     },
     {
       "id": "842c11986d5f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.71,
+      "urgency_score": 18.33,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.71,
+        "recency": 6.33,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2171,9 +2659,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4fce2eda0a95",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:03:00Z",
-      "source_detection_latency_seconds": 7124.6,
+      "source_detection_latency_seconds": 7479.0,
       "factual_update": "Leo and Charles, Absolute Rulers of Ancient Churches, Emerge as Leaders on Behalf of Humans Over AI",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -2187,17 +2675,17 @@
         "https://www.nysun.com/article/leo-and-charles-absolute-rulers-of-ancient-churches-emerge-as-leaders-on-behalf-of-humans-over-ai"
       ],
       "risk_flags": [],
-      "age_minutes": 118.7
+      "age_minutes": 124.7
     },
     {
       "id": "bf23814c02f2",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.7,
+      "urgency_score": 18.32,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.7,
+        "recency": 6.32,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2208,9 +2696,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b55c7eeb67b1",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:02:52Z",
-      "source_detection_latency_seconds": 7132.6,
+      "source_detection_latency_seconds": 7487.0,
       "factual_update": "Shakespeare’s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer’s “Lost” Years",
       "source": "Deadline",
       "source_tier": 3,
@@ -2224,17 +2712,17 @@
         "https://deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587/"
       ],
       "risk_flags": [],
-      "age_minutes": 118.9
+      "age_minutes": 124.8
     },
     {
       "id": "f8d0f93b7810",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.57,
+      "urgency_score": 18.19,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.57,
+        "recency": 6.19,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2245,9 +2733,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "92fb705c35cf",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:00:53Z",
-      "source_detection_latency_seconds": 7251.6,
+      "source_detection_latency_seconds": 7606.0,
       "factual_update": "Stefon Diggs' Baby Mama Allegedly Harassed Hairstylist With Rapper Larry June",
       "source": "TMZ",
       "source_tier": 3,
@@ -2261,17 +2749,17 @@
         "https://www.tmz.com/2026/12/31/stefon-diggs-baba-mama-and-larry-june-allegedly-harassed-hairstylist/"
       ],
       "risk_flags": [],
-      "age_minutes": 120.9
+      "age_minutes": 126.8
     },
     {
       "id": "1eb882de1cbf",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.55,
+      "urgency_score": 18.18,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.55,
+        "recency": 6.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2282,9 +2770,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "aa9de3aef904",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:00:39Z",
-      "source_detection_latency_seconds": 7265.6,
+      "source_detection_latency_seconds": 7620.0,
       "factual_update": "Brickbat: In the General Vicinity",
       "source": "Reason",
       "source_tier": 3,
@@ -2298,17 +2786,17 @@
         "https://reason.com/2026/12/31/brickbat-in-the-general-vicinity/"
       ],
       "risk_flags": [],
-      "age_minutes": 121.1
+      "age_minutes": 127.0
     },
     {
       "id": "2098fa082961",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.51,
+      "urgency_score": 18.14,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.51,
+        "recency": 6.14,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2319,9 +2807,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e7bbabfda96d",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:00:00Z",
-      "source_detection_latency_seconds": 7304.6,
+      "source_detection_latency_seconds": 7659.0,
       "factual_update": "Artificial Intelligence Titan Predicts 100,000 Robots and Calls for Universal Basic Income in 2027, If Humans Keep Control",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -2335,17 +2823,17 @@
         "https://www.nysun.com/article/artificial-intelligence-titan-foretells-100000-robots-digital-doctors-and-calls-for-universal-basic-income-in-2027-if-humans-can-control-the-bots"
       ],
       "risk_flags": [],
-      "age_minutes": 121.7
+      "age_minutes": 127.7
     },
     {
       "id": "0e318b66a282",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.64,
+      "urgency_score": 17.32,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.64,
+        "recency": 5.32,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2356,9 +2844,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a0b7b8a949c3",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:45:41Z",
-      "source_detection_latency_seconds": 8163.6,
+      "source_detection_latency_seconds": 8518.0,
       "factual_update": "Cheek Of The Week -- Tammy Hembrow's Cheeky Plaid Bikini",
       "source": "TMZ",
       "source_tier": 3,
@@ -2372,17 +2860,17 @@
         "https://www.tmz.com/2026/12/31/tammy-hembrow-cheeky-bikini-pictures/"
       ],
       "risk_flags": [],
-      "age_minutes": 136.1
+      "age_minutes": 142.0
     },
     {
       "id": "8a6be5ff5101",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.04,
+      "urgency_score": 16.75,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.04,
+        "recency": 4.75,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2393,9 +2881,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9727a730acc8",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:34:21Z",
-      "source_detection_latency_seconds": 8843.6,
+      "source_detection_latency_seconds": 9198.0,
       "factual_update": "Rose Parade Postponed Due to Severe Storms for the First Time Ever",
       "source": "Rolling Stone",
       "source_tier": 3,
@@ -2409,17 +2897,17 @@
         "https://www.rollingstone.com/culture/culture-news/rose-parade-pasadena-postponed-severe-storms-dolly-parton-1235685646/"
       ],
       "risk_flags": [],
-      "age_minutes": 147.4
+      "age_minutes": 153.3
     },
     {
       "id": "f270573990cf",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.78,
+      "urgency_score": 16.5,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.78,
+        "recency": 4.5,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2430,9 +2918,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e063ca01dcec",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:29:00Z",
-      "source_detection_latency_seconds": 9164.6,
+      "source_detection_latency_seconds": 9519.0,
       "factual_update": "Horace Greeley’s Advice Is Unheeded as Fewer Americans ‘Go West’",
       "source": "The New York Sun",
       "source_tier": 3,
@@ -2446,17 +2934,17 @@
         "https://www.nysun.com/article/horace-greeleys-advice-is-unheeded-as-fewer-americans-go-west"
       ],
       "risk_flags": [],
-      "age_minutes": 152.7
+      "age_minutes": 158.7
     },
     {
       "id": "d0c83c915579",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.57,
+      "urgency_score": 16.31,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.57,
+        "recency": 4.31,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2467,9 +2955,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "bae4167d6cef",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:24:32Z",
-      "source_detection_latency_seconds": 9432.6,
+      "source_detection_latency_seconds": 9787.0,
       "factual_update": "Frustrated diners may face even more fees at restaurants when they tap to pay",
       "source": "New York Post",
       "source_tier": 3,
@@ -2483,17 +2971,17 @@
         "https://nypost.com/2026/12/31/lifestyle/restaurants-slap-diners-with-surprise-3-fees-just-for-tapping-to-pay/"
       ],
       "risk_flags": [],
-      "age_minutes": 157.2
+      "age_minutes": 163.1
     },
     {
       "id": "8e8f0cf68fb7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.48,
+      "urgency_score": 16.22,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.48,
+        "recency": 4.22,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2504,9 +2992,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "67c499d4b791",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:22:32Z",
-      "source_detection_latency_seconds": 9552.6,
+      "source_detection_latency_seconds": 9907.0,
       "factual_update": "Tour bus crash on Turkish highway kills 23 people, injures 26",
       "source": "New York Post",
       "source_tier": 3,
@@ -2520,17 +3008,17 @@
         "https://nypost.com/2026/12/31/world-news/turkey-tour-bus-crash-leaves-23-dead-26-injured/"
       ],
       "risk_flags": [],
-      "age_minutes": 159.2
+      "age_minutes": 165.1
     },
     {
       "id": "5b894f2347ec",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.64,
+      "urgency_score": 15.43,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.64,
+        "recency": 3.43,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2541,9 +3029,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8314b7f6a6dc",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:01:46Z",
-      "source_detection_latency_seconds": 10798.6,
+      "source_detection_latency_seconds": 11153.0,
       "factual_update": "Kiss 2026 Goodbye With These Smoochin' Stars",
       "source": "TMZ",
       "source_tier": 3,
@@ -2557,17 +3045,17 @@
         "https://www.tmz.com/2026/12/31/cute-pictures-of-celebrities-and-influencers-kissing/"
       ],
       "risk_flags": [],
-      "age_minutes": 180.0
+      "age_minutes": 185.9
     },
     {
       "id": "a6e378cb8021",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.57,
+      "urgency_score": 15.37,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.57,
+        "recency": 3.37,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2578,9 +3066,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ddd6e1f44d82",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:00:00Z",
-      "source_detection_latency_seconds": 10904.6,
+      "source_detection_latency_seconds": 11259.0,
       "factual_update": "Dear Abby: My parents are taking away my only inheritance",
       "source": "New York Post",
       "source_tier": 3,
@@ -2594,17 +3082,17 @@
         "https://nypost.com/2026/12/31/lifestyle/dear-abby-my-parents-are-taking-away-my-only-inheritance/"
       ],
       "risk_flags": [],
-      "age_minutes": 181.7
+      "age_minutes": 187.7
     },
     {
       "id": "6a6fe92abb7e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.57,
+      "urgency_score": 15.37,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.57,
+        "recency": 3.37,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2615,9 +3103,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9bd69ab99b86",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T08:00:00Z",
-      "source_detection_latency_seconds": 10904.6,
+      "source_detection_latency_seconds": 11259.0,
       "factual_update": "Open Thread",
       "source": "Reason",
       "source_tier": 3,
@@ -2631,17 +3119,17 @@
         "https://reason.com/volokh/2026/12/31/open-thread-435/"
       ],
       "risk_flags": [],
-      "age_minutes": 181.7
+      "age_minutes": 187.7
     },
     {
       "id": "f37eb9ba582b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.41,
+      "urgency_score": 14.27,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.41,
+        "recency": 2.27,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2652,9 +3140,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "37e0306d3eef",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T07:20:38Z",
-      "source_detection_latency_seconds": 13266.6,
+      "source_detection_latency_seconds": 13621.0,
       "factual_update": "Trump’s remarks could open Taiwan to increased pressure from Beijing, analysts say",
       "source": "Stars and Stripes",
       "source_tier": 3,
@@ -2668,17 +3156,17 @@
         "https://www.stripes.com/theaters/asia_pacific/2026-12-31/trump-taiwan-china-chips-23909499.html"
       ],
       "risk_flags": [],
-      "age_minutes": 221.1
+      "age_minutes": 227.0
     },
     {
       "id": "51bbf7ec807b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.26,
+      "urgency_score": 14.13,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.26,
+        "recency": 2.13,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2689,9 +3177,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9cc505d8dde9",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T07:14:12Z",
-      "source_detection_latency_seconds": 13652.6,
+      "source_detection_latency_seconds": 14007.0,
       "factual_update": "Spider-Man, meet Black Panther: Utah's dynamic duo powers unbeaten Utes into CFP semifinals",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -2705,17 +3193,17 @@
         "https://www.cbssports.com/college-football/news/utah-dynamic-duo-devon-dampier-wayshawn-parker-cfp-semifinals/"
       ],
       "risk_flags": [],
-      "age_minutes": 227.5
+      "age_minutes": 233.5
     },
     {
       "id": "17ac89bde933",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 8.79,
+      "urgency_score": 8.29,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.79,
+        "recency": 8.29,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2726,9 +3214,9 @@
         "risk_penalty": -12
       },
       "matched_storyline_id": "e69cec4a795e",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:30:00Z",
-      "source_detection_latency_seconds": 5504.6,
+      "source_detection_latency_seconds": 5859.0,
       "factual_update": "Opinion: The most-read First Opinions of 2026",
       "source": "STAT",
       "source_tier": 3,
@@ -2742,7 +3230,7 @@
         "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 91.7
+      "age_minutes": 97.7
     },
     {
       "id": "8ecad8362d66",
@@ -2752,7 +3240,7 @@
       "urgency_score": 0,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.83,
+        "recency": 10.21,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2763,9 +3251,9 @@
         "risk_penalty": -35
       },
       "matched_storyline_id": "4dfede18ffc5",
-      "detected_at": "2026-12-31T11:01:44.615754Z",
+      "detected_at": "2026-12-31T11:07:39.007025Z",
       "source_published_at": "2026-12-31T09:50:52Z",
-      "source_detection_latency_seconds": 4252.6,
+      "source_detection_latency_seconds": 4607.0,
       "factual_update": "From heaven or right next door? Why a stranger could be your angel",
       "source": "Fox News",
       "source_tier": 2,
@@ -2781,10 +3269,15 @@
       "risk_flags": [
         "unconfirmed_claim"
       ],
-      "age_minutes": 70.9
+      "age_minutes": 76.8
     }
   ],
   "publication_outcomes": [
+    {
+      "candidate_id": "2c6f7d04d934",
+      "status": "published",
+      "storyline_id": "5120706b2e15"
+    },
     {
       "candidate_id": "17ebb134d264",
       "status": "editorially_suppressed",

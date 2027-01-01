@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:21:54.139075Z",
+  "generated_at": "2027-01-01T05:27:19.457286Z",
   "schema_version": 1,
   "policy": {
     "fast_path_rule": "trusted primary source or two independent trusted sources; uncertain claims are held",
@@ -7,20 +7,20 @@
     "ideology_used_in_scoring": false
   },
   "metrics": {
-    "reports_evaluated": 99,
-    "candidate_events": 80,
-    "fast_path_events": 1,
-    "held_for_normal_path": 79,
-    "duplicate_reports_suppressed": 19,
-    "duplicate_event_rate_pct": 19.19,
-    "median_source_detection_latency_seconds": 124.1,
+    "reports_evaluated": 97,
+    "candidate_events": 75,
+    "fast_path_events": 2,
+    "held_for_normal_path": 73,
+    "duplicate_reports_suppressed": 22,
+    "duplicate_event_rate_pct": 22.68,
+    "median_source_detection_latency_seconds": 379.5,
     "high_urgency_capture_pct": 100.0,
-    "published_fast_path_events": 0,
-    "detection_to_publication_latency_seconds": null,
+    "published_fast_path_events": 1,
+    "detection_to_publication_latency_seconds": 33.8,
     "correction_events": 0,
     "correction_rate_pct": 0.0,
     "publication_outcomes": {
-      "published": 0,
+      "published": 1,
       "editorially_suppressed": 1,
       "deferred": 0,
       "missed": 0
@@ -29,14 +29,68 @@
   },
   "candidates": [
     {
+      "id": "85b4d0d44258",
+      "path": "breaking",
+      "eligible": true,
+      "reason": "independently_corroborated",
+      "urgency_score": 100,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.89,
+        "magnitude": 13,
+        "public_safety": 10,
+        "institutional_prominence": 9,
+        "velocity": 12,
+        "independent_confirmations": 12,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "a4fef9529ea6",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T05:22:10Z",
+      "source_detection_latency_seconds": 309.5,
+      "factual_update": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "source": "NPR News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+      "independent_source_count": 7,
+      "trusted_independent_source_count": 4,
+      "corroborating_sources": [
+        "BBC News",
+        "CBS News",
+        "Fox News",
+        "NPR News",
+        "New York Post",
+        "RedState",
+        "Washington Examiner"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/31/us-news/california-supreme-court-denies-gavin-newsoms-commutation-bid/",
+        "https://nypost.com/2026/12/31/us-news/southern-california-storm-triggers-topanga-rescues-river-airlift-and-rose-parade-delay/",
+        "https://redstate.com/sister-toldjah/2026/12/31/unhappy-new-year-to-gavin-newsom-as-ca-supreme-court-slaps-down-death-row-request-for-second-time-n2211121",
+        "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+        "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+        "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+        "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+        "https://www.washingtonexaminer.com/news/justice/4849548/california-supreme-court-rejects-newsom-commute-death-row/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 5.2,
+      "published_storyline_id": "9a8606fc5f15",
+      "published_at": "2027-01-01T05:27:53.214180Z",
+      "detection_to_publication_latency_seconds": 33.8
+    },
+    {
       "id": "17ebb134d264",
       "path": "breaking",
       "eligible": true,
       "reason": "trusted_primary_source",
-      "urgency_score": 69.55,
+      "urgency_score": 68.41,
       "score_components": {
         "source_trust": 15,
-        "recency": 21.55,
+        "recency": 20.41,
         "magnitude": 14,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -47,9 +101,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "be4277647f2b",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T05:19:50Z",
-      "source_detection_latency_seconds": 124.1,
+      "source_detection_latency_seconds": 449.5,
       "factual_update": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "source": "National Hurricane Center Atlantic",
       "source_tier": 1,
@@ -63,112 +117,17 @@
         "https://www.nhc.noaa.gov/"
       ],
       "risk_flags": [],
-      "age_minutes": 2.1
-    },
-    {
-      "id": "c3024b9973a1",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 75.95,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 18.95,
-        "magnitude": 13,
-        "public_safety": 5,
-        "institutional_prominence": 3,
-        "velocity": 12,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "145826e3c40e",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T02:52:11Z",
-      "source_detection_latency_seconds": 8983.1,
-      "factual_update": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "source": "BBC News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "independent_source_count": 7,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "BBC News",
-        "Breitbart",
-        "Deadline",
-        "New York Post",
-        "Page Six",
-        "Reason",
-        "The College Fix"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/",
-        "https://decider.com/2026/12/31/new-years-eve-2027-ball-drop-countdown-where-watch-live-free-without-cable/",
-        "https://nypost.com/2026/12/31/world-news/37-flights-slated-to-take-off-in-2027-will-literally-travel-back-in-time-and-celebrate-new-years-twice/",
-        "https://pagesix.com/2026/12/31/entertainment/andy-cohen-admits-he-completely-messed-up-his-proposal-to-kevin-sobieski-during-new-years-eve-2027-show-with-anderson-cooper/",
-        "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/",
-        "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-        "https://www.breitbart.com/politics/2026/12/31/exclusive-pentagon-working-sweeping-reforms-year-3-trump-admin-approaches/",
-        "https://www.thecollegefix.com/our-top-5-predictions-for-higher-education-in-2027/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 14.9
-    },
-    {
-      "id": "39cd7f4f5213",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 60.71,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 12.71,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 6,
-        "velocity": 12,
-        "independent_confirmations": 6,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "a4fef9529ea6",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T03:54:38Z",
-      "source_detection_latency_seconds": 5236.1,
-      "factual_update": "California Supreme Court blocks Newsom's death row clemency push",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
-      "independent_source_count": 5,
-      "trusted_independent_source_count": 2,
-      "corroborating_sources": [
-        "CBS News",
-        "Fox News",
-        "New York Post",
-        "RedState",
-        "Washington Examiner"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/31/us-news/california-supreme-court-denies-gavin-newsoms-commutation-bid/",
-        "https://redstate.com/sister-toldjah/2026/12/31/unhappy-new-year-to-gavin-newsom-as-ca-supreme-court-slaps-down-death-row-request-for-second-time-n2211121",
-        "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
-        "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
-        "https://www.washingtonexaminer.com/news/justice/4849548/california-supreme-court-rejects-newsom-commute-death-row/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 54.9
+      "age_minutes": 7.5
     },
     {
       "id": "c998674d292d",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 50.84,
+      "urgency_score": 50.32,
       "score_components": {
         "source_trust": 10,
-        "recency": 9.84,
+        "recency": 9.32,
         "magnitude": 12,
         "public_safety": 5,
         "institutional_prominence": 0,
@@ -179,9 +138,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7e48fd8d5750",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T04:01:24Z",
-      "source_detection_latency_seconds": 4830.1,
+      "source_detection_latency_seconds": 5155.5,
       "factual_update": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
       "source": "BBC News",
       "source_tier": 2,
@@ -195,17 +154,65 @@
         "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 80.5
+      "age_minutes": 85.9
+    },
+    {
+      "id": "cc401b2d7a57",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 48.95,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 17.95,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 3,
+        "velocity": 12,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "145826e3c40e",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T05:07:00Z",
+      "source_detection_latency_seconds": 1219.5,
+      "factual_update": "Our top 5 predictions for higher education in 2027",
+      "source": "The College Fix",
+      "source_tier": 3,
+      "primary_source_link": "https://www.thecollegefix.com/our-top-5-predictions-for-higher-education-in-2027/",
+      "independent_source_count": 6,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Breitbart",
+        "Deadline",
+        "New York Post",
+        "Page Six",
+        "Reason",
+        "The College Fix"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/",
+        "https://decider.com/2026/12/31/new-years-eve-2027-ball-drop-countdown-where-watch-live-free-without-cable/",
+        "https://nypost.com/2026/12/31/world-news/37-flights-slated-to-take-off-in-2027-will-literally-travel-back-in-time-and-celebrate-new-years-twice/",
+        "https://pagesix.com/2026/12/31/entertainment/andy-cohen-admits-he-completely-messed-up-his-proposal-to-kevin-sobieski-during-new-years-eve-2027-show-with-anderson-cooper/",
+        "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/",
+        "https://www.breitbart.com/politics/2026/12/31/exclusive-pentagon-working-sweeping-reforms-year-3-trump-admin-approaches/",
+        "https://www.thecollegefix.com/our-top-5-predictions-for-higher-education-in-2027/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 20.3
     },
     {
       "id": "f98e7f950aef",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 46.77,
+      "urgency_score": 46.2,
       "score_components": {
         "source_trust": 10,
-        "recency": 10.77,
+        "recency": 10.2,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -216,9 +223,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "56633ea2da10",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T04:10:27Z",
-      "source_detection_latency_seconds": 4287.1,
+      "source_detection_latency_seconds": 4612.5,
       "factual_update": "Trump raises US auto tariffs on Canada in trade war escalation",
       "source": "BBC News",
       "source_tier": 2,
@@ -232,17 +239,17 @@
         "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 71.5
+      "age_minutes": 76.9
     },
     {
       "id": "09a76d138f7b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 45.99,
+      "urgency_score": 45.62,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.99,
+        "recency": 6.62,
         "magnitude": 23,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -253,9 +260,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6c631f66273f",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:27:13Z",
-      "source_detection_latency_seconds": 6881.1,
+      "source_detection_latency_seconds": 7206.5,
       "factual_update": "Justice John Roberts warns against threats to judges after attacks from Trump and Democrats",
       "source": "New York Post",
       "source_tier": 3,
@@ -269,91 +276,17 @@
         "https://nypost.com/2026/12/31/us-news/justice-john-roberts-warns-against-threats-to-judges-after-attacks-from-trump-and-democrats/"
       ],
       "risk_flags": [],
-      "age_minutes": 114.7
-    },
-    {
-      "id": "43c5267e6562",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 41.55,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 18.55,
-        "magnitude": 7,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "39d8ce6856f8",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T05:04:51Z",
-      "source_detection_latency_seconds": 1023.1,
-      "factual_update": "Trump’s Cuba Strikes Were Well Within His Constitutional Authority",
-      "source": "American Spectator",
-      "source_tier": 3,
-      "primary_source_link": "https://spectator.org/trumps-cuba-strikes-were-well-within-his-constitutional-authority/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "American Spectator"
-      ],
-      "corroborating_links": [
-        "https://spectator.org/trumps-cuba-strikes-were-well-within-his-constitutional-authority/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 17.1
-    },
-    {
-      "id": "27bbcf0e83b1",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 41.51,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 21.51,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "d8ee78272c05",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T05:19:38Z",
-      "source_detection_latency_seconds": 136.1,
-      "factual_update": "New Year's celebrations ring in 2027 around the world. See the photos.",
-      "source": "CBS News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "CBS News"
-      ],
-      "corroborating_links": [
-        "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 2.3
+      "age_minutes": 120.1
     },
     {
       "id": "c8f965ecf57e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 41.29,
+      "urgency_score": 41.17,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.29,
+        "recency": 2.17,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -364,9 +297,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "d57ea3eee2bd",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:35:29Z",
-      "source_detection_latency_seconds": 13585.1,
+      "source_detection_latency_seconds": 13910.5,
       "factual_update": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
       "source": "The Hill",
       "source_tier": 2,
@@ -380,17 +313,132 @@
         "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/"
       ],
       "risk_flags": [],
-      "age_minutes": 226.4
+      "age_minutes": 231.8
+    },
+    {
+      "id": "43c5267e6562",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 40.57,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 17.57,
+        "magnitude": 7,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "39d8ce6856f8",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T05:04:51Z",
+      "source_detection_latency_seconds": 1348.5,
+      "factual_update": "Trump’s Cuba Strikes Were Well Within His Constitutional Authority",
+      "source": "American Spectator",
+      "source_tier": 3,
+      "primary_source_link": "https://spectator.org/trumps-cuba-strikes-were-well-within-his-constitutional-authority/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "American Spectator"
+      ],
+      "corroborating_links": [
+        "https://spectator.org/trumps-cuba-strikes-were-well-within-his-constitutional-authority/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 22.5
+    },
+    {
+      "id": "f1d7a0d00401",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 40.45,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 20.45,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 8,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "e7b5b76eb898",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T05:20:00Z",
+      "source_detection_latency_seconds": 439.5,
+      "factual_update": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+      "source": "Variety",
+      "source_tier": 3,
+      "primary_source_link": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/",
+      "independent_source_count": 3,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Deadline",
+        "Rolling Stone",
+        "Variety"
+      ],
+      "corroborating_links": [
+        "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894/",
+        "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/",
+        "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.3
+    },
+    {
+      "id": "27bbcf0e83b1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 40.37,
+      "score_components": {
+        "source_trust": 10,
+        "recency": 20.37,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "d8ee78272c05",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T05:19:38Z",
+      "source_detection_latency_seconds": 461.5,
+      "factual_update": "New Year's celebrations ring in 2027 around the world. See the photos.",
+      "source": "CBS News",
+      "source_tier": 2,
+      "primary_source_link": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 1,
+      "corroborating_sources": [
+        "CBS News"
+      ],
+      "corroborating_links": [
+        "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 7.7
     },
     {
       "id": "10e678da25b4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.43,
+      "urgency_score": 40.15,
       "score_components": {
         "source_trust": 15,
-        "recency": 5.43,
+        "recency": 5.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 6,
@@ -401,9 +449,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "82c922670e34",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:02:03Z",
-      "source_detection_latency_seconds": 8391.1,
+      "source_detection_latency_seconds": 8716.5,
       "factual_update": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
       "source": "NASA News",
       "source_tier": 1,
@@ -417,17 +465,54 @@
         "https://www.nasa.gov/news-release/nasa/"
       ],
       "risk_flags": [],
-      "age_minutes": 139.9
+      "age_minutes": 145.3
+    },
+    {
+      "id": "bdea2482b6b6",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 39.39,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 2.39,
+        "magnitude": 24,
+        "public_safety": 5,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 6,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T01:45:14Z",
+      "source_detection_latency_seconds": 13325.5,
+      "factual_update": "Wyoming Declares State of Emergency After Cyberattacks Breach Personal Data",
+      "source": "The Epoch Times",
+      "source_tier": 3,
+      "primary_source_link": "https://www.theepochtimes.com/us/wyoming-declares-state-of-emergency-after-cyberattacks-breach-personal-data-6143520",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "The Epoch Times"
+      ],
+      "corroborating_links": [
+        "https://www.theepochtimes.com/us/wyoming-declares-state-of-emergency-after-cyberattacks-breach-personal-data-6143520"
+      ],
+      "risk_flags": [],
+      "age_minutes": 222.1
     },
     {
       "id": "a754faef743a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 40.03,
+      "urgency_score": 39.08,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.03,
+        "recency": 17.08,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -438,9 +523,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b84b3f6584f5",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T05:02:00Z",
-      "source_detection_latency_seconds": 1194.1,
+      "source_detection_latency_seconds": 1519.5,
       "factual_update": "Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’",
       "source": "Variety",
       "source_tier": 3,
@@ -459,54 +544,17 @@
         "https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/"
       ],
       "risk_flags": [],
-      "age_minutes": 19.9
-    },
-    {
-      "id": "bdea2482b6b6",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 39.52,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.52,
-        "magnitude": 24,
-        "public_safety": 5,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T01:45:14Z",
-      "source_detection_latency_seconds": 13000.1,
-      "factual_update": "Wyoming Declares State of Emergency After Cyberattacks Breach Personal Data",
-      "source": "The Epoch Times",
-      "source_tier": 3,
-      "primary_source_link": "https://www.theepochtimes.com/us/wyoming-declares-state-of-emergency-after-cyberattacks-breach-personal-data-6143520",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "The Epoch Times"
-      ],
-      "corroborating_links": [
-        "https://www.theepochtimes.com/us/wyoming-declares-state-of-emergency-after-cyberattacks-breach-personal-data-6143520"
-      ],
-      "risk_flags": [],
-      "age_minutes": 216.7
+      "age_minutes": 25.3
     },
     {
       "id": "d1a0acff192e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.64,
+      "urgency_score": 38.18,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.64,
+        "recency": 8.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -517,9 +565,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "025a233efd01",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:48:24Z",
-      "source_detection_latency_seconds": 5610.1,
+      "source_detection_latency_seconds": 5935.5,
       "factual_update": "Trump says ‘nothing imminent’ planned for Iran, but they’re ‘misbehaving’",
       "source": "The Hill",
       "source_tier": 2,
@@ -535,17 +583,17 @@
         "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
       ],
       "risk_flags": [],
-      "age_minutes": 93.5
+      "age_minutes": 98.9
     },
     {
       "id": "ec8d23fcbf0e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 38.26,
+      "urgency_score": 37.3,
       "score_components": {
         "source_trust": 10,
-        "recency": 18.26,
+        "recency": 17.3,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -556,9 +604,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "59381582ad00",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T05:03:16Z",
-      "source_detection_latency_seconds": 1118.1,
+      "source_detection_latency_seconds": 1443.5,
       "factual_update": "The biggest pop culture and viral moments of 2026",
       "source": "CBS News",
       "source_tier": 2,
@@ -572,17 +620,17 @@
         "https://www.cbsnews.com/video/biggest-pop-culture-viral-moments-of-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 18.6
+      "age_minutes": 24.1
     },
     {
       "id": "474e49f92a18",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 37.67,
+      "urgency_score": 36.74,
       "score_components": {
         "source_trust": 10,
-        "recency": 17.67,
+        "recency": 16.74,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -593,9 +641,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "1da10b950798",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T05:00:00Z",
-      "source_detection_latency_seconds": 1314.1,
+      "source_detection_latency_seconds": 1639.5,
       "factual_update": "The year ahead: What the world can expect in 2027",
       "source": "NPR News",
       "source_tier": 2,
@@ -609,17 +657,17 @@
         "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
       ],
       "risk_flags": [],
-      "age_minutes": 21.9
+      "age_minutes": 27.3
     },
     {
       "id": "b9b1da08fb81",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 36.85,
+      "urgency_score": 35.96,
       "score_components": {
         "source_trust": 10,
-        "recency": 16.85,
+        "recency": 15.96,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -630,9 +678,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "bf5312b96db6",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T04:55:14Z",
-      "source_detection_latency_seconds": 1600.1,
+      "source_detection_latency_seconds": 1925.5,
       "factual_update": "Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve",
       "source": "Fox News",
       "source_tier": 2,
@@ -646,17 +694,17 @@
         "https://www.foxnews.com/outkick-sports/bengals-clinch-afc-north-title-dramatic-overtime-win-ravens-new-years-eve"
       ],
       "risk_flags": [],
-      "age_minutes": 26.7
+      "age_minutes": 32.1
     },
     {
       "id": "513d5024f7c0",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 35.94,
+      "urgency_score": 35.47,
       "score_components": {
         "source_trust": 10,
-        "recency": 8.94,
+        "recency": 8.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -667,9 +715,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e24fea89cac6",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:51:51Z",
-      "source_detection_latency_seconds": 5403.1,
+      "source_detection_latency_seconds": 5728.5,
       "factual_update": "Times Square Alliance president on the New Year's organization and festivities",
       "source": "CBS News",
       "source_tier": 2,
@@ -683,58 +731,17 @@
         "https://www.cbsnews.com/video/times-square-alliance-president-new-years-organization-festivities/"
       ],
       "risk_flags": [],
-      "age_minutes": 90.1
-    },
-    {
-      "id": "f1d7a0d00401",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 33.59,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 21.59,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 8,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 0,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": null,
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T05:20:00Z",
-      "source_detection_latency_seconds": 114.1,
-      "factual_update": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
-      "source": "Variety",
-      "source_tier": 3,
-      "primary_source_link": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/",
-      "independent_source_count": 3,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Deadline",
-        "Rolling Stone",
-        "Variety"
-      ],
-      "corroborating_links": [
-        "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894/",
-        "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/",
-        "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 1.9
+      "age_minutes": 95.5
     },
     {
       "id": "6df77bb2f114",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 31.78,
+      "urgency_score": 31.58,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.78,
+        "recency": 3.58,
         "magnitude": 12,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -745,9 +752,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "8ab8db0ffb9b",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:25:52Z",
-      "source_detection_latency_seconds": 10562.1,
+      "source_detection_latency_seconds": 10887.5,
       "factual_update": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
       "source": "CBS Sports",
       "source_tier": 3,
@@ -761,54 +768,17 @@
         "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/"
       ],
       "risk_flags": [],
-      "age_minutes": 176.0
-    },
-    {
-      "id": "ac993adf93e6",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 30.8,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 9.8,
-        "magnitude": 0,
-        "public_safety": 5,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 6,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9fb5d8ce778a",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T04:01:00Z",
-      "source_detection_latency_seconds": 4854.1,
-      "factual_update": "Storm chaos sparks dramatic California rescues as crews evacuate families and airlift stranded man",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/31/us-news/southern-california-storm-triggers-topanga-rescues-river-airlift-and-rose-parade-delay/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/31/us-news/southern-california-storm-triggers-topanga-rescues-river-airlift-and-rose-parade-delay/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 80.9
+      "age_minutes": 181.5
     },
     {
       "id": "747de97c2df9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.58,
+      "urgency_score": 29.6,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.58,
+        "recency": 17.6,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -819,9 +789,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f1bc6a40d3e2",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T05:05:00Z",
-      "source_detection_latency_seconds": 1014.1,
+      "source_detection_latency_seconds": 1339.5,
       "factual_update": "On Cuba, What Would Pat Buchanan Do?",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -835,17 +805,17 @@
         "https://www.theamericanconservative.com/on-cuba-what-would-pat-buchanan-do/"
       ],
       "risk_flags": [],
-      "age_minutes": 16.9
+      "age_minutes": 22.3
     },
     {
       "id": "7aeff146e90a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 30.58,
+      "urgency_score": 29.6,
       "score_components": {
         "source_trust": 2,
-        "recency": 18.58,
+        "recency": 17.6,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -856,9 +826,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "edd9925dec54",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T05:05:00Z",
-      "source_detection_latency_seconds": 1014.1,
+      "source_detection_latency_seconds": 1339.5,
       "factual_update": "Rubio Owns the Cuba Intervention—And Its Political Consequences",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -872,54 +842,17 @@
         "https://www.theamericanconservative.com/rubio-owns-the-cuba-intervention-and-its-political-consequences/"
       ],
       "risk_flags": [],
-      "age_minutes": 16.9
-    },
-    {
-      "id": "39fb4af13feb",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 29.85,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 17.85,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "9b221ec24482",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T05:01:00Z",
-      "source_detection_latency_seconds": 1254.1,
-      "factual_update": "We've Got a Lot of Work Ahead of Us in 2027, but Be of Good Cheer",
-      "source": "Hot Air",
-      "source_tier": 3,
-      "primary_source_link": "https://hotair.com/david-strom/2027/01/01/weve-got-a-lot-of-work-ahead-of-us-in-2027-but-be-of-good-cheer-n3822379",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Hot Air"
-      ],
-      "corroborating_links": [
-        "https://hotair.com/david-strom/2027/01/01/weve-got-a-lot-of-work-ahead-of-us-in-2027-but-be-of-good-cheer-n3822379"
-      ],
-      "risk_flags": [],
-      "age_minutes": 20.9
+      "age_minutes": 22.3
     },
     {
       "id": "6658714c8c04",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.5,
+      "urgency_score": 29.16,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.5,
+        "recency": 6.16,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -930,9 +863,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0ce7e96b2dbf",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:20:00Z",
-      "source_detection_latency_seconds": 7314.1,
+      "source_detection_latency_seconds": 7639.5,
       "factual_update": "Zeldin Named Acting UN Ambassador",
       "source": "The American Conservative",
       "source_tier": 3,
@@ -948,17 +881,54 @@
         "https://www.theamericanconservative.com/zeldin-named-acting-un-ambassador/"
       ],
       "risk_flags": [],
-      "age_minutes": 121.9
+      "age_minutes": 127.3
+    },
+    {
+      "id": "39fb4af13feb",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 28.91,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 16.91,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "9b221ec24482",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T05:01:00Z",
+      "source_detection_latency_seconds": 1579.5,
+      "factual_update": "We've Got a Lot of Work Ahead of Us in 2027, but Be of Good Cheer",
+      "source": "Hot Air",
+      "source_tier": 3,
+      "primary_source_link": "https://hotair.com/david-strom/2027/01/01/weve-got-a-lot-of-work-ahead-of-us-in-2027-but-be-of-good-cheer-n3822379",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "Hot Air"
+      ],
+      "corroborating_links": [
+        "https://hotair.com/david-strom/2027/01/01/weve-got-a-lot-of-work-ahead-of-us-in-2027-but-be-of-good-cheer-n3822379"
+      ],
+      "risk_flags": [],
+      "age_minutes": 26.3
     },
     {
       "id": "dedd5f40a4d5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.39,
+      "urgency_score": 28.47,
       "score_components": {
         "source_trust": 2,
-        "recency": 17.39,
+        "recency": 16.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -969,9 +939,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "30feca6cda4a",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T04:58:23Z",
-      "source_detection_latency_seconds": 1411.1,
+      "source_detection_latency_seconds": 1736.5,
       "factual_update": "Texas Bowl ends in nasty brawl that sees player’s helmet stomped on",
       "source": "New York Post",
       "source_tier": 3,
@@ -985,17 +955,17 @@
         "https://nypost.com/2026/12/31/sports/texas-bowl-ends-in-nasty-brawl-that-sees-players-helmet-stomped-on/"
       ],
       "risk_flags": [],
-      "age_minutes": 23.5
+      "age_minutes": 28.9
     },
     {
       "id": "cf0232953ff6",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 29.3,
+      "urgency_score": 28.39,
       "score_components": {
         "source_trust": 2,
-        "recency": 17.3,
+        "recency": 16.39,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1006,9 +976,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0fc1cb40ca8c",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T04:57:52Z",
-      "source_detection_latency_seconds": 1442.1,
+      "source_detection_latency_seconds": 1767.5,
       "factual_update": "Trump Admin Extends Temporary Protected Status for Ukrainians",
       "source": "The Epoch Times",
       "source_tier": 3,
@@ -1022,17 +992,17 @@
         "https://www.theepochtimes.com/world/trump-admin-extends-temporary-protected-status-for-ukrainians-6143559"
       ],
       "risk_flags": [],
-      "age_minutes": 24.0
+      "age_minutes": 29.5
     },
     {
       "id": "cba81832f529",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 27.18,
+      "urgency_score": 26.96,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.18,
+        "recency": 3.96,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -1043,9 +1013,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "bb1392686310",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:35:53Z",
-      "source_detection_latency_seconds": 9961.1,
+      "source_detection_latency_seconds": 10286.5,
       "factual_update": "Federal planning commission approves Trump’s DC golf course overhaul",
       "source": "Washington Examiner",
       "source_tier": 3,
@@ -1061,17 +1031,17 @@
         "https://www.washingtonexaminer.com/news/white-house/4849504/federal-planning-commission-approves-trump-dc-golf-course/"
       ],
       "risk_flags": [],
-      "age_minutes": 166.0
+      "age_minutes": 171.4
     },
     {
       "id": "a35dca1e6b72",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.91,
+      "urgency_score": 26.49,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.91,
+        "recency": 7.49,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 3,
@@ -1082,9 +1052,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "9bdeab827ac1",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:39:33Z",
-      "source_detection_latency_seconds": 6141.1,
+      "source_detection_latency_seconds": 6466.5,
       "factual_update": "FCC grants second approval for an orbital AI data center",
       "source": "Engadget",
       "source_tier": 3,
@@ -1098,54 +1068,17 @@
         "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
       ],
       "risk_flags": [],
-      "age_minutes": 102.4
-    },
-    {
-      "id": "7f1a8fc3ea1c",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 26.64,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 14.64,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "05410f80c3c6",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T04:41:12Z",
-      "source_detection_latency_seconds": 2442.1,
-      "factual_update": "North Carolina vandal must take mom to dinner at Outback Steakhouse as part of unusual probation conditions",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/31/us-news/north-carolina-vandal-must-take-mom-to-dinner-at-outback-steakhouse-as-part-of-unusual-probation-conditions/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/31/us-news/north-carolina-vandal-must-take-mom-to-dinner-at-outback-steakhouse-as-part-of-unusual-probation-conditions/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 40.7
+      "age_minutes": 107.8
     },
     {
       "id": "68ff1002c4f9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 26.57,
+      "urgency_score": 26.22,
       "score_components": {
         "source_trust": 10,
-        "recency": 6.57,
+        "recency": 6.22,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1156,9 +1089,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "44278bb0b0ca",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:21:01Z",
-      "source_detection_latency_seconds": 7253.1,
+      "source_detection_latency_seconds": 7578.5,
       "factual_update": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
       "source": "Fox News",
       "source_tier": 2,
@@ -1172,17 +1105,91 @@
         "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square"
       ],
       "risk_flags": [],
-      "age_minutes": 120.9
+      "age_minutes": 126.3
+    },
+    {
+      "id": "7f1a8fc3ea1c",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.87,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 13.87,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "05410f80c3c6",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T04:41:12Z",
+      "source_detection_latency_seconds": 2767.5,
+      "factual_update": "North Carolina vandal must take mom to dinner at Outback Steakhouse as part of unusual probation conditions",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/31/us-news/north-carolina-vandal-must-take-mom-to-dinner-at-outback-steakhouse-as-part-of-unusual-probation-conditions/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/31/us-news/north-carolina-vandal-must-take-mom-to-dinner-at-outback-steakhouse-as-part-of-unusual-probation-conditions/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 46.1
+    },
+    {
+      "id": "6a2ae4387af1",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 25.32,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 21.32,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 0,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": null,
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T05:24:12Z",
+      "source_detection_latency_seconds": 187.5,
+      "factual_update": "Rangers end year on a high note with strong win over Stars",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2027/01/01/sports/rangers-end-the-year-on-a-high-note-with-strong-win-over-stars/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2027/01/01/sports/rangers-end-the-year-on-a-high-note-with-strong-win-over-stars/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 3.1
     },
     {
       "id": "64abe42cc1cb",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.5,
+      "urgency_score": 24.26,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.5,
+        "recency": 4.26,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1193,9 +1200,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "0281a65b95c3",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:43:08Z",
-      "source_detection_latency_seconds": 9526.1,
+      "source_detection_latency_seconds": 9851.5,
       "factual_update": "California's Rose Parade postponed for first time ever over relentless storm",
       "source": "BBC Science & Environment",
       "source_tier": 2,
@@ -1209,17 +1216,17 @@
         "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 158.8
+      "age_minutes": 164.2
     },
     {
       "id": "d3d535ad468b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 24.17,
+      "urgency_score": 23.95,
       "score_components": {
         "source_trust": 10,
-        "recency": 4.17,
+        "recency": 3.95,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1230,9 +1237,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "289ce8e26546",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:35:31Z",
-      "source_detection_latency_seconds": 9983.1,
+      "source_detection_latency_seconds": 10308.5,
       "factual_update": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
       "source": "CBS News",
       "source_tier": 2,
@@ -1246,17 +1253,17 @@
         "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
       ],
       "risk_flags": [],
-      "age_minutes": 166.4
+      "age_minutes": 171.8
     },
     {
       "id": "53ca75697fc5",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.14,
+      "urgency_score": 22.97,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.14,
+        "recency": 2.97,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1267,9 +1274,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ab6dde23a19d",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:07:11Z",
-      "source_detection_latency_seconds": 11683.1,
+      "source_detection_latency_seconds": 12008.5,
       "factual_update": "Poker player, pilot and part-time wrestler among new Traitors contestants",
       "source": "BBC News",
       "source_tier": 2,
@@ -1283,17 +1290,17 @@
         "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 194.7
+      "age_minutes": 200.1
     },
     {
       "id": "4531089cd757",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 23.09,
+      "urgency_score": 22.92,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.09,
+        "recency": 2.92,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1304,9 +1311,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e9c291e1f1c5",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:05:31Z",
-      "source_detection_latency_seconds": 11783.1,
+      "source_detection_latency_seconds": 12108.5,
       "factual_update": "'They only want change' - One Cuban's hope for the future of the island",
       "source": "BBC News",
       "source_tier": 2,
@@ -1320,17 +1327,17 @@
         "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 196.4
+      "age_minutes": 201.8
     },
     {
       "id": "eceef2807429",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.72,
+      "urgency_score": 22.58,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.72,
+        "recency": 2.58,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1341,9 +1348,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f21a4e311830",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:53:00Z",
-      "source_detection_latency_seconds": 12534.1,
+      "source_detection_latency_seconds": 12859.5,
       "factual_update": "Breaking down the new laws in 2027 that will impact daily life",
       "source": "CBS News",
       "source_tier": 2,
@@ -1357,54 +1364,17 @@
         "https://www.cbsnews.com/video/breaking-down-new-2027-laws-that-will-impact-daily-life/"
       ],
       "risk_flags": [],
-      "age_minutes": 208.9
-    },
-    {
-      "id": "e0b1bcd454a3",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.66,
-      "score_components": {
-        "source_trust": 10,
-        "recency": 2.66,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "5ffa0adb9589",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T01:50:40Z",
-      "source_detection_latency_seconds": 12674.1,
-      "factual_update": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
-      "source": "Fox News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
-      "corroborating_sources": [
-        "Fox News"
-      ],
-      "corroborating_links": [
-        "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program"
-      ],
-      "risk_flags": [],
-      "age_minutes": 211.2
+      "age_minutes": 214.3
     },
     {
       "id": "46114607d260",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.61,
+      "urgency_score": 22.47,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.61,
+        "recency": 2.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1415,9 +1385,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2ab171c888c0",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:48:43Z",
-      "source_detection_latency_seconds": 12791.1,
+      "source_detection_latency_seconds": 13116.5,
       "factual_update": "UCLA QB Ty Dieffenbach exits Sun Bowl with injury after Bruins' once promising season ends in CFP heartbreak",
       "source": "Fox News",
       "source_tier": 2,
@@ -1431,17 +1401,17 @@
         "https://www.foxnews.com/outkick-sports/ucla-qb-ty-dieffenbach-exits-sun-bowl-injury-bruins-season-ends-cfp-heartbreak"
       ],
       "risk_flags": [],
-      "age_minutes": 213.2
+      "age_minutes": 218.6
     },
     {
       "id": "e044c17659b4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.47,
+      "urgency_score": 22.34,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.47,
+        "recency": 2.34,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1452,9 +1422,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7265db765a46",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:43:18Z",
-      "source_detection_latency_seconds": 13116.1,
+      "source_detection_latency_seconds": 13441.5,
       "factual_update": "At least 60 dead after avalanche buries Kashmir village",
       "source": "BBC News",
       "source_tier": 2,
@@ -1468,17 +1438,17 @@
         "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 218.6
+      "age_minutes": 224.0
     },
     {
       "id": "e8bcd02a083e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.47,
+      "urgency_score": 22.34,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.47,
+        "recency": 2.34,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1489,9 +1459,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "f54f18cbef0d",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:43:13Z",
-      "source_detection_latency_seconds": 13121.1,
+      "source_detection_latency_seconds": 13446.5,
       "factual_update": "Why your hangover might feel especially bad - and food swaps to try today",
       "source": "BBC News",
       "source_tier": 2,
@@ -1505,54 +1475,17 @@
         "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 218.7
-    },
-    {
-      "id": "cb468fe2a6e9",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 22.37,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 10.37,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "d725c2482efa",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T04:06:39Z",
-      "source_detection_latency_seconds": 4515.1,
-      "factual_update": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-      "source": "CBS Sports",
-      "source_tier": 3,
-      "primary_source_link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "CBS Sports"
-      ],
-      "corroborating_links": [
-        "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 75.3
+      "age_minutes": 224.1
     },
     {
       "id": "ca96f6e794b8",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.31,
+      "urgency_score": 22.18,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.31,
+        "recency": 2.18,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1563,9 +1496,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e1a475d4aab2",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:36:19Z",
-      "source_detection_latency_seconds": 13535.1,
+      "source_detection_latency_seconds": 13860.5,
       "factual_update": "Will I get the £100 energy payment and when will I receive it?",
       "source": "BBC News",
       "source_tier": 2,
@@ -1579,17 +1512,17 @@
         "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 225.6
+      "age_minutes": 231.0
     },
     {
       "id": "72d697f95165",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.27,
+      "urgency_score": 22.15,
       "score_components": {
         "source_trust": 10,
-        "recency": 2.27,
+        "recency": 2.15,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1600,9 +1533,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "84ca2c99f671",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:34:37Z",
-      "source_detection_latency_seconds": 13637.1,
+      "source_detection_latency_seconds": 13962.5,
       "factual_update": "Four things to consider as energy prices soar",
       "source": "BBC News",
       "source_tier": 2,
@@ -1616,17 +1549,17 @@
         "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
       ],
       "risk_flags": [],
-      "age_minutes": 227.3
+      "age_minutes": 232.7
     },
     {
-      "id": "15012ef05287",
+      "id": "cb468fe2a6e9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 22.06,
+      "urgency_score": 21.82,
       "score_components": {
-        "source_trust": 10,
-        "recency": 2.06,
+        "source_trust": 2,
+        "recency": 9.82,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1636,34 +1569,34 @@
         "material_change": 2,
         "risk_penalty": 0
       },
-      "matched_storyline_id": "0281a65b95c3",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T01:24:57Z",
-      "source_detection_latency_seconds": 14217.1,
-      "factual_update": "Postponed Rose Parade will take place Saturday, officials say",
-      "source": "CBS News",
-      "source_tier": 2,
-      "primary_source_link": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/",
+      "matched_storyline_id": "d725c2482efa",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T04:06:39Z",
+      "source_detection_latency_seconds": 4840.5,
+      "factual_update": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+      "source": "CBS Sports",
+      "source_tier": 3,
+      "primary_source_link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
       "independent_source_count": 1,
-      "trusted_independent_source_count": 1,
+      "trusted_independent_source_count": 0,
       "corroborating_sources": [
-        "CBS News"
+        "CBS Sports"
       ],
       "corroborating_links": [
-        "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/"
+        "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 237.0
+      "age_minutes": 80.7
     },
     {
       "id": "9f1b01ec117f",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.79,
+      "urgency_score": 21.27,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.79,
+        "recency": 9.27,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1674,9 +1607,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b5350d6ab83d",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T04:00:54Z",
-      "source_detection_latency_seconds": 4860.1,
+      "source_detection_latency_seconds": 5185.5,
       "factual_update": "Woman Files Formal Complaint That Swedish Public TV’s St. Lucia Procession Was Too White",
       "source": "Twitchy",
       "source_tier": 3,
@@ -1690,17 +1623,17 @@
         "https://twitchy.com/brettt/2026/12/31/woman-files-formal-complaint-that-swedish-tvs-st-lucia-procession-wasnt-properly-diverse-n2435981"
       ],
       "risk_flags": [],
-      "age_minutes": 81.0
+      "age_minutes": 86.4
     },
     {
       "id": "c7c0e9d5058c",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 21.47,
+      "urgency_score": 20.97,
       "score_components": {
         "source_trust": 2,
-        "recency": 9.47,
+        "recency": 8.97,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1711,9 +1644,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "702e329f1952",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:57:39Z",
-      "source_detection_latency_seconds": 5055.1,
+      "source_detection_latency_seconds": 5380.5,
       "factual_update": "Islanders place Ryan Pulock and Ben Hutton on IR, finally call up Isaiah George",
       "source": "New York Post",
       "source_tier": 3,
@@ -1727,17 +1660,17 @@
         "https://nypost.com/2026/12/31/sports/islanders-place-ryan-pulock-ben-hutton-on-ir/"
       ],
       "risk_flags": [],
-      "age_minutes": 84.3
+      "age_minutes": 89.7
     },
     {
       "id": "7a9cebaaa7f7",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.95,
+      "urgency_score": 20.48,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.95,
+        "recency": 8.48,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1748,9 +1681,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "77fae069b023",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:52:01Z",
-      "source_detection_latency_seconds": 5393.1,
+      "source_detection_latency_seconds": 5718.5,
       "factual_update": "Undefeated Sachem North wrestler Josh Thomas breaks school wins mark with more records in sight",
       "source": "New York Post",
       "source_tier": 3,
@@ -1764,17 +1697,17 @@
         "https://nypost.com/2026/12/31/sports/sachem-north-wrestler-josh-thomas-breaks-school-wins-record/"
       ],
       "risk_flags": [],
-      "age_minutes": 89.9
+      "age_minutes": 95.3
     },
     {
       "id": "6765256d7903",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.39,
+      "urgency_score": 19.95,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.39,
+        "recency": 7.95,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1785,9 +1718,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ea4301e8ac3d",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:45:31Z",
-      "source_detection_latency_seconds": 5783.1,
+      "source_detection_latency_seconds": 6108.5,
       "factual_update": "Lakers squeak by Pelicans on New Year’s Eve to close out 2026",
       "source": "New York Post",
       "source_tier": 3,
@@ -1801,17 +1734,17 @@
         "https://nypost.com/2026/12/31/sports/lakers-squeak-by-pelicans-on-new-years-eve-to-close-out-2026/"
       ],
       "risk_flags": [],
-      "age_minutes": 96.4
+      "age_minutes": 101.8
     },
     {
       "id": "db024fca0ac3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 20.08,
+      "urgency_score": 19.66,
       "score_components": {
         "source_trust": 2,
-        "recency": 8.08,
+        "recency": 7.66,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1822,9 +1755,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "cac6a51690a7",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:41:47Z",
-      "source_detection_latency_seconds": 6007.1,
+      "source_detection_latency_seconds": 6332.5,
       "factual_update": "Homeowner arrested after gunning down off-duty Philadelphia firefighter who entered wrong house",
       "source": "New York Post",
       "source_tier": 3,
@@ -1838,17 +1771,17 @@
         "https://nypost.com/2026/12/31/us-news/homeowner-arrested-after-gunning-down-off-duty-philly-firefighter-who-entered-the-wrong-house/"
       ],
       "risk_flags": [],
-      "age_minutes": 100.1
+      "age_minutes": 105.5
     },
     {
       "id": "7381ac1acd78",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.75,
+      "urgency_score": 19.34,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.75,
+        "recency": 7.34,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1859,9 +1792,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "7d38c2223069",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:37:33Z",
-      "source_detection_latency_seconds": 6261.1,
+      "source_detection_latency_seconds": 6586.5,
       "factual_update": "Who Are the 'Parasites' NBA Star Kyrie Irving Says Need to Be Extracted?",
       "source": "PJ Media",
       "source_tier": 3,
@@ -1875,17 +1808,17 @@
         "https://pjmedia.com/aaron-hanscom/2026/12/31/who-are-the-parasites-nba-star-kyrie-irving-says-need-to-be-extracted-n4960989"
       ],
       "risk_flags": [],
-      "age_minutes": 104.4
+      "age_minutes": 109.8
     },
     {
       "id": "2c5a8e26a16a",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.26,
+      "urgency_score": 18.87,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.26,
+        "recency": 6.87,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1896,9 +1829,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "a8d02a8785b8",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:30:59Z",
-      "source_detection_latency_seconds": 6655.1,
+      "source_detection_latency_seconds": 6980.5,
       "factual_update": "The Morning Briefing: Happy New Year, and Let's Have That Beer",
       "source": "PJ Media",
       "source_tier": 3,
@@ -1912,17 +1845,17 @@
         "https://pjmedia.com/stephen-kruiser/2026/12/31/the-morning-briefing-happy-new-year-and-lets-have-that-beer-n4960963"
       ],
       "risk_flags": [],
-      "age_minutes": 110.9
+      "age_minutes": 116.3
     },
     {
       "id": "76a4e52fdf58",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 19.0,
+      "urgency_score": 18.63,
       "score_components": {
         "source_trust": 2,
-        "recency": 7.0,
+        "recency": 6.63,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -1933,9 +1866,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b407d906e45b",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:27:21Z",
-      "source_detection_latency_seconds": 6873.1,
+      "source_detection_latency_seconds": 7198.5,
       "factual_update": "Giants using Pro Bowl shutout as extra motivation: ‘Go take the respect’",
       "source": "New York Post",
       "source_tier": 3,
@@ -1949,84 +1882,10 @@
         "https://nypost.com/2026/12/31/sports/giants-using-pro-bowl-shutout-as-extra-motivation-go-take-the-respect/"
       ],
       "risk_flags": [],
-      "age_minutes": 114.6
+      "age_minutes": 120.0
     },
     {
       "id": "4abcd9734590",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 18.65,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 6.65,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "b766830203a3",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T03:22:16Z",
-      "source_detection_latency_seconds": 7178.1,
-      "factual_update": "Yankees primed for barrage of trades once lockout ends",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 119.6
-    },
-    {
-      "id": "2618ec93d7fc",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 18.46,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 6.46,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "5d26f2c00374",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T03:19:21Z",
-      "source_detection_latency_seconds": 7353.1,
-      "factual_update": "Bengals safety exits early after a scary collision with Derrick Henry",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/31/sports/bengals-bryan-cook-leaves-early-after-collision-with-derrick-henry/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/31/sports/bengals-bryan-cook-leaves-early-after-collision-with-derrick-henry/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 122.6
-    },
-    {
-      "id": "65ab888e4027",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
@@ -2043,10 +1902,84 @@
         "material_change": 2,
         "risk_penalty": 0
       },
+      "matched_storyline_id": "b766830203a3",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T03:22:16Z",
+      "source_detection_latency_seconds": 7503.5,
+      "factual_update": "Yankees primed for barrage of trades once lockout ends",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 125.1
+    },
+    {
+      "id": "2618ec93d7fc",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 18.12,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 6.12,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
+      "matched_storyline_id": "5d26f2c00374",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
+      "source_published_at": "2027-01-01T03:19:21Z",
+      "source_detection_latency_seconds": 7678.5,
+      "factual_update": "Bengals safety exits early after a scary collision with Derrick Henry",
+      "source": "New York Post",
+      "source_tier": 3,
+      "primary_source_link": "https://nypost.com/2026/12/31/sports/bengals-bryan-cook-leaves-early-after-collision-with-derrick-henry/",
+      "independent_source_count": 1,
+      "trusted_independent_source_count": 0,
+      "corroborating_sources": [
+        "New York Post"
+      ],
+      "corroborating_links": [
+        "https://nypost.com/2026/12/31/sports/bengals-bryan-cook-leaves-early-after-collision-with-derrick-henry/"
+      ],
+      "risk_flags": [],
+      "age_minutes": 128.0
+    },
+    {
+      "id": "65ab888e4027",
+      "path": "normal",
+      "eligible": false,
+      "reason": "normal_path",
+      "urgency_score": 17.97,
+      "score_components": {
+        "source_trust": 2,
+        "recency": 5.97,
+        "magnitude": 0,
+        "public_safety": 0,
+        "institutional_prominence": 0,
+        "velocity": 0,
+        "independent_confirmations": 0,
+        "existing_timeline_interest": 8,
+        "material_change": 2,
+        "risk_penalty": 0
+      },
       "matched_storyline_id": "92daa50c5e7d",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:16:51Z",
-      "source_detection_latency_seconds": 7503.1,
+      "source_detection_latency_seconds": 7828.5,
       "factual_update": "Putin’s Russia Rehabilitates Felix Dzerzhinsky, Architect of the Red Terror",
       "source": "American Spectator",
       "source_tier": 3,
@@ -2060,17 +1993,17 @@
         "https://spectator.org/putins-russia-rehabilitates-felix-dzerzhinsky-architect-of-the-red-terror/"
       ],
       "risk_flags": [],
-      "age_minutes": 125.1
+      "age_minutes": 130.5
     },
     {
       "id": "e2212d9bc267",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.18,
+      "urgency_score": 17.85,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.18,
+        "recency": 5.85,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2081,9 +2014,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "616131abfe99",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:14:51Z",
-      "source_detection_latency_seconds": 7623.1,
+      "source_detection_latency_seconds": 7948.5,
       "factual_update": "Frank Reich knows what Cade Klubnik needs — and sees parallels in their careers",
       "source": "New York Post",
       "source_tier": 3,
@@ -2097,17 +2030,17 @@
         "https://nypost.com/2026/12/31/sports/frank-reich-knows-what-cade-klubnik-needs-and-he-sees-parallels-in-their-careers/"
       ],
       "risk_flags": [],
-      "age_minutes": 127.1
+      "age_minutes": 132.5
     },
     {
       "id": "bb69df37210e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.12,
+      "urgency_score": 17.79,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.12,
+        "recency": 5.79,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2118,9 +2051,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "68f681659200",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:13:54Z",
-      "source_detection_latency_seconds": 7680.1,
+      "source_detection_latency_seconds": 8005.5,
       "factual_update": "Why Is Deindustrialization Bad for Germany but Good for America?",
       "source": "American Spectator",
       "source_tier": 3,
@@ -2134,17 +2067,17 @@
         "https://spectator.org/why-is-deindustrialization-bad-for-germany-but-good-for-america/"
       ],
       "risk_flags": [],
-      "age_minutes": 128.0
+      "age_minutes": 133.4
     },
     {
       "id": "806233679aba",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.12,
+      "urgency_score": 17.79,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.12,
+        "recency": 5.79,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2155,9 +2088,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c40496cebfc0",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:13:53Z",
-      "source_detection_latency_seconds": 7681.1,
+      "source_detection_latency_seconds": 8006.5,
       "factual_update": "Communion: JD Vance’s Return to Christ",
       "source": "American Spectator",
       "source_tier": 3,
@@ -2171,17 +2104,17 @@
         "https://spectator.org/communion-jd-vances-return-to-christ/"
       ],
       "risk_flags": [],
-      "age_minutes": 128.0
+      "age_minutes": 133.4
     },
     {
       "id": "e6e40b363af9",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 18.11,
+      "urgency_score": 17.79,
       "score_components": {
         "source_trust": 2,
-        "recency": 6.11,
+        "recency": 5.79,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2192,9 +2125,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "4dc8172218a1",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:13:51Z",
-      "source_detection_latency_seconds": 7683.1,
+      "source_detection_latency_seconds": 8008.5,
       "factual_update": "Pro-Communist DSA Praises Communist Cuba",
       "source": "American Spectator",
       "source_tier": 3,
@@ -2208,17 +2141,17 @@
         "https://spectator.org/pro-communist-dsa-praises-communist-cuba/"
       ],
       "risk_flags": [],
-      "age_minutes": 128.1
+      "age_minutes": 133.5
     },
     {
       "id": "fc66b0f95329",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.61,
+      "urgency_score": 17.31,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.61,
+        "recency": 5.31,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2229,9 +2162,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "56f67ad8eb34",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:05:15Z",
-      "source_detection_latency_seconds": 8199.1,
+      "source_detection_latency_seconds": 8524.5,
       "factual_update": "Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper",
       "source": "Deadline",
       "source_tier": 3,
@@ -2245,17 +2178,17 @@
         "https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151/"
       ],
       "risk_flags": [],
-      "age_minutes": 136.7
+      "age_minutes": 142.1
     },
     {
       "id": "41bafe0b0e66",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.57,
+      "urgency_score": 17.28,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.57,
+        "recency": 5.28,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2266,9 +2199,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2ffe6af9ddfa",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:04:36Z",
-      "source_detection_latency_seconds": 8238.1,
+      "source_detection_latency_seconds": 8563.5,
       "factual_update": "Tingting Liu's LinkedIn Post is 100% AI",
       "source": "Reason",
       "source_tier": 3,
@@ -2282,17 +2215,17 @@
         "https://reason.com/volokh/2026/12/31/tingting-lius-linkedin-post-is-100-ai/"
       ],
       "risk_flags": [],
-      "age_minutes": 137.3
+      "age_minutes": 142.7
     },
     {
       "id": "329a08299488",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.52,
+      "urgency_score": 17.23,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.52,
+        "recency": 5.23,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2303,9 +2236,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "ec1f4d52e6cf",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:03:40Z",
-      "source_detection_latency_seconds": 8294.1,
+      "source_detection_latency_seconds": 8619.5,
       "factual_update": "Mets need more rotation depth behind Tarik Skubal — these are the best available options",
       "source": "New York Post",
       "source_tier": 3,
@@ -2319,17 +2252,17 @@
         "https://nypost.com/2026/12/31/sports/mets-need-more-rotation-depth-behind-tarik-skubal/"
       ],
       "risk_flags": [],
-      "age_minutes": 138.2
+      "age_minutes": 143.7
     },
     {
       "id": "bbb62ce465d4",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 17.36,
+      "urgency_score": 17.07,
       "score_components": {
         "source_trust": 2,
-        "recency": 5.36,
+        "recency": 5.07,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2340,9 +2273,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "21c19e4f068c",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T03:00:39Z",
-      "source_detection_latency_seconds": 8475.1,
+      "source_detection_latency_seconds": 8800.5,
       "factual_update": "UK Bill Could Jail Those Who Don’t Accept Trans Women As Lesbians",
       "source": "Twitchy",
       "source_tier": 3,
@@ -2356,17 +2289,17 @@
         "https://twitchy.com/brettt/2026/12/31/uk-bill-could-penalize-those-who-dont-accept-trans-women-as-lesbians-n2435977"
       ],
       "risk_flags": [],
-      "age_minutes": 141.3
+      "age_minutes": 146.7
     },
     {
       "id": "d9b171a2f8bd",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.74,
+      "urgency_score": 16.49,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.74,
+        "recency": 4.49,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2377,9 +2310,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "982951a4f9b0",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:48:21Z",
-      "source_detection_latency_seconds": 9213.1,
+      "source_detection_latency_seconds": 9538.5,
       "factual_update": "Why Giants expect a smoother transition to Jameis Winston this time around",
       "source": "New York Post",
       "source_tier": 3,
@@ -2393,17 +2326,17 @@
         "https://nypost.com/2026/12/31/sports/why-giants-expect-a-smoother-transition-to-jameis-winston-this-time-around/"
       ],
       "risk_flags": [],
-      "age_minutes": 153.6
+      "age_minutes": 159.0
     },
     {
       "id": "93f2b7c5037e",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 16.46,
+      "urgency_score": 16.23,
       "score_components": {
         "source_trust": 2,
-        "recency": 4.46,
+        "recency": 4.23,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2414,9 +2347,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "72030afd12a5",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:42:25Z",
-      "source_detection_latency_seconds": 9569.1,
+      "source_detection_latency_seconds": 9894.5,
       "factual_update": "Lincoln Riley’s bold national championship claim leaves USC fans skeptical: ‘We’re right there’",
       "source": "New York Post",
       "source_tier": 3,
@@ -2430,17 +2363,17 @@
         "https://nypost.com/2026/12/31/sports/uscs-lincoln-riley-raises-eyebrows-with-bold-national-championship-claim-after-las-vegas-bowl-loss-to-ole-miss/"
       ],
       "risk_flags": [],
-      "age_minutes": 159.5
+      "age_minutes": 164.9
     },
     {
       "id": "64d461621416",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.95,
+      "urgency_score": 15.74,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.95,
+        "recency": 3.74,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2451,9 +2384,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "b21a6fd0b741",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:30:09Z",
-      "source_detection_latency_seconds": 10305.1,
+      "source_detection_latency_seconds": 10630.5,
       "factual_update": "CBS News Surprises With Feel-Good Deportation Story to Close Out 2026",
       "source": "Twitchy",
       "source_tier": 3,
@@ -2467,17 +2400,17 @@
         "https://twitchy.com/brettt/2026/12/31/cbs-news-has-a-feel-good-deportation-story-to-close-out-2026-n2435989"
       ],
       "risk_flags": [],
-      "age_minutes": 171.8
+      "age_minutes": 177.2
     },
     {
       "id": "bbe633368a76",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.94,
+      "urgency_score": 15.74,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.94,
+        "recency": 3.74,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2488,9 +2421,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "c6e127a369be",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:30:00Z",
-      "source_detection_latency_seconds": 10314.1,
+      "source_detection_latency_seconds": 10639.5,
       "factual_update": "Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
       "source": "Variety",
       "source_tier": 3,
@@ -2504,17 +2437,17 @@
         "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/"
       ],
       "risk_flags": [],
-      "age_minutes": 171.9
+      "age_minutes": 177.3
     },
     {
       "id": "3165ab050546",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 15.94,
+      "urgency_score": 15.74,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.94,
+        "recency": 3.74,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2525,9 +2458,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "6c6ea7b01e04",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:30:00Z",
-      "source_detection_latency_seconds": 10314.1,
+      "source_detection_latency_seconds": 10639.5,
       "factual_update": "9 Video Games That Impressed Us In 2026",
       "source": "Deadline",
       "source_tier": 3,
@@ -2541,54 +2474,17 @@
         "https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129/"
       ],
       "risk_flags": [],
-      "age_minutes": 171.9
-    },
-    {
-      "id": "2becab39e89f",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 15.94,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 3.94,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "1b49652f5f26",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T02:29:58Z",
-      "source_detection_latency_seconds": 10316.1,
-      "factual_update": "Giants could get three key defenders back for cricual Cowboys showdown",
-      "source": "New York Post",
-      "source_tier": 3,
-      "primary_source_link": "https://nypost.com/2026/12/31/sports/giants-could-get-three-key-defenders-back-for-cowboys-game/",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "New York Post"
-      ],
-      "corroborating_links": [
-        "https://nypost.com/2026/12/31/sports/giants-could-get-three-key-defenders-back-for-cowboys-game/"
-      ],
-      "risk_flags": [],
-      "age_minutes": 171.9
+      "age_minutes": 177.3
     },
     {
       "id": "8f946b198fc3",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.96,
+      "urgency_score": 14.81,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.96,
+        "recency": 2.81,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2599,9 +2495,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "bdfe4c77adb2",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:01:23Z",
-      "source_detection_latency_seconds": 12031.1,
+      "source_detection_latency_seconds": 12356.5,
       "factual_update": "Jameela Jamil Says She Nearly Died From Illness That Landed Her in Bed For 8 Months",
       "source": "TMZ",
       "source_tier": 3,
@@ -2615,17 +2511,17 @@
         "https://www.tmz.com/2026/12/31/jameela-jamil-reveals-she-was-bedridden-for-months/"
       ],
       "risk_flags": [],
-      "age_minutes": 200.5
+      "age_minutes": 205.9
     },
     {
       "id": "92dc92cb7a2b",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.92,
+      "urgency_score": 14.77,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.92,
+        "recency": 2.77,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2636,9 +2532,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "e10fd900ee14",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:00:00Z",
-      "source_detection_latency_seconds": 12114.1,
+      "source_detection_latency_seconds": 12439.5,
       "factual_update": "The Snow: I-80 at Donner Pass",
       "source": "Hot Air",
       "source_tier": 3,
@@ -2652,17 +2548,17 @@
         "https://hotair.com/headlines/2026/12/31/the-snow-i-80-at-donner-pass-n3822362"
       ],
       "risk_flags": [],
-      "age_minutes": 201.9
+      "age_minutes": 207.3
     },
     {
       "id": "750ce2133a69",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.92,
+      "urgency_score": 14.77,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.92,
+        "recency": 2.77,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2673,9 +2569,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "2f1060612bc7",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:00:00Z",
-      "source_detection_latency_seconds": 12114.1,
+      "source_detection_latency_seconds": 12439.5,
       "factual_update": "Chris Cillizza: Anonymously Sourced Lead Quote in Axios Story on Trump Is ‘Terrifying’",
       "source": "Twitchy",
       "source_tier": 3,
@@ -2689,17 +2585,17 @@
         "https://twitchy.com/brettt/2026/12/31/chris-cillizza-anonymous-lead-quote-in-axios-story-on-trump-is-terrifying-n2435938"
       ],
       "risk_flags": [],
-      "age_minutes": 201.9
+      "age_minutes": 207.3
     },
     {
       "id": "c3c98138d378",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.83,
+      "urgency_score": 14.69,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.83,
+        "recency": 2.69,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2710,9 +2606,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "fe1197662293",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:57:00Z",
-      "source_detection_latency_seconds": 12294.1,
+      "source_detection_latency_seconds": 12619.5,
       "factual_update": "The Ten Best Films of 2026, Until Further Notice",
       "source": "National Review The Corner",
       "source_tier": 3,
@@ -2726,17 +2622,17 @@
         "https://www.nationalreview.com/corner/the-ten-best-films-of-2026-until-further-notice"
       ],
       "risk_flags": [],
-      "age_minutes": 204.9
+      "age_minutes": 210.3
     },
     {
       "id": "f5d9e11ad336",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.83,
+      "urgency_score": 14.68,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.83,
+        "recency": 2.68,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2747,9 +2643,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "39d8ce6856f8",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:56:59Z",
-      "source_detection_latency_seconds": 12295.1,
+      "source_detection_latency_seconds": 12620.5,
       "factual_update": "Trump Invokes Eisenhower's Communist Control Act Against Cuba Regime Ties",
       "source": "Breitbart",
       "source_tier": 3,
@@ -2763,17 +2659,17 @@
         "https://www.breitbart.com/politics/2026/12/31/trump-invokes-eisenhowers-communist-control-act-against-cuba-regime-ties/"
       ],
       "risk_flags": [],
-      "age_minutes": 204.9
+      "age_minutes": 210.3
     },
     {
       "id": "ebc9dbe0ab67",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.83,
+      "urgency_score": 14.68,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.83,
+        "recency": 2.68,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2784,9 +2680,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "114058926cf5",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:56:45Z",
-      "source_detection_latency_seconds": 12309.1,
+      "source_detection_latency_seconds": 12634.5,
       "factual_update": "Andy Cohen spills details of proposal to Kevin Sobieski — and what he used instead of a ring",
       "source": "Page Six",
       "source_tier": 3,
@@ -2800,17 +2696,17 @@
         "https://pagesix.com/2026/12/31/style/andy-cohen-spills-details-of-proposal-to-kevin-sobieski-and-what-he-used-instead-of-a-ring/"
       ],
       "risk_flags": [],
-      "age_minutes": 205.2
+      "age_minutes": 210.6
     },
     {
       "id": "4ab5e9fb7707",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.76,
+      "urgency_score": 14.61,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.76,
+        "recency": 2.61,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2821,9 +2717,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "efcd377d9253",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:54:10Z",
-      "source_detection_latency_seconds": 12464.1,
+      "source_detection_latency_seconds": 12789.5,
       "factual_update": "Border Patrol Takes Nearly 120 Illegal Migrant Commercial Truckers off Roads in December",
       "source": "Breitbart",
       "source_tier": 3,
@@ -2837,17 +2733,17 @@
         "https://www.breitbart.com/immigration/2026/12/31/border-patrol-takes-nearly-120-illegal-migrant-commercial-truckers-off-roads-december/"
       ],
       "risk_flags": [],
-      "age_minutes": 207.7
+      "age_minutes": 213.2
     },
     {
       "id": "d8f176451cb1",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 14.44,
+      "urgency_score": 14.31,
       "score_components": {
         "source_trust": 2,
-        "recency": 2.44,
+        "recency": 2.31,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2858,9 +2754,9 @@
         "risk_penalty": 0
       },
       "matched_storyline_id": "68c4f844986d",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T01:42:07Z",
-      "source_detection_latency_seconds": 13187.1,
+      "source_detection_latency_seconds": 13512.5,
       "factual_update": "Falcons Release James Pearce After 2 Fights with Teammate Za'Darius Smith",
       "source": "Breitbart",
       "source_tier": 3,
@@ -2874,91 +2770,17 @@
         "https://www.breitbart.com/sports/2026/12/31/falcons-release-james-pearce-after-2-fights-with-teammate-zadarius-smith/"
       ],
       "risk_flags": [],
-      "age_minutes": 219.8
-    },
-    {
-      "id": "1831c1aece43",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.07,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.07,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e94e6f874166",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T01:25:32Z",
-      "source_detection_latency_seconds": 14182.1,
-      "factual_update": "Much Ado About Communism",
-      "source": "Power Line",
-      "source_tier": 3,
-      "primary_source_link": "https://www.powerlineblog.com/archives/2026/12/much-ado-about-communism.php",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "Power Line"
-      ],
-      "corroborating_links": [
-        "https://www.powerlineblog.com/archives/2026/12/much-ado-about-communism.php"
-      ],
-      "risk_flags": [],
-      "age_minutes": 236.4
-    },
-    {
-      "id": "752889493929",
-      "path": "normal",
-      "eligible": false,
-      "reason": "normal_path",
-      "urgency_score": 14.06,
-      "score_components": {
-        "source_trust": 2,
-        "recency": 2.06,
-        "magnitude": 0,
-        "public_safety": 0,
-        "institutional_prominence": 0,
-        "velocity": 0,
-        "independent_confirmations": 0,
-        "existing_timeline_interest": 8,
-        "material_change": 2,
-        "risk_penalty": 0
-      },
-      "matched_storyline_id": "e7c07882199d",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
-      "source_published_at": "2027-01-01T01:25:07Z",
-      "source_detection_latency_seconds": 14207.1,
-      "factual_update": "Everyone's Talking About Cuba. Here's What's Actually Happening.",
-      "source": "PJ Media",
-      "source_tier": 3,
-      "primary_source_link": "https://pjmedia.com/sarah-anderson/2026/12/31/everyones-talking-about-cuba-heres-whats-actually-happening-n4960981",
-      "independent_source_count": 1,
-      "trusted_independent_source_count": 0,
-      "corroborating_sources": [
-        "PJ Media"
-      ],
-      "corroborating_links": [
-        "https://pjmedia.com/sarah-anderson/2026/12/31/everyones-talking-about-cuba-heres-whats-actually-happening-n4960981"
-      ],
-      "risk_flags": [],
-      "age_minutes": 236.8
+      "age_minutes": 225.2
     },
     {
       "id": "e889d02402cc",
       "path": "normal",
       "eligible": false,
       "reason": "normal_path",
-      "urgency_score": 11.29,
+      "urgency_score": 11.11,
       "score_components": {
         "source_trust": 10,
-        "recency": 3.29,
+        "recency": 3.11,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -2969,9 +2791,9 @@
         "risk_penalty": -12
       },
       "matched_storyline_id": "1d735594f2dd",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:11:45Z",
-      "source_detection_latency_seconds": 11409.1,
+      "source_detection_latency_seconds": 11734.5,
       "factual_update": "WATCH: Three women stroll into wrong Texas home, then apologize to doorbell camera in viral video",
       "source": "Fox News",
       "source_tier": 2,
@@ -2985,7 +2807,7 @@
         "https://www.foxnews.com/us/watch-three-women-stroll-wrong-texas-home-apologize-doorbell-camera-viral-video"
       ],
       "risk_flags": [],
-      "age_minutes": 190.2
+      "age_minutes": 195.6
     },
     {
       "id": "7993a2cef58c",
@@ -2995,7 +2817,7 @@
       "urgency_score": 0,
       "score_components": {
         "source_trust": 2,
-        "recency": 3.67,
+        "recency": 3.47,
         "magnitude": 0,
         "public_safety": 0,
         "institutional_prominence": 0,
@@ -3006,9 +2828,9 @@
         "risk_penalty": -35
       },
       "matched_storyline_id": "d3c3c0fe35cf",
-      "detected_at": "2027-01-01T05:21:54.139075Z",
+      "detected_at": "2027-01-01T05:27:19.457286Z",
       "source_published_at": "2027-01-01T02:22:42Z",
-      "source_detection_latency_seconds": 10752.1,
+      "source_detection_latency_seconds": 11077.5,
       "factual_update": "Russell Brand reportedly busted for illicit prison stash as guards raid rapist’s cell",
       "source": "Page Six",
       "source_tier": 3,
@@ -3024,10 +2846,15 @@
       "risk_flags": [
         "unconfirmed_claim"
       ],
-      "age_minutes": 179.2
+      "age_minutes": 184.6
     }
   ],
   "publication_outcomes": [
+    {
+      "candidate_id": "85b4d0d44258",
+      "status": "published",
+      "storyline_id": "9a8606fc5f15"
+    },
     {
       "candidate_id": "17ebb134d264",
       "status": "editorially_suppressed",
